@@ -197,6 +197,14 @@ def main():
             print(f"  Error processing {episode['id']}: {e}")
             continue
 
+    if to_process and not new_episodes:
+        print(
+            f"Error: all {len(to_process)} attempted episodes failed to build; "
+            "no episode data was published.",
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
     # Write index
     write_episodes_index(data_dir)
 
