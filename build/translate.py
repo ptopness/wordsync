@@ -34,7 +34,7 @@ def translate_words(words, api_key, cache_path=None):
     new_words = [w for w in words if w not in cache]
 
     if new_words:
-        translator = deepl.Translator(api_key)
+        translator = deepl.DeepLClient(api_key)
 
         # Batch translate in chunks (DeepL has limits per request)
         batch_size = 50
