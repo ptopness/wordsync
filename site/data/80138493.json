@@ -1,0 +1,3580 @@
+{
+  "id": 80138493,
+  "title": "04.12.2026 – Langsam Gesprochene Nachrichten",
+  "date": "2026-12-04",
+  "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/dwelle/dira/mp3/deutschkurse/langsamenachrichten/B18D118A_2.mp3",
+  "duration": 580,
+  "imageUrl": "https://static.dw.com/image/80136382_303.jpg",
+  "paragraphs": [
+    {
+      "isHeadline": true,
+      "text": "Trump geht auf Distanz zu Nvidia-Chef Huang",
+      "words": [
+        {
+          "word": "Trump",
+          "start": 16.89,
+          "end": 17.54,
+          "translation": "Trump"
+        },
+        {
+          "word": "geht",
+          "start": 17.54,
+          "end": 18.04,
+          "translation": "goes"
+        },
+        {
+          "word": "auf",
+          "start": 18.04,
+          "end": 18.5,
+          "translation": "on"
+        },
+        {
+          "word": "Distanz",
+          "start": 18.5,
+          "end": 19.22,
+          "translation": "Distance"
+        },
+        {
+          "word": "zu",
+          "start": 19.22,
+          "end": 19.92,
+          "translation": "to"
+        },
+        {
+          "word": "Nvidia-Chef",
+          "start": 19.92,
+          "end": 21.42,
+          "translation": "Nvidia boss"
+        },
+        {
+          "word": "Huang",
+          "start": 21.42,
+          "end": 22.92,
+          "translation": "Huang"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "US-Präsident Donald Trump ist im Skandal um den Export hochmoderner KI-Chips nach China von Nvidia-Chef Jensen Huang abgerückt. Trump hatte den Manager am Donnerstag zunächst auf seiner Online-Plattform Truth Social verteidigt. Später sagte er jedoch der Zeitung „New York Times“, es stehe den Republikanern frei, gegen Huang ⁠zu ⁠ermitteln. Zuvor hatten Senatoren beider Parteien den Nvidia-Chef in einer stundenlangen Anhörung ungewöhnlich scharf angegriffen. Der republikanische Senator Pete Ricketts warf Huang vor, die militärische Überlegenheit der USA zu gefährden. Huang hatte in der Anhörung im Bankenausschuss aus Sicht vieler Senatoren unter anderem Fragen zur Lieferung leistungsstarker Nvidia-Chips nach China unbefriedigend beantwortet.",
+      "words": [
+        {
+          "word": "US-Präsident",
+          "start": 22.92,
+          "end": 24.42,
+          "translation": "US President"
+        },
+        {
+          "word": "Donald",
+          "start": 24.42,
+          "end": 24.98,
+          "translation": "Donald"
+        },
+        {
+          "word": "Trump",
+          "start": 24.98,
+          "end": 25.56,
+          "translation": "Trump"
+        },
+        {
+          "word": "ist",
+          "start": 25.56,
+          "end": 26.22,
+          "translation": "is"
+        },
+        {
+          "word": "im",
+          "start": 26.22,
+          "end": 26.5,
+          "translation": "in the"
+        },
+        {
+          "word": "Skandal",
+          "start": 26.5,
+          "end": 27.4,
+          "translation": "Scandal"
+        },
+        {
+          "word": "um",
+          "start": 27.4,
+          "end": 27.96,
+          "translation": "to"
+        },
+        {
+          "word": "den",
+          "start": 27.96,
+          "end": 28.32,
+          "translation": "the"
+        },
+        {
+          "word": "Export",
+          "start": 28.32,
+          "end": 29.22,
+          "translation": "Export"
+        },
+        {
+          "word": "hochmoderner",
+          "start": 29.22,
+          "end": 30.97,
+          "translation": "state-of-the-art"
+        },
+        {
+          "word": "KI-Chips",
+          "start": 30.97,
+          "end": 32.72,
+          "translation": "AI chips"
+        },
+        {
+          "word": "nach",
+          "start": 32.72,
+          "end": 33.1,
+          "translation": "to"
+        },
+        {
+          "word": "China",
+          "start": 33.1,
+          "end": 33.8,
+          "translation": "China"
+        },
+        {
+          "word": "von",
+          "start": 33.8,
+          "end": 34.76,
+          "translation": "from"
+        },
+        {
+          "word": "Nvidia-Chef",
+          "start": 34.76,
+          "end": 36.54,
+          "translation": "Nvidia boss"
+        },
+        {
+          "word": "Jensen",
+          "start": 36.54,
+          "end": 37.24,
+          "translation": "Jensen"
+        },
+        {
+          "word": "Huang",
+          "start": 37.24,
+          "end": 37.76,
+          "translation": "Huang"
+        },
+        {
+          "word": "abgerückt.",
+          "start": 37.76,
+          "end": 39.08,
+          "translation": "moved away."
+        },
+        {
+          "word": "Trump",
+          "start": 40.06,
+          "end": 40.64,
+          "translation": "Trump"
+        },
+        {
+          "word": "hatte",
+          "start": 40.64,
+          "end": 41.06,
+          "translation": "had"
+        },
+        {
+          "word": "den",
+          "start": 41.06,
+          "end": 41.58,
+          "translation": "the"
+        },
+        {
+          "word": "Manager",
+          "start": 41.58,
+          "end": 42.34,
+          "translation": "Manager"
+        },
+        {
+          "word": "am",
+          "start": 42.34,
+          "end": 42.9,
+          "translation": "on"
+        },
+        {
+          "word": "Donnerstag",
+          "start": 42.9,
+          "end": 43.6,
+          "translation": "Thursday"
+        },
+        {
+          "word": "zunächst",
+          "start": 44.08,
+          "end": 45.36,
+          "translation": "first"
+        },
+        {
+          "word": "auf",
+          "start": 45.36,
+          "end": 45.96,
+          "translation": "on"
+        },
+        {
+          "word": "seiner",
+          "start": 45.96,
+          "end": 46.44,
+          "translation": "his"
+        },
+        {
+          "word": "Online-Plattform",
+          "start": 46.44,
+          "end": 48.38,
+          "translation": "Online platform"
+        },
+        {
+          "word": "Truth",
+          "start": 48.38,
+          "end": 49.18,
+          "translation": "Truth"
+        },
+        {
+          "word": "Social",
+          "start": 49.18,
+          "end": 50.1,
+          "translation": "Social"
+        },
+        {
+          "word": "verteidigt.",
+          "start": 50.1,
+          "end": 51.56,
+          "translation": "defended."
+        },
+        {
+          "word": "Später",
+          "start": 51.56,
+          "end": 52.88,
+          "translation": "Later"
+        },
+        {
+          "word": "sagte",
+          "start": 52.88,
+          "end": 53.56,
+          "translation": "said"
+        },
+        {
+          "word": "er",
+          "start": 53.56,
+          "end": 53.94,
+          "translation": "he"
+        },
+        {
+          "word": "jedoch",
+          "start": 53.94,
+          "end": 54.44,
+          "translation": "however"
+        },
+        {
+          "word": "der",
+          "start": 54.44,
+          "end": 54.98,
+          "translation": "the"
+        },
+        {
+          "word": "Zeitung",
+          "start": 54.98,
+          "end": 55.82,
+          "translation": "Newspaper"
+        },
+        {
+          "word": "„New",
+          "start": 55.82,
+          "end": 56.38,
+          "translation": "\"New"
+        },
+        {
+          "word": "York",
+          "start": 56.38,
+          "end": 56.92,
+          "translation": "York"
+        },
+        {
+          "word": "Times“,",
+          "start": 56.92,
+          "end": 57.48,
+          "translation": "\"Times,\""
+        },
+        {
+          "word": "es",
+          "start": 57.48,
+          "end": 58.62,
+          "translation": "it"
+        },
+        {
+          "word": "stehe",
+          "start": 58.62,
+          "end": 59.18,
+          "translation": "stand"
+        },
+        {
+          "word": "den",
+          "start": 59.18,
+          "end": 59.5,
+          "translation": "the"
+        },
+        {
+          "word": "Republikanern",
+          "start": 59.5,
+          "end": 60.96,
+          "translation": "Republicans"
+        },
+        {
+          "word": "frei,",
+          "start": 60.96,
+          "end": 61.48,
+          "translation": "free,"
+        },
+        {
+          "word": "gegen",
+          "start": 61.48,
+          "end": 62.2,
+          "translation": "vs."
+        },
+        {
+          "word": "Huang",
+          "start": 62.2,
+          "end": 62.7,
+          "translation": "Huang"
+        },
+        {
+          "word": "⁠zu",
+          "start": 62.7,
+          "end": 63.36,
+          "translation": "⁠to"
+        },
+        {
+          "word": "⁠ermitteln.",
+          "start": 63.36,
+          "end": 64.46,
+          "translation": "⁠determine."
+        },
+        {
+          "word": "Zuvor",
+          "start": 65.5,
+          "end": 66.1,
+          "translation": "Previously"
+        },
+        {
+          "word": "hatten",
+          "start": 66.1,
+          "end": 66.6,
+          "translation": "had"
+        },
+        {
+          "word": "Senatoren",
+          "start": 66.6,
+          "end": 67.96,
+          "translation": "Senators"
+        },
+        {
+          "word": "beider",
+          "start": 67.96,
+          "end": 68.86,
+          "translation": "both"
+        },
+        {
+          "word": "Parteien",
+          "start": 68.86,
+          "end": 69.94,
+          "translation": "Parties"
+        },
+        {
+          "word": "den",
+          "start": 69.94,
+          "end": 70.74,
+          "translation": "the"
+        },
+        {
+          "word": "Nvidia-Chef",
+          "start": 70.74,
+          "end": 72.54,
+          "translation": "Nvidia boss"
+        },
+        {
+          "word": "in",
+          "start": 72.54,
+          "end": 73.18,
+          "translation": "in"
+        },
+        {
+          "word": "einer",
+          "start": 73.18,
+          "end": 73.72,
+          "translation": "one"
+        },
+        {
+          "word": "stundenlangen",
+          "start": 73.72,
+          "end": 75.4,
+          "translation": "for hours"
+        },
+        {
+          "word": "Anhörung",
+          "start": 75.4,
+          "end": 76.22,
+          "translation": "Hearing"
+        },
+        {
+          "word": "ungewöhnlich",
+          "start": 76.22,
+          "end": 78.18,
+          "translation": "unusual"
+        },
+        {
+          "word": "scharf",
+          "start": 78.18,
+          "end": 78.76,
+          "translation": "hot"
+        },
+        {
+          "word": "angegriffen.",
+          "start": 78.76,
+          "end": 80.54,
+          "translation": "attacked."
+        },
+        {
+          "word": "Der",
+          "start": 81.02,
+          "end": 81.66,
+          "translation": "The"
+        },
+        {
+          "word": "republikanische",
+          "start": 81.66,
+          "end": 83.32,
+          "translation": "republican"
+        },
+        {
+          "word": "Senator",
+          "start": 83.32,
+          "end": 84.32,
+          "translation": "Senator"
+        },
+        {
+          "word": "Pete",
+          "start": 84.32,
+          "end": 85.02,
+          "translation": "Pete"
+        },
+        {
+          "word": "Ricketts",
+          "start": 85.02,
+          "end": 85.86,
+          "translation": "Ricketts"
+        },
+        {
+          "word": "warf",
+          "start": 85.86,
+          "end": 86.98,
+          "translation": "threw"
+        },
+        {
+          "word": "Huang",
+          "start": 86.98,
+          "end": 87.44,
+          "translation": "Huang"
+        },
+        {
+          "word": "vor,",
+          "start": 87.44,
+          "end": 87.98,
+          "translation": "before,"
+        },
+        {
+          "word": "die",
+          "start": 88.56,
+          "end": 88.9,
+          "translation": "the"
+        },
+        {
+          "word": "militärische",
+          "start": 88.9,
+          "end": 90.36,
+          "translation": "military"
+        },
+        {
+          "word": "Überlegenheit",
+          "start": 90.36,
+          "end": 91.84,
+          "translation": "Superiority"
+        },
+        {
+          "word": "der",
+          "start": 91.84,
+          "end": 92.3,
+          "translation": "the"
+        },
+        {
+          "word": "USA",
+          "start": 92.3,
+          "end": 93.32,
+          "translation": "USA"
+        },
+        {
+          "word": "zu",
+          "start": 93.32,
+          "end": 94.3,
+          "translation": "to"
+        },
+        {
+          "word": "gefährden.",
+          "start": 94.3,
+          "end": 95.3,
+          "translation": "jeopardize."
+        },
+        {
+          "word": "Huang",
+          "start": 95.3,
+          "end": 96.9,
+          "translation": "Huang"
+        },
+        {
+          "word": "hatte",
+          "start": 96.9,
+          "end": 97.4,
+          "translation": "had"
+        },
+        {
+          "word": "in",
+          "start": 97.4,
+          "end": 97.88,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 97.88,
+          "end": 98.12,
+          "translation": "the"
+        },
+        {
+          "word": "Anhörung",
+          "start": 98.12,
+          "end": 98.96,
+          "translation": "Hearing"
+        },
+        {
+          "word": "im",
+          "start": 98.96,
+          "end": 99.58,
+          "translation": "in the"
+        },
+        {
+          "word": "Bankenausschuss",
+          "start": 99.58,
+          "end": 101.04,
+          "translation": "Banking Committee"
+        },
+        {
+          "word": "aus",
+          "start": 101.04,
+          "end": 102.06,
+          "translation": "from"
+        },
+        {
+          "word": "Sicht",
+          "start": 102.06,
+          "end": 102.64,
+          "translation": "View"
+        },
+        {
+          "word": "vieler",
+          "start": 102.64,
+          "end": 103.38,
+          "translation": "many"
+        },
+        {
+          "word": "Senatoren",
+          "start": 103.38,
+          "end": 104.54,
+          "translation": "Senators"
+        },
+        {
+          "word": "unter",
+          "start": 105.22,
+          "end": 105.76,
+          "translation": "under"
+        },
+        {
+          "word": "anderem",
+          "start": 105.76,
+          "end": 106.66,
+          "translation": "other"
+        },
+        {
+          "word": "Fragen",
+          "start": 106.66,
+          "end": 107.48,
+          "translation": "Questions"
+        },
+        {
+          "word": "zur",
+          "start": 107.48,
+          "end": 108.18,
+          "translation": "to the"
+        },
+        {
+          "word": "Lieferung",
+          "start": 108.18,
+          "end": 108.88,
+          "translation": "Delivery"
+        },
+        {
+          "word": "leistungsstarker",
+          "start": 109.18,
+          "end": 111.28,
+          "translation": "more powerful"
+        },
+        {
+          "word": "Nvidia-Chips",
+          "start": 111.28,
+          "end": 112.82,
+          "translation": "Nvidia chips"
+        },
+        {
+          "word": "nach",
+          "start": 112.82,
+          "end": 113.44,
+          "translation": "to"
+        },
+        {
+          "word": "China",
+          "start": 113.44,
+          "end": 114.1,
+          "translation": "China"
+        },
+        {
+          "word": "unbefriedigend",
+          "start": 114.64,
+          "end": 116.24,
+          "translation": "unsatisfactory"
+        },
+        {
+          "word": "beantwortet.",
+          "start": 116.24,
+          "end": 117.62,
+          "translation": "answered."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Deutschland bremst Umsiedlung von Migranten aus",
+      "words": [
+        {
+          "word": "Deutschland",
+          "start": 118.56,
+          "end": 119.42,
+          "translation": "Germany"
+        },
+        {
+          "word": "bremst",
+          "start": 119.42,
+          "end": 120.3,
+          "translation": "slows down"
+        },
+        {
+          "word": "Umsiedlung",
+          "start": 120.3,
+          "end": 121.26,
+          "translation": "Resettlement"
+        },
+        {
+          "word": "von",
+          "start": 121.26,
+          "end": 121.66,
+          "translation": "from"
+        },
+        {
+          "word": "Migranten",
+          "start": 121.66,
+          "end": 122.72,
+          "translation": "Migrants"
+        },
+        {
+          "word": "aus",
+          "start": 122.72,
+          "end": 123.16,
+          "translation": "from"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die Bundesrepublik will im Rahmen des sogenannten EU-Solidaritätsmechanismus auch 2027 keine zusätzlichen Asylbewerber aufnehmen. Man wolle sich stattdessen in der Vergangenheit geschulterte Belastungen anrechnen lassen, teilte das Innenministerium in Berlin mit. Der Solidaritätsmechanismus sieht vor, dass EU-Länder mit einem hohen „Migrationsdruck“ Flüchtlinge in andere Staaten der Europäischen Union umsiedeln können. Deutschland müsste gemäß der Regelung im nächsten Jahr eigentlich 5000 weitere Flüchtlinge aufnehmen. Alternativ wäre auch eine Zahlung in Höhe von 20.000 Euro pro nicht aufgenommenem Migranten in einen Solidaritätspool möglich. Anspruch auf finanzielle Leistungen daraus haben Spanien, Italien, Griechenland und Zypern.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 123.96,
+          "end": 124.14,
+          "translation": "The"
+        },
+        {
+          "word": "Bundesrepublik",
+          "start": 124.14,
+          "end": 125.6,
+          "translation": "Federal Republic of Germany"
+        },
+        {
+          "word": "will",
+          "start": 125.6,
+          "end": 126.08,
+          "translation": "wants"
+        },
+        {
+          "word": "im",
+          "start": 126.08,
+          "end": 126.58,
+          "translation": "in the"
+        },
+        {
+          "word": "Rahmen",
+          "start": 126.58,
+          "end": 127.08,
+          "translation": "Frame"
+        },
+        {
+          "word": "des",
+          "start": 127.08,
+          "end": 127.58,
+          "translation": "of the"
+        },
+        {
+          "word": "sogenannten",
+          "start": 127.58,
+          "end": 128.74,
+          "translation": "so-called"
+        },
+        {
+          "word": "EU-Solidaritätsmechanismus",
+          "start": 128.74,
+          "end": 131.64,
+          "translation": "EU Solidarity Mechanism"
+        },
+        {
+          "word": "auch",
+          "start": 131.64,
+          "end": 133.56,
+          "translation": "also"
+        },
+        {
+          "word": "2027",
+          "start": 133.56,
+          "end": 136.12,
+          "translation": "2027"
+        },
+        {
+          "word": "keine",
+          "start": 136.12,
+          "end": 137.04,
+          "translation": "none"
+        },
+        {
+          "word": "zusätzlichen",
+          "start": 137.04,
+          "end": 138.48,
+          "translation": "additional"
+        },
+        {
+          "word": "Asylbewerber",
+          "start": 138.48,
+          "end": 140.0,
+          "translation": "Asylum seekers"
+        },
+        {
+          "word": "aufnehmen.",
+          "start": 140.0,
+          "end": 140.92,
+          "translation": "record."
+        },
+        {
+          "word": "Man",
+          "start": 141.74,
+          "end": 142.06,
+          "translation": "Man"
+        },
+        {
+          "word": "wolle",
+          "start": 142.06,
+          "end": 142.74,
+          "translation": "wool"
+        },
+        {
+          "word": "sich",
+          "start": 142.74,
+          "end": 142.92,
+          "translation": "itself"
+        },
+        {
+          "word": "stattdessen",
+          "start": 142.92,
+          "end": 143.9,
+          "translation": "instead"
+        },
+        {
+          "word": "in",
+          "start": 143.9,
+          "end": 144.6,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 144.6,
+          "end": 144.92,
+          "translation": "the"
+        },
+        {
+          "word": "Vergangenheit",
+          "start": 144.92,
+          "end": 146.36,
+          "translation": "The past"
+        },
+        {
+          "word": "geschulterte",
+          "start": 146.36,
+          "end": 147.54,
+          "translation": "carried on the shoulder"
+        },
+        {
+          "word": "Belastungen",
+          "start": 147.54,
+          "end": 148.56,
+          "translation": "Loads"
+        },
+        {
+          "word": "anrechnen",
+          "start": 148.56,
+          "end": 149.98,
+          "translation": "count toward"
+        },
+        {
+          "word": "lassen,",
+          "start": 149.98,
+          "end": 150.42,
+          "translation": "leave,"
+        },
+        {
+          "word": "teilte",
+          "start": 151.06,
+          "end": 151.64,
+          "translation": "shared"
+        },
+        {
+          "word": "das",
+          "start": 151.64,
+          "end": 151.94,
+          "translation": "the"
+        },
+        {
+          "word": "Innenministerium",
+          "start": 151.94,
+          "end": 153.38,
+          "translation": "Ministry of the Interior"
+        },
+        {
+          "word": "in",
+          "start": 153.38,
+          "end": 153.78,
+          "translation": "in"
+        },
+        {
+          "word": "Berlin",
+          "start": 153.78,
+          "end": 154.32,
+          "translation": "Berlin"
+        },
+        {
+          "word": "mit.",
+          "start": 154.32,
+          "end": 154.76,
+          "translation": "with."
+        },
+        {
+          "word": "Der",
+          "start": 155.86,
+          "end": 156.08,
+          "translation": "The"
+        },
+        {
+          "word": "Solidaritätsmechanismus",
+          "start": 156.08,
+          "end": 158.7,
+          "translation": "Solidarity Mechanism"
+        },
+        {
+          "word": "sieht",
+          "start": 158.7,
+          "end": 159.7,
+          "translation": "sees"
+        },
+        {
+          "word": "vor,",
+          "start": 159.7,
+          "end": 160.24,
+          "translation": "before,"
+        },
+        {
+          "word": "dass",
+          "start": 160.24,
+          "end": 161.08,
+          "translation": "that"
+        },
+        {
+          "word": "EU-Länder",
+          "start": 161.08,
+          "end": 162.58,
+          "translation": "EU countries"
+        },
+        {
+          "word": "mit",
+          "start": 162.58,
+          "end": 163.04,
+          "translation": "with"
+        },
+        {
+          "word": "einem",
+          "start": 163.04,
+          "end": 163.54,
+          "translation": "one"
+        },
+        {
+          "word": "hohen",
+          "start": 163.54,
+          "end": 164.28,
+          "translation": "high"
+        },
+        {
+          "word": "„Migrationsdruck“",
+          "start": 164.28,
+          "end": 166.04,
+          "translation": "\"Migration Pressure\""
+        },
+        {
+          "word": "Flüchtlinge",
+          "start": 166.04,
+          "end": 167.68,
+          "translation": "Refugees"
+        },
+        {
+          "word": "in",
+          "start": 167.68,
+          "end": 168.08,
+          "translation": "in"
+        },
+        {
+          "word": "andere",
+          "start": 168.08,
+          "end": 168.68,
+          "translation": "other"
+        },
+        {
+          "word": "Staaten",
+          "start": 168.68,
+          "end": 169.5,
+          "translation": "States"
+        },
+        {
+          "word": "der",
+          "start": 169.5,
+          "end": 170.1,
+          "translation": "the"
+        },
+        {
+          "word": "Europäischen",
+          "start": 170.1,
+          "end": 171.28,
+          "translation": "European"
+        },
+        {
+          "word": "Union",
+          "start": 171.28,
+          "end": 171.96,
+          "translation": "Union"
+        },
+        {
+          "word": "umsiedeln",
+          "start": 171.96,
+          "end": 173.52,
+          "translation": "relocate"
+        },
+        {
+          "word": "können.",
+          "start": 173.52,
+          "end": 174.04,
+          "translation": "can."
+        },
+        {
+          "word": "Deutschland",
+          "start": 174.94,
+          "end": 175.7,
+          "translation": "Germany"
+        },
+        {
+          "word": "müsste",
+          "start": 175.7,
+          "end": 176.4,
+          "translation": "should"
+        },
+        {
+          "word": "gemäß",
+          "start": 176.4,
+          "end": 177.22,
+          "translation": "according to"
+        },
+        {
+          "word": "der",
+          "start": 177.22,
+          "end": 177.46,
+          "translation": "the"
+        },
+        {
+          "word": "Regelung",
+          "start": 177.46,
+          "end": 178.48,
+          "translation": "Regulation"
+        },
+        {
+          "word": "im",
+          "start": 178.48,
+          "end": 178.96,
+          "translation": "in the"
+        },
+        {
+          "word": "nächsten",
+          "start": 178.96,
+          "end": 179.58,
+          "translation": "next"
+        },
+        {
+          "word": "Jahr",
+          "start": 179.58,
+          "end": 180.06,
+          "translation": "Year"
+        },
+        {
+          "word": "eigentlich",
+          "start": 180.06,
+          "end": 181.12,
+          "translation": "actually"
+        },
+        {
+          "word": "5000",
+          "start": 181.12,
+          "end": 182.58,
+          "translation": "5000"
+        },
+        {
+          "word": "weitere",
+          "start": 182.58,
+          "end": 183.32,
+          "translation": "more"
+        },
+        {
+          "word": "Flüchtlinge",
+          "start": 183.32,
+          "end": 184.5,
+          "translation": "Refugees"
+        },
+        {
+          "word": "aufnehmen.",
+          "start": 184.5,
+          "end": 185.38,
+          "translation": "record."
+        },
+        {
+          "word": "Alternativ",
+          "start": 186.38,
+          "end": 187.48,
+          "translation": "Alternatively"
+        },
+        {
+          "word": "wäre",
+          "start": 187.48,
+          "end": 188.34,
+          "translation": "would be"
+        },
+        {
+          "word": "auch",
+          "start": 188.34,
+          "end": 188.98,
+          "translation": "also"
+        },
+        {
+          "word": "eine",
+          "start": 188.98,
+          "end": 189.58,
+          "translation": "one"
+        },
+        {
+          "word": "Zahlung",
+          "start": 189.58,
+          "end": 190.48,
+          "translation": "Payment"
+        },
+        {
+          "word": "in",
+          "start": 190.48,
+          "end": 190.76,
+          "translation": "in"
+        },
+        {
+          "word": "Höhe",
+          "start": 190.76,
+          "end": 191.34,
+          "translation": "Height"
+        },
+        {
+          "word": "von",
+          "start": 191.34,
+          "end": 191.68,
+          "translation": "from"
+        },
+        {
+          "word": "20.000",
+          "start": 191.68,
+          "end": 193.86,
+          "translation": "20.000"
+        },
+        {
+          "word": "Euro",
+          "start": 193.86,
+          "end": 194.42,
+          "translation": "Euro"
+        },
+        {
+          "word": "pro",
+          "start": 195.16,
+          "end": 195.56,
+          "translation": "per"
+        },
+        {
+          "word": "nicht",
+          "start": 195.56,
+          "end": 196.06,
+          "translation": "not"
+        },
+        {
+          "word": "aufgenommenem",
+          "start": 196.06,
+          "end": 197.88,
+          "translation": "recorded"
+        },
+        {
+          "word": "Migranten",
+          "start": 197.88,
+          "end": 198.94,
+          "translation": "Migrants"
+        },
+        {
+          "word": "in",
+          "start": 198.94,
+          "end": 199.5,
+          "translation": "in"
+        },
+        {
+          "word": "einen",
+          "start": 199.5,
+          "end": 200.16,
+          "translation": "one"
+        },
+        {
+          "word": "Solidaritätspool",
+          "start": 200.16,
+          "end": 201.81,
+          "translation": "Solidarity Fund"
+        },
+        {
+          "word": "möglich.",
+          "start": 201.81,
+          "end": 203.45,
+          "translation": "possible."
+        },
+        {
+          "word": "Anspruch",
+          "start": 203.45,
+          "end": 205.1,
+          "translation": "Claim"
+        },
+        {
+          "word": "auf",
+          "start": 205.1,
+          "end": 205.38,
+          "translation": "on"
+        },
+        {
+          "word": "finanzielle",
+          "start": 205.38,
+          "end": 206.46,
+          "translation": "financial"
+        },
+        {
+          "word": "Leistungen",
+          "start": 206.46,
+          "end": 207.36,
+          "translation": "Services"
+        },
+        {
+          "word": "daraus",
+          "start": 207.36,
+          "end": 208.16,
+          "translation": "from that"
+        },
+        {
+          "word": "haben",
+          "start": 208.16,
+          "end": 209.14,
+          "translation": "have"
+        },
+        {
+          "word": "Spanien,",
+          "start": 209.14,
+          "end": 210.12,
+          "translation": "Spain,"
+        },
+        {
+          "word": "Italien,",
+          "start": 210.48,
+          "end": 211.3,
+          "translation": "Italy,"
+        },
+        {
+          "word": "Griechenland",
+          "start": 211.8,
+          "end": 212.5,
+          "translation": "Greece"
+        },
+        {
+          "word": "und",
+          "start": 212.5,
+          "end": 213.26,
+          "translation": "and"
+        },
+        {
+          "word": "Zypern.",
+          "start": 213.26,
+          "end": 214.58,
+          "translation": "Cyprus."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Serbiens Ex-Präsident Vučić will Präsidentenwahl boykottieren",
+      "words": [
+        {
+          "word": "Serbiens",
+          "start": 214.58,
+          "end": 215.9,
+          "translation": "Serbia's"
+        },
+        {
+          "word": "Ex-Präsident",
+          "start": 215.9,
+          "end": 217.22,
+          "translation": "Ex-President"
+        },
+        {
+          "word": "Vučić",
+          "start": 217.22,
+          "end": 218.54,
+          "translation": "Vučić"
+        },
+        {
+          "word": "will",
+          "start": 218.54,
+          "end": 219.1,
+          "translation": "wants"
+        },
+        {
+          "word": "Präsidentenwahl",
+          "start": 219.1,
+          "end": 220.78,
+          "translation": "Presidential election"
+        },
+        {
+          "word": "boykottieren",
+          "start": 220.78,
+          "end": 222.26,
+          "translation": "boycott"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der frühere serbische Präsident Alexandar Vučić hat zum Boykott der vorgezogenen Präsidentschaftswahl am 27. Dezember aufgerufen. Es habe „keinen Sinn“, dass die SNS an dieser Wahl teilnehme, sagte Vučić serbischen Medien zufolge nach einer Sitzung des Parteivorstands in Belgrad. Alle Wähler sollten an diesem Tag zu Hause bleiben. Vučić darf nach zwei Amtszeiten bei der Wahl nicht mehr antreten. Er kündigte zudem an, dass seine SNS-Partei keinen Kandidaten aufstellen werde. Bei der Parlamentswahl am 25. Oktober landete Vučićs rechtsnationalistische SNS hinter der Studentenliste, die die absolute Mehrheit gewann.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 222.9,
+          "end": 223.2,
+          "translation": "The"
+        },
+        {
+          "word": "frühere",
+          "start": 223.2,
+          "end": 224.04,
+          "translation": "earlier"
+        },
+        {
+          "word": "serbische",
+          "start": 224.04,
+          "end": 224.94,
+          "translation": "Serbian"
+        },
+        {
+          "word": "Präsident",
+          "start": 224.94,
+          "end": 225.68,
+          "translation": "President"
+        },
+        {
+          "word": "Alexandar",
+          "start": 225.68,
+          "end": 226.93,
+          "translation": "Alexandar"
+        },
+        {
+          "word": "Vučić",
+          "start": 226.93,
+          "end": 228.18,
+          "translation": "Vučić"
+        },
+        {
+          "word": "hat",
+          "start": 228.18,
+          "end": 228.76,
+          "translation": "has"
+        },
+        {
+          "word": "zum",
+          "start": 228.76,
+          "end": 229.24,
+          "translation": "to the"
+        },
+        {
+          "word": "Boykott",
+          "start": 229.24,
+          "end": 230.02,
+          "translation": "Boycott"
+        },
+        {
+          "word": "der",
+          "start": 230.02,
+          "end": 230.52,
+          "translation": "the"
+        },
+        {
+          "word": "vorgezogenen",
+          "start": 230.52,
+          "end": 232.04,
+          "translation": "brought forward"
+        },
+        {
+          "word": "Präsidentschaftswahl",
+          "start": 232.04,
+          "end": 234.2,
+          "translation": "Presidential election"
+        },
+        {
+          "word": "am",
+          "start": 234.2,
+          "end": 234.82,
+          "translation": "on"
+        },
+        {
+          "word": "27.",
+          "start": 234.82,
+          "end": 235.86,
+          "translation": "27."
+        },
+        {
+          "word": "Dezember",
+          "start": 236.58,
+          "end": 237.4,
+          "translation": "December"
+        },
+        {
+          "word": "aufgerufen.",
+          "start": 237.4,
+          "end": 238.68,
+          "translation": "called."
+        },
+        {
+          "word": "Es",
+          "start": 239.26,
+          "end": 239.86,
+          "translation": "It"
+        },
+        {
+          "word": "habe",
+          "start": 239.86,
+          "end": 240.28,
+          "translation": "have"
+        },
+        {
+          "word": "„keinen",
+          "start": 240.28,
+          "end": 241.1,
+          "translation": "\"none"
+        },
+        {
+          "word": "Sinn“,",
+          "start": 241.1,
+          "end": 241.6,
+          "translation": "\"Meaning,\""
+        },
+        {
+          "word": "dass",
+          "start": 242.36,
+          "end": 242.52,
+          "translation": "that"
+        },
+        {
+          "word": "die",
+          "start": 242.52,
+          "end": 242.94,
+          "translation": "the"
+        },
+        {
+          "word": "SNS",
+          "start": 242.94,
+          "end": 244.34,
+          "translation": "SNS"
+        },
+        {
+          "word": "an",
+          "start": 244.34,
+          "end": 244.88,
+          "translation": "on"
+        },
+        {
+          "word": "dieser",
+          "start": 244.88,
+          "end": 245.48,
+          "translation": "this"
+        },
+        {
+          "word": "Wahl",
+          "start": 245.48,
+          "end": 245.98,
+          "translation": "Choice"
+        },
+        {
+          "word": "teilnehme,",
+          "start": 245.98,
+          "end": 247.72,
+          "translation": "participate,"
+        },
+        {
+          "word": "sagte",
+          "start": 247.72,
+          "end": 248.24,
+          "translation": "said"
+        },
+        {
+          "word": "Vučić",
+          "start": 248.24,
+          "end": 249.54,
+          "translation": "Vučić"
+        },
+        {
+          "word": "serbischen",
+          "start": 249.54,
+          "end": 250.26,
+          "translation": "Serbian"
+        },
+        {
+          "word": "Medien",
+          "start": 250.26,
+          "end": 250.84,
+          "translation": "Media"
+        },
+        {
+          "word": "zufolge",
+          "start": 250.84,
+          "end": 251.94,
+          "translation": "according to"
+        },
+        {
+          "word": "nach",
+          "start": 252.62,
+          "end": 252.78,
+          "translation": "to"
+        },
+        {
+          "word": "einer",
+          "start": 252.78,
+          "end": 253.38,
+          "translation": "one"
+        },
+        {
+          "word": "Sitzung",
+          "start": 253.38,
+          "end": 254.12,
+          "translation": "Session"
+        },
+        {
+          "word": "des",
+          "start": 254.12,
+          "end": 254.5,
+          "translation": "of the"
+        },
+        {
+          "word": "Parteivorstands",
+          "start": 254.5,
+          "end": 256.52,
+          "translation": "Party Executive Committee"
+        },
+        {
+          "word": "in",
+          "start": 256.52,
+          "end": 257.02,
+          "translation": "in"
+        },
+        {
+          "word": "Belgrad.",
+          "start": 257.02,
+          "end": 257.86,
+          "translation": "Belgrade."
+        },
+        {
+          "word": "Alle",
+          "start": 258.7,
+          "end": 259.38,
+          "translation": "All"
+        },
+        {
+          "word": "Wähler",
+          "start": 259.38,
+          "end": 260.02,
+          "translation": "Voters"
+        },
+        {
+          "word": "sollten",
+          "start": 260.02,
+          "end": 260.58,
+          "translation": "should"
+        },
+        {
+          "word": "an",
+          "start": 260.58,
+          "end": 261.0,
+          "translation": "on"
+        },
+        {
+          "word": "diesem",
+          "start": 261.0,
+          "end": 261.58,
+          "translation": "this"
+        },
+        {
+          "word": "Tag",
+          "start": 261.58,
+          "end": 262.14,
+          "translation": "Day"
+        },
+        {
+          "word": "zu",
+          "start": 262.14,
+          "end": 262.76,
+          "translation": "to"
+        },
+        {
+          "word": "Hause",
+          "start": 262.76,
+          "end": 263.32,
+          "translation": "Home"
+        },
+        {
+          "word": "bleiben.",
+          "start": 263.32,
+          "end": 263.92,
+          "translation": "remain."
+        },
+        {
+          "word": "Vučić",
+          "start": 263.92,
+          "end": 265.23,
+          "translation": "Vučić"
+        },
+        {
+          "word": "darf",
+          "start": 265.23,
+          "end": 266.54,
+          "translation": "may"
+        },
+        {
+          "word": "nach",
+          "start": 266.54,
+          "end": 266.76,
+          "translation": "to"
+        },
+        {
+          "word": "zwei",
+          "start": 266.76,
+          "end": 267.4,
+          "translation": "two"
+        },
+        {
+          "word": "Amtszeiten",
+          "start": 267.4,
+          "end": 268.68,
+          "translation": "Terms of Office"
+        },
+        {
+          "word": "bei",
+          "start": 268.68,
+          "end": 269.38,
+          "translation": "with"
+        },
+        {
+          "word": "der",
+          "start": 269.38,
+          "end": 269.62,
+          "translation": "the"
+        },
+        {
+          "word": "Wahl",
+          "start": 269.62,
+          "end": 269.92,
+          "translation": "Choice"
+        },
+        {
+          "word": "nicht",
+          "start": 269.92,
+          "end": 270.36,
+          "translation": "not"
+        },
+        {
+          "word": "mehr",
+          "start": 270.36,
+          "end": 270.96,
+          "translation": "more"
+        },
+        {
+          "word": "antreten.",
+          "start": 270.96,
+          "end": 271.98,
+          "translation": "compete."
+        },
+        {
+          "word": "Er",
+          "start": 272.94,
+          "end": 273.26,
+          "translation": "He"
+        },
+        {
+          "word": "kündigte",
+          "start": 273.26,
+          "end": 274.02,
+          "translation": "announced"
+        },
+        {
+          "word": "zudem",
+          "start": 274.02,
+          "end": 274.8,
+          "translation": "also"
+        },
+        {
+          "word": "an,",
+          "start": 274.8,
+          "end": 275.3,
+          "translation": "to,"
+        },
+        {
+          "word": "dass",
+          "start": 275.74,
+          "end": 275.96,
+          "translation": "that"
+        },
+        {
+          "word": "seine",
+          "start": 275.96,
+          "end": 276.6,
+          "translation": "his"
+        },
+        {
+          "word": "SNS-Partei",
+          "start": 276.6,
+          "end": 278.88,
+          "translation": "SNS Party"
+        },
+        {
+          "word": "keinen",
+          "start": 278.88,
+          "end": 279.84,
+          "translation": "none"
+        },
+        {
+          "word": "Kandidaten",
+          "start": 279.84,
+          "end": 281.12,
+          "translation": "Candidates"
+        },
+        {
+          "word": "aufstellen",
+          "start": 281.12,
+          "end": 282.16,
+          "translation": "set up"
+        },
+        {
+          "word": "werde.",
+          "start": 282.16,
+          "end": 282.84,
+          "translation": "will."
+        },
+        {
+          "word": "Bei",
+          "start": 283.76,
+          "end": 284.22,
+          "translation": "With"
+        },
+        {
+          "word": "der",
+          "start": 284.22,
+          "end": 284.48,
+          "translation": "the"
+        },
+        {
+          "word": "Parlamentswahl",
+          "start": 284.48,
+          "end": 285.88,
+          "translation": "Parliamentary election"
+        },
+        {
+          "word": "am",
+          "start": 285.88,
+          "end": 286.38,
+          "translation": "on"
+        },
+        {
+          "word": "25.",
+          "start": 286.38,
+          "end": 287.2,
+          "translation": "25."
+        },
+        {
+          "word": "Oktober",
+          "start": 287.9,
+          "end": 288.78,
+          "translation": "october"
+        },
+        {
+          "word": "landete",
+          "start": 288.78,
+          "end": 290.08,
+          "translation": "landed"
+        },
+        {
+          "word": "Vučićs",
+          "start": 290.08,
+          "end": 291.22,
+          "translation": "Vučić's"
+        },
+        {
+          "word": "rechtsnationalistische",
+          "start": 291.22,
+          "end": 293.44,
+          "translation": "right-wing nationalist"
+        },
+        {
+          "word": "SNS",
+          "start": 293.44,
+          "end": 294.74,
+          "translation": "SNS"
+        },
+        {
+          "word": "hinter",
+          "start": 294.74,
+          "end": 295.66,
+          "translation": "behind"
+        },
+        {
+          "word": "der",
+          "start": 295.66,
+          "end": 296.12,
+          "translation": "the"
+        },
+        {
+          "word": "Studentenliste,",
+          "start": 296.12,
+          "end": 297.88,
+          "translation": "List of students,"
+        },
+        {
+          "word": "die",
+          "start": 298.2,
+          "end": 298.52,
+          "translation": "the"
+        },
+        {
+          "word": "die",
+          "start": 298.52,
+          "end": 298.76,
+          "translation": "the"
+        },
+        {
+          "word": "absolute",
+          "start": 298.76,
+          "end": 299.6,
+          "translation": "absolute"
+        },
+        {
+          "word": "Mehrheit",
+          "start": 299.6,
+          "end": 300.76,
+          "translation": "Majority"
+        },
+        {
+          "word": "gewann.",
+          "start": 300.76,
+          "end": 301.38,
+          "translation": "won."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "EU genehmigt Förderung von nachhaltigem Flugtreibstoff",
+      "words": [
+        {
+          "word": "EU",
+          "start": 302.52,
+          "end": 303.18,
+          "translation": "EU"
+        },
+        {
+          "word": "genehmigt",
+          "start": 303.18,
+          "end": 304.15,
+          "translation": "approved"
+        },
+        {
+          "word": "Förderung",
+          "start": 304.15,
+          "end": 305.12,
+          "translation": "Promotion"
+        },
+        {
+          "word": "von",
+          "start": 305.12,
+          "end": 305.42,
+          "translation": "from"
+        },
+        {
+          "word": "nachhaltigem",
+          "start": 305.42,
+          "end": 306.98,
+          "translation": "sustainable"
+        },
+        {
+          "word": "Flugtreibstoff",
+          "start": 306.98,
+          "end": 308.6,
+          "translation": "Aviation fuel"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Deutschland, Österreich und Luxemburg dürfen synthetisches Kerosin mit einem gemeinsamen Programm in Milliardenhöhe fördern. Die EU-Kommission in Brüssel gab grünes Licht für das Vorhaben, das staatliche Beihilfen in Höhe von 2,1 Milliarden Euro für den Ausbau der Produktion und die Nutzung des Kraftstoffs vorsieht. Synthetisches Kerosin wird mithilfe von erneuerbarem Strom aus Wasserstoff und CO2 hergestellt. Es spart nach Angaben der Kommission mindestens 70 Prozent der Treibhausgasemissionen ein. Laut einer Vorgabe der Europäischen Union sind Fluggesellschaften verpflichtet, schrittweise einen immer höheren Anteil nachhaltiger Kraftstoffe zu tanken.",
+      "words": [
+        {
+          "word": "Deutschland,",
+          "start": 309.34,
+          "end": 310.12,
+          "translation": "Germany,"
+        },
+        {
+          "word": "Österreich",
+          "start": 310.6,
+          "end": 311.12,
+          "translation": "Austria"
+        },
+        {
+          "word": "und",
+          "start": 311.12,
+          "end": 311.84,
+          "translation": "and"
+        },
+        {
+          "word": "Luxemburg",
+          "start": 311.84,
+          "end": 313.04,
+          "translation": "Luxembourg"
+        },
+        {
+          "word": "dürfen",
+          "start": 313.04,
+          "end": 314.18,
+          "translation": "may"
+        },
+        {
+          "word": "synthetisches",
+          "start": 314.18,
+          "end": 315.8,
+          "translation": "synthetic"
+        },
+        {
+          "word": "Kerosin",
+          "start": 315.8,
+          "end": 317.0,
+          "translation": "Kerosene"
+        },
+        {
+          "word": "mit",
+          "start": 317.0,
+          "end": 317.74,
+          "translation": "with"
+        },
+        {
+          "word": "einem",
+          "start": 317.74,
+          "end": 318.32,
+          "translation": "one"
+        },
+        {
+          "word": "gemeinsamen",
+          "start": 318.32,
+          "end": 319.46,
+          "translation": "common"
+        },
+        {
+          "word": "Programm",
+          "start": 319.46,
+          "end": 320.18,
+          "translation": "Program"
+        },
+        {
+          "word": "in",
+          "start": 320.18,
+          "end": 320.96,
+          "translation": "in"
+        },
+        {
+          "word": "Milliardenhöhe",
+          "start": 320.96,
+          "end": 322.56,
+          "translation": "Billions"
+        },
+        {
+          "word": "fördern.",
+          "start": 322.56,
+          "end": 323.18,
+          "translation": "promote."
+        },
+        {
+          "word": "Die",
+          "start": 323.98,
+          "end": 324.4,
+          "translation": "The"
+        },
+        {
+          "word": "EU-Kommission",
+          "start": 324.4,
+          "end": 325.94,
+          "translation": "EU Commission"
+        },
+        {
+          "word": "in",
+          "start": 325.94,
+          "end": 326.5,
+          "translation": "in"
+        },
+        {
+          "word": "Brüssel",
+          "start": 326.5,
+          "end": 327.16,
+          "translation": "Brussels"
+        },
+        {
+          "word": "gab",
+          "start": 327.16,
+          "end": 328.06,
+          "translation": "gave"
+        },
+        {
+          "word": "grünes",
+          "start": 328.06,
+          "end": 329.04,
+          "translation": "green"
+        },
+        {
+          "word": "Licht",
+          "start": 329.04,
+          "end": 329.42,
+          "translation": "Light"
+        },
+        {
+          "word": "für",
+          "start": 329.42,
+          "end": 329.8,
+          "translation": "for"
+        },
+        {
+          "word": "das",
+          "start": 329.8,
+          "end": 330.14,
+          "translation": "the"
+        },
+        {
+          "word": "Vorhaben,",
+          "start": 330.14,
+          "end": 331.22,
+          "translation": "Project,"
+        },
+        {
+          "word": "das",
+          "start": 331.68,
+          "end": 331.94,
+          "translation": "the"
+        },
+        {
+          "word": "staatliche",
+          "start": 331.94,
+          "end": 332.98,
+          "translation": "state"
+        },
+        {
+          "word": "Beihilfen",
+          "start": 332.98,
+          "end": 334.28,
+          "translation": "Subsidies"
+        },
+        {
+          "word": "in",
+          "start": 334.28,
+          "end": 335.02,
+          "translation": "in"
+        },
+        {
+          "word": "Höhe",
+          "start": 335.02,
+          "end": 335.54,
+          "translation": "Height"
+        },
+        {
+          "word": "von",
+          "start": 335.54,
+          "end": 335.82,
+          "translation": "from"
+        },
+        {
+          "word": "2,1",
+          "start": 335.82,
+          "end": 337.46,
+          "translation": "2,1"
+        },
+        {
+          "word": "Milliarden",
+          "start": 337.46,
+          "end": 338.18,
+          "translation": "billion"
+        },
+        {
+          "word": "Euro",
+          "start": 338.18,
+          "end": 339.32,
+          "translation": "Euro"
+        },
+        {
+          "word": "für",
+          "start": 339.32,
+          "end": 340.22,
+          "translation": "for"
+        },
+        {
+          "word": "den",
+          "start": 340.22,
+          "end": 340.52,
+          "translation": "the"
+        },
+        {
+          "word": "Ausbau",
+          "start": 340.52,
+          "end": 341.28,
+          "translation": "Expansion"
+        },
+        {
+          "word": "der",
+          "start": 341.28,
+          "end": 341.72,
+          "translation": "the"
+        },
+        {
+          "word": "Produktion",
+          "start": 341.72,
+          "end": 342.86,
+          "translation": "Production"
+        },
+        {
+          "word": "und",
+          "start": 342.86,
+          "end": 343.82,
+          "translation": "and"
+        },
+        {
+          "word": "die",
+          "start": 343.82,
+          "end": 344.26,
+          "translation": "the"
+        },
+        {
+          "word": "Nutzung",
+          "start": 344.26,
+          "end": 345.1,
+          "translation": "Utilization"
+        },
+        {
+          "word": "des",
+          "start": 345.1,
+          "end": 345.4,
+          "translation": "of the"
+        },
+        {
+          "word": "Kraftstoffs",
+          "start": 345.4,
+          "end": 346.48,
+          "translation": "Fuel"
+        },
+        {
+          "word": "vorsieht.",
+          "start": 346.48,
+          "end": 347.62,
+          "translation": "provides for."
+        },
+        {
+          "word": "Synthetisches",
+          "start": 347.62,
+          "end": 349.9,
+          "translation": "Synthetic"
+        },
+        {
+          "word": "Kerosin",
+          "start": 349.9,
+          "end": 350.96,
+          "translation": "Kerosene"
+        },
+        {
+          "word": "wird",
+          "start": 350.96,
+          "end": 351.7,
+          "translation": "becomes"
+        },
+        {
+          "word": "mithilfe",
+          "start": 351.7,
+          "end": 352.72,
+          "translation": "with the help of"
+        },
+        {
+          "word": "von",
+          "start": 352.72,
+          "end": 353.26,
+          "translation": "from"
+        },
+        {
+          "word": "erneuerbarem",
+          "start": 353.26,
+          "end": 354.8,
+          "translation": "renewable"
+        },
+        {
+          "word": "Strom",
+          "start": 354.8,
+          "end": 355.42,
+          "translation": "Electricity"
+        },
+        {
+          "word": "aus",
+          "start": 355.42,
+          "end": 356.52,
+          "translation": "from"
+        },
+        {
+          "word": "Wasserstoff",
+          "start": 356.52,
+          "end": 357.62,
+          "translation": "Hydrogen"
+        },
+        {
+          "word": "und",
+          "start": 357.62,
+          "end": 358.76,
+          "translation": "and"
+        },
+        {
+          "word": "CO2",
+          "start": 358.76,
+          "end": 360.12,
+          "translation": "CO2"
+        },
+        {
+          "word": "hergestellt.",
+          "start": 360.12,
+          "end": 361.28,
+          "translation": "manufactured."
+        },
+        {
+          "word": "Es",
+          "start": 361.98,
+          "end": 362.68,
+          "translation": "It"
+        },
+        {
+          "word": "spart",
+          "start": 362.68,
+          "end": 363.36,
+          "translation": "saves"
+        },
+        {
+          "word": "nach",
+          "start": 363.36,
+          "end": 363.82,
+          "translation": "to"
+        },
+        {
+          "word": "Angaben",
+          "start": 363.82,
+          "end": 364.76,
+          "translation": "Details"
+        },
+        {
+          "word": "der",
+          "start": 364.76,
+          "end": 365.14,
+          "translation": "the"
+        },
+        {
+          "word": "Kommission",
+          "start": 365.14,
+          "end": 365.94,
+          "translation": "Commission"
+        },
+        {
+          "word": "mindestens",
+          "start": 365.94,
+          "end": 367.58,
+          "translation": "at least"
+        },
+        {
+          "word": "70",
+          "start": 367.58,
+          "end": 368.58,
+          "translation": "70"
+        },
+        {
+          "word": "Prozent",
+          "start": 368.58,
+          "end": 369.28,
+          "translation": "Percent"
+        },
+        {
+          "word": "der",
+          "start": 369.28,
+          "end": 370.2,
+          "translation": "the"
+        },
+        {
+          "word": "Treibhausgasemissionen",
+          "start": 370.2,
+          "end": 373.36,
+          "translation": "Greenhouse gas emissions"
+        },
+        {
+          "word": "ein.",
+          "start": 373.36,
+          "end": 373.7,
+          "translation": "in."
+        },
+        {
+          "word": "Laut",
+          "start": 374.6,
+          "end": 375.22,
+          "translation": "According to"
+        },
+        {
+          "word": "einer",
+          "start": 375.22,
+          "end": 375.74,
+          "translation": "one"
+        },
+        {
+          "word": "Vorgabe",
+          "start": 375.74,
+          "end": 376.8,
+          "translation": "Specification"
+        },
+        {
+          "word": "der",
+          "start": 376.8,
+          "end": 377.26,
+          "translation": "the"
+        },
+        {
+          "word": "Europäischen",
+          "start": 377.26,
+          "end": 378.62,
+          "translation": "European"
+        },
+        {
+          "word": "Union",
+          "start": 378.62,
+          "end": 379.4,
+          "translation": "Union"
+        },
+        {
+          "word": "sind",
+          "start": 379.4,
+          "end": 380.54,
+          "translation": "are"
+        },
+        {
+          "word": "Fluggesellschaften",
+          "start": 380.54,
+          "end": 382.48,
+          "translation": "Airlines"
+        },
+        {
+          "word": "verpflichtet,",
+          "start": 382.48,
+          "end": 383.56,
+          "translation": "committed,"
+        },
+        {
+          "word": "schrittweise",
+          "start": 383.56,
+          "end": 385.02,
+          "translation": "step by step"
+        },
+        {
+          "word": "einen",
+          "start": 385.02,
+          "end": 385.66,
+          "translation": "one"
+        },
+        {
+          "word": "immer",
+          "start": 385.66,
+          "end": 386.28,
+          "translation": "always"
+        },
+        {
+          "word": "höheren",
+          "start": 386.28,
+          "end": 387.16,
+          "translation": "higher"
+        },
+        {
+          "word": "Anteil",
+          "start": 387.16,
+          "end": 387.9,
+          "translation": "Share"
+        },
+        {
+          "word": "nachhaltiger",
+          "start": 387.9,
+          "end": 389.46,
+          "translation": "more sustainable"
+        },
+        {
+          "word": "Kraftstoffe",
+          "start": 389.46,
+          "end": 390.66,
+          "translation": "Fuels"
+        },
+        {
+          "word": "zu",
+          "start": 390.66,
+          "end": 391.06,
+          "translation": "to"
+        },
+        {
+          "word": "tanken.",
+          "start": 391.06,
+          "end": 391.86,
+          "translation": "refuel."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Deutscher wird Leiter der EU-Polizeibehörde Europol",
+      "words": [
+        {
+          "word": "Deutscher",
+          "start": 391.86,
+          "end": 393.34,
+          "translation": "German"
+        },
+        {
+          "word": "wird",
+          "start": 393.34,
+          "end": 394.14,
+          "translation": "becomes"
+        },
+        {
+          "word": "Leiter",
+          "start": 394.14,
+          "end": 394.9,
+          "translation": "Manager"
+        },
+        {
+          "word": "der",
+          "start": 394.9,
+          "end": 395.52,
+          "translation": "the"
+        },
+        {
+          "word": "EU-Polizeibehörde",
+          "start": 395.52,
+          "end": 398.2,
+          "translation": "EU Police Agency"
+        },
+        {
+          "word": "Europol",
+          "start": 398.2,
+          "end": 399.54,
+          "translation": "Europol"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die EU-Länder haben den deutschen Beamten Jürgen Ebner zum Chef der europäischen Polizeibehörde Europol ernannt. Ebner soll sein Amt am 16. Dezember offiziell antreten und ist zunächst für vier Jahre gewählt, wie der Rat der Mitgliedsländer mitteilte. Nach Angaben von Europol ist der 1966 geborene Ebner seit November 2019 stellvertretender Direktor der Behörde. Kommissarisch führt er sie nach Ablauf des Mandats der ehemaligen Europol-Chefin Catherine De Bolle bereits seit Mai dieses Jahres. Europol mit Sitz in Den Haag unterstützt die nationalen Polizeibehörden der EU-Staaten im Kampf gegen grenzüberschreitende Kriminalität und Terrorismus.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 399.92,
+          "end": 400.38,
+          "translation": "The"
+        },
+        {
+          "word": "EU-Länder",
+          "start": 400.38,
+          "end": 401.7,
+          "translation": "EU countries"
+        },
+        {
+          "word": "haben",
+          "start": 401.7,
+          "end": 402.2,
+          "translation": "have"
+        },
+        {
+          "word": "den",
+          "start": 402.2,
+          "end": 402.62,
+          "translation": "the"
+        },
+        {
+          "word": "deutschen",
+          "start": 402.62,
+          "end": 403.3,
+          "translation": "German"
+        },
+        {
+          "word": "Beamten",
+          "start": 403.3,
+          "end": 404.26,
+          "translation": "Civil servants"
+        },
+        {
+          "word": "Jürgen",
+          "start": 404.26,
+          "end": 405.16,
+          "translation": "Jürgen"
+        },
+        {
+          "word": "Ebner",
+          "start": 405.16,
+          "end": 405.82,
+          "translation": "Ebner"
+        },
+        {
+          "word": "zum",
+          "start": 405.82,
+          "end": 406.68,
+          "translation": "to the"
+        },
+        {
+          "word": "Chef",
+          "start": 406.68,
+          "end": 407.12,
+          "translation": "Boss"
+        },
+        {
+          "word": "der",
+          "start": 407.12,
+          "end": 407.6,
+          "translation": "the"
+        },
+        {
+          "word": "europäischen",
+          "start": 407.6,
+          "end": 408.96,
+          "translation": "european"
+        },
+        {
+          "word": "Polizeibehörde",
+          "start": 408.96,
+          "end": 410.72,
+          "translation": "Police Department"
+        },
+        {
+          "word": "Europol",
+          "start": 410.72,
+          "end": 412.02,
+          "translation": "Europol"
+        },
+        {
+          "word": "ernannt.",
+          "start": 412.02,
+          "end": 412.82,
+          "translation": "appointed."
+        },
+        {
+          "word": "Ebner",
+          "start": 413.82,
+          "end": 414.4,
+          "translation": "Ebner"
+        },
+        {
+          "word": "soll",
+          "start": 414.4,
+          "end": 414.94,
+          "translation": "should"
+        },
+        {
+          "word": "sein",
+          "start": 414.94,
+          "end": 415.44,
+          "translation": "be"
+        },
+        {
+          "word": "Amt",
+          "start": 415.44,
+          "end": 416.0,
+          "translation": "Office"
+        },
+        {
+          "word": "am",
+          "start": 416.0,
+          "end": 416.32,
+          "translation": "on"
+        },
+        {
+          "word": "16.",
+          "start": 416.32,
+          "end": 416.82,
+          "translation": "16."
+        },
+        {
+          "word": "Dezember",
+          "start": 417.34,
+          "end": 418.28,
+          "translation": "December"
+        },
+        {
+          "word": "offiziell",
+          "start": 418.28,
+          "end": 419.54,
+          "translation": "official"
+        },
+        {
+          "word": "antreten",
+          "start": 419.54,
+          "end": 420.42,
+          "translation": "compete"
+        },
+        {
+          "word": "und",
+          "start": 420.42,
+          "end": 421.32,
+          "translation": "and"
+        },
+        {
+          "word": "ist",
+          "start": 421.32,
+          "end": 421.72,
+          "translation": "is"
+        },
+        {
+          "word": "zunächst",
+          "start": 421.72,
+          "end": 422.36,
+          "translation": "first"
+        },
+        {
+          "word": "für",
+          "start": 422.36,
+          "end": 422.9,
+          "translation": "for"
+        },
+        {
+          "word": "vier",
+          "start": 422.9,
+          "end": 423.46,
+          "translation": "four"
+        },
+        {
+          "word": "Jahre",
+          "start": 423.46,
+          "end": 424.08,
+          "translation": "years"
+        },
+        {
+          "word": "gewählt,",
+          "start": 424.08,
+          "end": 424.86,
+          "translation": "elected,"
+        },
+        {
+          "word": "wie",
+          "start": 425.54,
+          "end": 425.86,
+          "translation": "like"
+        },
+        {
+          "word": "der",
+          "start": 425.86,
+          "end": 426.04,
+          "translation": "the"
+        },
+        {
+          "word": "Rat",
+          "start": 426.04,
+          "end": 426.42,
+          "translation": "Council"
+        },
+        {
+          "word": "der",
+          "start": 426.42,
+          "end": 426.84,
+          "translation": "the"
+        },
+        {
+          "word": "Mitgliedsländer",
+          "start": 426.84,
+          "end": 428.14,
+          "translation": "Member countries"
+        },
+        {
+          "word": "mitteilte.",
+          "start": 428.14,
+          "end": 429.26,
+          "translation": "announced."
+        },
+        {
+          "word": "Nach",
+          "start": 429.84,
+          "end": 430.54,
+          "translation": "After"
+        },
+        {
+          "word": "Angaben",
+          "start": 430.54,
+          "end": 431.48,
+          "translation": "Details"
+        },
+        {
+          "word": "von",
+          "start": 431.48,
+          "end": 431.9,
+          "translation": "from"
+        },
+        {
+          "word": "Europol",
+          "start": 431.9,
+          "end": 433.04,
+          "translation": "Europol"
+        },
+        {
+          "word": "ist",
+          "start": 433.04,
+          "end": 433.72,
+          "translation": "is"
+        },
+        {
+          "word": "der",
+          "start": 433.72,
+          "end": 434.16,
+          "translation": "the"
+        },
+        {
+          "word": "1966",
+          "start": 434.16,
+          "end": 435.9,
+          "translation": "1966"
+        },
+        {
+          "word": "geborene",
+          "start": 435.9,
+          "end": 437.88,
+          "translation": "born"
+        },
+        {
+          "word": "Ebner",
+          "start": 437.88,
+          "end": 438.58,
+          "translation": "Ebner"
+        },
+        {
+          "word": "seit",
+          "start": 438.58,
+          "end": 439.62,
+          "translation": "since"
+        },
+        {
+          "word": "November",
+          "start": 439.62,
+          "end": 440.42,
+          "translation": "november"
+        },
+        {
+          "word": "2019",
+          "start": 440.42,
+          "end": 442.46,
+          "translation": "2019"
+        },
+        {
+          "word": "stellvertretender",
+          "start": 442.46,
+          "end": 444.86,
+          "translation": "deputy"
+        },
+        {
+          "word": "Direktor",
+          "start": 444.86,
+          "end": 445.82,
+          "translation": "Director"
+        },
+        {
+          "word": "der",
+          "start": 445.82,
+          "end": 446.26,
+          "translation": "the"
+        },
+        {
+          "word": "Behörde.",
+          "start": 446.26,
+          "end": 447.12,
+          "translation": "Government agency."
+        },
+        {
+          "word": "Kommissarisch",
+          "start": 447.12,
+          "end": 449.28,
+          "translation": "Acting"
+        },
+        {
+          "word": "führt",
+          "start": 449.28,
+          "end": 449.88,
+          "translation": "leads"
+        },
+        {
+          "word": "er",
+          "start": 449.88,
+          "end": 450.26,
+          "translation": "he"
+        },
+        {
+          "word": "sie",
+          "start": 450.26,
+          "end": 450.56,
+          "translation": "them"
+        },
+        {
+          "word": "nach",
+          "start": 450.56,
+          "end": 450.98,
+          "translation": "to"
+        },
+        {
+          "word": "Ablauf",
+          "start": 450.98,
+          "end": 451.7,
+          "translation": "Procedure"
+        },
+        {
+          "word": "des",
+          "start": 451.7,
+          "end": 452.2,
+          "translation": "of the"
+        },
+        {
+          "word": "Mandats",
+          "start": 452.2,
+          "end": 452.88,
+          "translation": "Mandate"
+        },
+        {
+          "word": "der",
+          "start": 452.88,
+          "end": 453.84,
+          "translation": "the"
+        },
+        {
+          "word": "ehemaligen",
+          "start": 453.84,
+          "end": 455.08,
+          "translation": "former"
+        },
+        {
+          "word": "Europol-Chefin",
+          "start": 455.08,
+          "end": 456.76,
+          "translation": "Head of Europol"
+        },
+        {
+          "word": "Catherine",
+          "start": 456.76,
+          "end": 457.5,
+          "translation": "Catherine"
+        },
+        {
+          "word": "De",
+          "start": 457.5,
+          "end": 458.24,
+          "translation": "De"
+        },
+        {
+          "word": "Bolle",
+          "start": 458.24,
+          "end": 458.82,
+          "translation": "Bolle"
+        },
+        {
+          "word": "bereits",
+          "start": 458.82,
+          "end": 459.8,
+          "translation": "already"
+        },
+        {
+          "word": "seit",
+          "start": 459.8,
+          "end": 460.44,
+          "translation": "since"
+        },
+        {
+          "word": "Mai",
+          "start": 460.44,
+          "end": 460.92,
+          "translation": "May"
+        },
+        {
+          "word": "dieses",
+          "start": 460.92,
+          "end": 461.7,
+          "translation": "this"
+        },
+        {
+          "word": "Jahres.",
+          "start": 461.7,
+          "end": 462.44,
+          "translation": "Annual."
+        },
+        {
+          "word": "Europol",
+          "start": 462.44,
+          "end": 464.74,
+          "translation": "Europol"
+        },
+        {
+          "word": "mit",
+          "start": 464.74,
+          "end": 464.98,
+          "translation": "with"
+        },
+        {
+          "word": "Sitz",
+          "start": 464.98,
+          "end": 465.42,
+          "translation": "Seat"
+        },
+        {
+          "word": "in",
+          "start": 465.42,
+          "end": 465.88,
+          "translation": "in"
+        },
+        {
+          "word": "Den",
+          "start": 465.88,
+          "end": 466.18,
+          "translation": "The"
+        },
+        {
+          "word": "Haag",
+          "start": 466.18,
+          "end": 466.76,
+          "translation": "Hague"
+        },
+        {
+          "word": "unterstützt",
+          "start": 466.76,
+          "end": 468.2,
+          "translation": "Supports"
+        },
+        {
+          "word": "die",
+          "start": 468.2,
+          "end": 468.54,
+          "translation": "the"
+        },
+        {
+          "word": "nationalen",
+          "start": 468.54,
+          "end": 469.9,
+          "translation": "national"
+        },
+        {
+          "word": "Polizeibehörden",
+          "start": 469.9,
+          "end": 471.54,
+          "translation": "Law enforcement agencies"
+        },
+        {
+          "word": "der",
+          "start": 471.54,
+          "end": 472.22,
+          "translation": "the"
+        },
+        {
+          "word": "EU-Staaten",
+          "start": 472.22,
+          "end": 473.86,
+          "translation": "EU countries"
+        },
+        {
+          "word": "im",
+          "start": 473.86,
+          "end": 474.64,
+          "translation": "in the"
+        },
+        {
+          "word": "Kampf",
+          "start": 474.64,
+          "end": 475.28,
+          "translation": "Fight"
+        },
+        {
+          "word": "gegen",
+          "start": 475.28,
+          "end": 475.78,
+          "translation": "vs."
+        },
+        {
+          "word": "grenzüberschreitende",
+          "start": 475.78,
+          "end": 477.88,
+          "translation": "cross-border"
+        },
+        {
+          "word": "Kriminalität",
+          "start": 477.88,
+          "end": 479.34,
+          "translation": "Crime"
+        },
+        {
+          "word": "und",
+          "start": 479.34,
+          "end": 480.24,
+          "translation": "and"
+        },
+        {
+          "word": "Terrorismus.",
+          "start": 480.24,
+          "end": 481.52,
+          "translation": "Terrorism."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Deutschland plant Erinnerungsort zur Kolonialgeschichte",
+      "words": [
+        {
+          "word": "Deutschland",
+          "start": 482.52,
+          "end": 483.32,
+          "translation": "Germany"
+        },
+        {
+          "word": "plant",
+          "start": 483.32,
+          "end": 484.02,
+          "translation": "plans"
+        },
+        {
+          "word": "Erinnerungsort",
+          "start": 484.02,
+          "end": 485.82,
+          "translation": "Memorial Site"
+        },
+        {
+          "word": "zur",
+          "start": 485.82,
+          "end": 486.54,
+          "translation": "to the"
+        },
+        {
+          "word": "Kolonialgeschichte",
+          "start": 486.54,
+          "end": 488.64,
+          "translation": "Colonial History"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "In Bremen soll ein zentraler Ort zur Erinnerung an das Unrecht in der deutschen Kolonialzeit entstehen. Das geht aus einem Papier hervor, das Kulturstaatsminister Wolfram Weimer an die Mitglieder des Kulturausschusses im Bundestag verschickt hat. Bremen sei neben Hamburg und Berlin ein Zentrum kolonialer Aktivitäten gewesen, heißt es in dem Dokument. Der neue Erinnerungsort solle „Raum für die Auseinandersetzung mit historischer Verantwortung eröffnen“. Das Deutsche Reich unterhielt von 1884 bis zum Ende des Ersten Weltkriegs ein Kolonialreich in Afrika, Asien und dem Pazifik. Es war flächenmäßig das drittgrößte der Welt.",
+      "words": [
+        {
+          "word": "In",
+          "start": 489.12,
+          "end": 489.52,
+          "translation": "In"
+        },
+        {
+          "word": "Bremen",
+          "start": 489.52,
+          "end": 490.22,
+          "translation": "Bremen"
+        },
+        {
+          "word": "soll",
+          "start": 490.22,
+          "end": 490.6,
+          "translation": "should"
+        },
+        {
+          "word": "ein",
+          "start": 490.6,
+          "end": 491.08,
+          "translation": "a"
+        },
+        {
+          "word": "zentraler",
+          "start": 491.08,
+          "end": 492.16,
+          "translation": "more central"
+        },
+        {
+          "word": "Ort",
+          "start": 492.16,
+          "end": 492.66,
+          "translation": "Location"
+        },
+        {
+          "word": "zur",
+          "start": 492.66,
+          "end": 493.36,
+          "translation": "to the"
+        },
+        {
+          "word": "Erinnerung",
+          "start": 493.36,
+          "end": 494.6,
+          "translation": "Reminder"
+        },
+        {
+          "word": "an",
+          "start": 494.6,
+          "end": 494.84,
+          "translation": "on"
+        },
+        {
+          "word": "das",
+          "start": 494.84,
+          "end": 495.24,
+          "translation": "the"
+        },
+        {
+          "word": "Unrecht",
+          "start": 495.24,
+          "end": 495.94,
+          "translation": "Injustice"
+        },
+        {
+          "word": "in",
+          "start": 495.94,
+          "end": 496.48,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 496.48,
+          "end": 496.72,
+          "translation": "the"
+        },
+        {
+          "word": "deutschen",
+          "start": 496.72,
+          "end": 497.42,
+          "translation": "German"
+        },
+        {
+          "word": "Kolonialzeit",
+          "start": 497.42,
+          "end": 499.06,
+          "translation": "Colonial Era"
+        },
+        {
+          "word": "entstehen.",
+          "start": 499.06,
+          "end": 500.18,
+          "translation": "are created."
+        },
+        {
+          "word": "Das",
+          "start": 500.76,
+          "end": 501.42,
+          "translation": "The"
+        },
+        {
+          "word": "geht",
+          "start": 501.42,
+          "end": 501.86,
+          "translation": "goes"
+        },
+        {
+          "word": "aus",
+          "start": 501.86,
+          "end": 502.32,
+          "translation": "from"
+        },
+        {
+          "word": "einem",
+          "start": 502.32,
+          "end": 502.7,
+          "translation": "one"
+        },
+        {
+          "word": "Papier",
+          "start": 502.7,
+          "end": 503.4,
+          "translation": "Paper"
+        },
+        {
+          "word": "hervor,",
+          "start": 503.4,
+          "end": 504.12,
+          "translation": "out,"
+        },
+        {
+          "word": "das",
+          "start": 504.72,
+          "end": 504.86,
+          "translation": "the"
+        },
+        {
+          "word": "Kulturstaatsminister",
+          "start": 504.86,
+          "end": 506.88,
+          "translation": "Minister of State for Culture"
+        },
+        {
+          "word": "Wolfram",
+          "start": 506.88,
+          "end": 508.18,
+          "translation": "Tungsten"
+        },
+        {
+          "word": "Weimer",
+          "start": 508.18,
+          "end": 508.8,
+          "translation": "Weimer"
+        },
+        {
+          "word": "an",
+          "start": 508.8,
+          "end": 509.62,
+          "translation": "on"
+        },
+        {
+          "word": "die",
+          "start": 509.62,
+          "end": 509.84,
+          "translation": "the"
+        },
+        {
+          "word": "Mitglieder",
+          "start": 509.84,
+          "end": 510.74,
+          "translation": "Members"
+        },
+        {
+          "word": "des",
+          "start": 510.74,
+          "end": 511.18,
+          "translation": "of the"
+        },
+        {
+          "word": "Kulturausschusses",
+          "start": 511.18,
+          "end": 513.36,
+          "translation": "Cultural Committee"
+        },
+        {
+          "word": "im",
+          "start": 513.36,
+          "end": 513.86,
+          "translation": "in the"
+        },
+        {
+          "word": "Bundestag",
+          "start": 513.86,
+          "end": 515.08,
+          "translation": "Bundestag"
+        },
+        {
+          "word": "verschickt",
+          "start": 515.08,
+          "end": 515.84,
+          "translation": "mailed"
+        },
+        {
+          "word": "hat.",
+          "start": 515.84,
+          "end": 516.28,
+          "translation": "has."
+        },
+        {
+          "word": "Bremen",
+          "start": 517.14,
+          "end": 517.88,
+          "translation": "Bremen"
+        },
+        {
+          "word": "sei",
+          "start": 517.88,
+          "end": 518.34,
+          "translation": "be"
+        },
+        {
+          "word": "neben",
+          "start": 518.34,
+          "end": 518.98,
+          "translation": "next to"
+        },
+        {
+          "word": "Hamburg",
+          "start": 518.98,
+          "end": 519.62,
+          "translation": "Hamburg"
+        },
+        {
+          "word": "und",
+          "start": 519.62,
+          "end": 520.36,
+          "translation": "and"
+        },
+        {
+          "word": "Berlin",
+          "start": 520.36,
+          "end": 520.94,
+          "translation": "Berlin"
+        },
+        {
+          "word": "ein",
+          "start": 520.94,
+          "end": 521.96,
+          "translation": "a"
+        },
+        {
+          "word": "Zentrum",
+          "start": 521.96,
+          "end": 522.9,
+          "translation": "Center"
+        },
+        {
+          "word": "kolonialer",
+          "start": 522.9,
+          "end": 524.34,
+          "translation": "colonial"
+        },
+        {
+          "word": "Aktivitäten",
+          "start": 524.34,
+          "end": 525.58,
+          "translation": "Activities"
+        },
+        {
+          "word": "gewesen,",
+          "start": 525.58,
+          "end": 526.4,
+          "translation": "been,"
+        },
+        {
+          "word": "heißt",
+          "start": 527.04,
+          "end": 527.44,
+          "translation": "means"
+        },
+        {
+          "word": "es",
+          "start": 527.44,
+          "end": 527.94,
+          "translation": "it"
+        },
+        {
+          "word": "in",
+          "start": 527.94,
+          "end": 528.2,
+          "translation": "in"
+        },
+        {
+          "word": "dem",
+          "start": 528.2,
+          "end": 528.48,
+          "translation": "the"
+        },
+        {
+          "word": "Dokument.",
+          "start": 528.48,
+          "end": 529.16,
+          "translation": "Document."
+        },
+        {
+          "word": "Der",
+          "start": 530.02,
+          "end": 530.72,
+          "translation": "The"
+        },
+        {
+          "word": "neue",
+          "start": 530.72,
+          "end": 531.2,
+          "translation": "new"
+        },
+        {
+          "word": "Erinnerungsort",
+          "start": 531.2,
+          "end": 532.94,
+          "translation": "Memorial Site"
+        },
+        {
+          "word": "solle",
+          "start": 532.94,
+          "end": 533.66,
+          "translation": "should"
+        },
+        {
+          "word": "„Raum",
+          "start": 533.66,
+          "end": 534.44,
+          "translation": "\"Space"
+        },
+        {
+          "word": "für",
+          "start": 534.44,
+          "end": 534.78,
+          "translation": "for"
+        },
+        {
+          "word": "die",
+          "start": 534.78,
+          "end": 535.02,
+          "translation": "the"
+        },
+        {
+          "word": "Auseinandersetzung",
+          "start": 535.02,
+          "end": 536.72,
+          "translation": "Debate"
+        },
+        {
+          "word": "mit",
+          "start": 536.72,
+          "end": 537.42,
+          "translation": "with"
+        },
+        {
+          "word": "historischer",
+          "start": 537.42,
+          "end": 538.64,
+          "translation": "more historical"
+        },
+        {
+          "word": "Verantwortung",
+          "start": 538.64,
+          "end": 539.72,
+          "translation": "Responsibility"
+        },
+        {
+          "word": "eröffnen“.",
+          "start": 539.72,
+          "end": 541.16,
+          "translation": "\"open\"."
+        },
+        {
+          "word": "Das",
+          "start": 541.78,
+          "end": 542.48,
+          "translation": "The"
+        },
+        {
+          "word": "Deutsche",
+          "start": 542.48,
+          "end": 543.2,
+          "translation": "German"
+        },
+        {
+          "word": "Reich",
+          "start": 543.2,
+          "end": 543.7,
+          "translation": "Rich"
+        },
+        {
+          "word": "unterhielt",
+          "start": 543.7,
+          "end": 545.08,
+          "translation": "entertained"
+        },
+        {
+          "word": "von",
+          "start": 545.08,
+          "end": 545.4,
+          "translation": "from"
+        },
+        {
+          "word": "1884",
+          "start": 545.4,
+          "end": 547.7,
+          "translation": "1884"
+        },
+        {
+          "word": "bis",
+          "start": 547.7,
+          "end": 549.06,
+          "translation": "to"
+        },
+        {
+          "word": "zum",
+          "start": 549.06,
+          "end": 549.56,
+          "translation": "to the"
+        },
+        {
+          "word": "Ende",
+          "start": 549.56,
+          "end": 550.04,
+          "translation": "End"
+        },
+        {
+          "word": "des",
+          "start": 550.04,
+          "end": 550.46,
+          "translation": "of the"
+        },
+        {
+          "word": "Ersten",
+          "start": 550.46,
+          "end": 551.06,
+          "translation": "First"
+        },
+        {
+          "word": "Weltkriegs",
+          "start": 551.06,
+          "end": 552.28,
+          "translation": "World War II"
+        },
+        {
+          "word": "ein",
+          "start": 552.28,
+          "end": 553.06,
+          "translation": "a"
+        },
+        {
+          "word": "Kolonialreich",
+          "start": 553.06,
+          "end": 554.44,
+          "translation": "colonial empire"
+        },
+        {
+          "word": "in",
+          "start": 554.44,
+          "end": 554.88,
+          "translation": "in"
+        },
+        {
+          "word": "Afrika,",
+          "start": 554.88,
+          "end": 555.74,
+          "translation": "Africa,"
+        },
+        {
+          "word": "Asien",
+          "start": 556.5,
+          "end": 557.12,
+          "translation": "Asia"
+        },
+        {
+          "word": "und",
+          "start": 557.12,
+          "end": 558.06,
+          "translation": "and"
+        },
+        {
+          "word": "dem",
+          "start": 558.06,
+          "end": 558.34,
+          "translation": "the"
+        },
+        {
+          "word": "Pazifik.",
+          "start": 558.34,
+          "end": 559.84,
+          "translation": "Pacific."
+        },
+        {
+          "word": "Es",
+          "start": 559.84,
+          "end": 560.42,
+          "translation": "It"
+        },
+        {
+          "word": "war",
+          "start": 560.42,
+          "end": 560.76,
+          "translation": "was"
+        },
+        {
+          "word": "flächenmäßig",
+          "start": 560.76,
+          "end": 562.0,
+          "translation": "in terms of area"
+        },
+        {
+          "word": "das",
+          "start": 562.0,
+          "end": 562.58,
+          "translation": "the"
+        },
+        {
+          "word": "drittgrößte",
+          "start": 562.58,
+          "end": 563.94,
+          "translation": "third-largest"
+        },
+        {
+          "word": "der",
+          "start": 563.94,
+          "end": 564.42,
+          "translation": "the"
+        },
+        {
+          "word": "Welt.",
+          "start": 564.42,
+          "end": 565.0,
+          "translation": "World."
+        }
+      ]
+    }
+  ]
+}

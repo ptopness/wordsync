@@ -1,0 +1,3538 @@
+{
+  "id": 80104450,
+  "title": "01.12.2026 – Langsam Gesprochene Nachrichten",
+  "date": "2026-12-01",
+  "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/dwelle/dira/mp3/deutschkurse/langsamenachrichten/31FE5581_2.mp3",
+  "duration": 592,
+  "imageUrl": "https://static.dw.com/image/72536081_303.jpg",
+  "paragraphs": [
+    {
+      "isHeadline": true,
+      "text": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+      "words": [
+        {
+          "word": "Kanada",
+          "start": 15.54,
+          "end": 17.42,
+          "translation": "Canada"
+        },
+        {
+          "word": "meldet",
+          "start": 17.42,
+          "end": 18.2,
+          "translation": "reports"
+        },
+        {
+          "word": "mutmaßlich",
+          "start": 18.2,
+          "end": 19.68,
+          "translation": "presumably"
+        },
+        {
+          "word": "KI-gestützte",
+          "start": 19.68,
+          "end": 21.36,
+          "translation": "AI-powered"
+        },
+        {
+          "word": "Cyberangriffe",
+          "start": 21.36,
+          "end": 23.4,
+          "translation": "Cyberattacks"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die kanadische Regierung ist nach eigenen Angaben mutmaßlich Ziel KI-gestützter Cyberangriffe geworden. In den vergangenen Wochen seien unbefugte Aktivitäten in Regierungsnetzwerken festgestellt worden, teilte das Büro des IT-Beauftragten der Regierung mit. Vorsorglich könnten einige öffentlich zugängliche Webseiten und Dienste abgeschaltet werden. Betroffene Personen und Organisationen sollen bei einem möglichen Datenverlust informiert werden. Außenministerin Anita Anand berichtete von einem Angriff auf ein Portal für Ein- und Ausfuhrgenehmigungen. Laut der kanadischen Cybersicherheitsbehörde nutzen Kriminelle zunehmend Künstliche Intelligenz, um Schwachstellen schneller aufzuspüren und auszunutzen.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 23.4,
+          "end": 24.16,
+          "translation": "The"
+        },
+        {
+          "word": "kanadische",
+          "start": 24.16,
+          "end": 25.3,
+          "translation": "Canadian"
+        },
+        {
+          "word": "Regierung",
+          "start": 25.3,
+          "end": 26.14,
+          "translation": "Government"
+        },
+        {
+          "word": "ist",
+          "start": 26.14,
+          "end": 26.66,
+          "translation": "is"
+        },
+        {
+          "word": "nach",
+          "start": 26.66,
+          "end": 27.16,
+          "translation": "to"
+        },
+        {
+          "word": "eigenen",
+          "start": 27.16,
+          "end": 27.94,
+          "translation": "own"
+        },
+        {
+          "word": "Angaben",
+          "start": 27.94,
+          "end": 29.04,
+          "translation": "Details"
+        },
+        {
+          "word": "mutmaßlich",
+          "start": 29.04,
+          "end": 30.84,
+          "translation": "presumably"
+        },
+        {
+          "word": "Ziel",
+          "start": 30.84,
+          "end": 31.5,
+          "translation": "Goal"
+        },
+        {
+          "word": "KI-gestützter",
+          "start": 31.5,
+          "end": 33.5,
+          "translation": "AI-powered"
+        },
+        {
+          "word": "Cyberangriffe",
+          "start": 33.5,
+          "end": 35.16,
+          "translation": "Cyberattacks"
+        },
+        {
+          "word": "geworden.",
+          "start": 35.16,
+          "end": 35.86,
+          "translation": "become."
+        },
+        {
+          "word": "In",
+          "start": 36.58,
+          "end": 37.3,
+          "translation": "In"
+        },
+        {
+          "word": "den",
+          "start": 37.3,
+          "end": 37.58,
+          "translation": "the"
+        },
+        {
+          "word": "vergangenen",
+          "start": 37.58,
+          "end": 38.68,
+          "translation": "past"
+        },
+        {
+          "word": "Wochen",
+          "start": 38.68,
+          "end": 39.1,
+          "translation": "Weeks"
+        },
+        {
+          "word": "seien",
+          "start": 39.1,
+          "end": 40.26,
+          "translation": "be"
+        },
+        {
+          "word": "unbefugte",
+          "start": 40.26,
+          "end": 41.64,
+          "translation": "unauthorized"
+        },
+        {
+          "word": "Aktivitäten",
+          "start": 41.64,
+          "end": 43.04,
+          "translation": "Activities"
+        },
+        {
+          "word": "in",
+          "start": 43.04,
+          "end": 43.7,
+          "translation": "in"
+        },
+        {
+          "word": "Regierungsnetzwerken",
+          "start": 43.7,
+          "end": 45.8,
+          "translation": "Government Networks"
+        },
+        {
+          "word": "festgestellt",
+          "start": 45.8,
+          "end": 46.84,
+          "translation": "established"
+        },
+        {
+          "word": "worden,",
+          "start": 46.84,
+          "end": 47.54,
+          "translation": "been,"
+        },
+        {
+          "word": "teilte",
+          "start": 47.54,
+          "end": 48.76,
+          "translation": "shared"
+        },
+        {
+          "word": "das",
+          "start": 48.76,
+          "end": 49.04,
+          "translation": "the"
+        },
+        {
+          "word": "Büro",
+          "start": 49.04,
+          "end": 49.56,
+          "translation": "Office"
+        },
+        {
+          "word": "des",
+          "start": 49.56,
+          "end": 50.34,
+          "translation": "of the"
+        },
+        {
+          "word": "IT-Beauftragten",
+          "start": 50.34,
+          "end": 52.58,
+          "translation": "IT Coordinator"
+        },
+        {
+          "word": "der",
+          "start": 52.58,
+          "end": 52.94,
+          "translation": "the"
+        },
+        {
+          "word": "Regierung",
+          "start": 52.94,
+          "end": 53.72,
+          "translation": "Government"
+        },
+        {
+          "word": "mit.",
+          "start": 53.72,
+          "end": 54.18,
+          "translation": "with."
+        },
+        {
+          "word": "Vorsorglich",
+          "start": 55.24,
+          "end": 56.52,
+          "translation": "As a precaution"
+        },
+        {
+          "word": "könnten",
+          "start": 56.52,
+          "end": 57.1,
+          "translation": "could"
+        },
+        {
+          "word": "einige",
+          "start": 57.1,
+          "end": 58.16,
+          "translation": "some"
+        },
+        {
+          "word": "öffentlich",
+          "start": 58.16,
+          "end": 59.12,
+          "translation": "Public"
+        },
+        {
+          "word": "zugängliche",
+          "start": 59.12,
+          "end": 60.56,
+          "translation": "accessible"
+        },
+        {
+          "word": "Webseiten",
+          "start": 60.56,
+          "end": 61.64,
+          "translation": "Websites"
+        },
+        {
+          "word": "und",
+          "start": 61.64,
+          "end": 62.56,
+          "translation": "and"
+        },
+        {
+          "word": "Dienste",
+          "start": 62.56,
+          "end": 63.12,
+          "translation": "Services"
+        },
+        {
+          "word": "abgeschaltet",
+          "start": 63.12,
+          "end": 64.6,
+          "translation": "turned off"
+        },
+        {
+          "word": "werden.",
+          "start": 64.6,
+          "end": 65.32,
+          "translation": "become."
+        },
+        {
+          "word": "Betroffene",
+          "start": 66.18,
+          "end": 67.36,
+          "translation": "Affected parties"
+        },
+        {
+          "word": "Personen",
+          "start": 67.36,
+          "end": 68.2,
+          "translation": "People"
+        },
+        {
+          "word": "und",
+          "start": 68.2,
+          "end": 68.92,
+          "translation": "and"
+        },
+        {
+          "word": "Organisationen",
+          "start": 68.92,
+          "end": 70.54,
+          "translation": "Organizations"
+        },
+        {
+          "word": "sollen",
+          "start": 70.54,
+          "end": 71.68,
+          "translation": "should"
+        },
+        {
+          "word": "bei",
+          "start": 71.68,
+          "end": 72.24,
+          "translation": "with"
+        },
+        {
+          "word": "einem",
+          "start": 72.24,
+          "end": 72.78,
+          "translation": "one"
+        },
+        {
+          "word": "möglichen",
+          "start": 72.78,
+          "end": 73.9,
+          "translation": "possible"
+        },
+        {
+          "word": "Datenverlust",
+          "start": 73.9,
+          "end": 75.5,
+          "translation": "Data Loss"
+        },
+        {
+          "word": "informiert",
+          "start": 75.5,
+          "end": 77.06,
+          "translation": "informed"
+        },
+        {
+          "word": "werden.",
+          "start": 77.06,
+          "end": 77.6,
+          "translation": "become."
+        },
+        {
+          "word": "Außenministerin",
+          "start": 78.94,
+          "end": 80.34,
+          "translation": "Foreign Minister"
+        },
+        {
+          "word": "Anita",
+          "start": 80.34,
+          "end": 81.48,
+          "translation": "Anita"
+        },
+        {
+          "word": "Anand",
+          "start": 81.48,
+          "end": 82.62,
+          "translation": "Anand"
+        },
+        {
+          "word": "berichtete",
+          "start": 82.62,
+          "end": 83.42,
+          "translation": "reported"
+        },
+        {
+          "word": "von",
+          "start": 83.42,
+          "end": 83.96,
+          "translation": "from"
+        },
+        {
+          "word": "einem",
+          "start": 83.96,
+          "end": 84.52,
+          "translation": "one"
+        },
+        {
+          "word": "Angriff",
+          "start": 84.52,
+          "end": 85.22,
+          "translation": "Attack"
+        },
+        {
+          "word": "auf",
+          "start": 85.32,
+          "end": 86.16,
+          "translation": "on"
+        },
+        {
+          "word": "ein",
+          "start": 86.16,
+          "end": 86.58,
+          "translation": "a"
+        },
+        {
+          "word": "Portal",
+          "start": 86.58,
+          "end": 87.2,
+          "translation": "Portal"
+        },
+        {
+          "word": "für",
+          "start": 87.2,
+          "end": 87.84,
+          "translation": "for"
+        },
+        {
+          "word": "Ein-",
+          "start": 87.84,
+          "end": 88.44,
+          "translation": "In"
+        },
+        {
+          "word": "und",
+          "start": 88.44,
+          "end": 89.26,
+          "translation": "and"
+        },
+        {
+          "word": "Ausfuhrgenehmigungen.",
+          "start": 89.26,
+          "end": 92.32,
+          "translation": "Export licenses."
+        },
+        {
+          "word": "Laut",
+          "start": 92.32,
+          "end": 92.92,
+          "translation": "According to"
+        },
+        {
+          "word": "der",
+          "start": 92.92,
+          "end": 93.36,
+          "translation": "the"
+        },
+        {
+          "word": "kanadischen",
+          "start": 93.36,
+          "end": 94.64,
+          "translation": "Canadian"
+        },
+        {
+          "word": "Cybersicherheitsbehörde",
+          "start": 94.64,
+          "end": 97.94,
+          "translation": "Cybersecurity Agency"
+        },
+        {
+          "word": "nutzen",
+          "start": 97.94,
+          "end": 99.18,
+          "translation": "use"
+        },
+        {
+          "word": "Kriminelle",
+          "start": 99.18,
+          "end": 100.38,
+          "translation": "Criminals"
+        },
+        {
+          "word": "zunehmend",
+          "start": 100.76,
+          "end": 101.88,
+          "translation": "increasingly"
+        },
+        {
+          "word": "Künstliche",
+          "start": 101.88,
+          "end": 102.94,
+          "translation": "Artificial"
+        },
+        {
+          "word": "Intelligenz,",
+          "start": 102.94,
+          "end": 104.34,
+          "translation": "Intelligence,"
+        },
+        {
+          "word": "um",
+          "start": 104.36,
+          "end": 105.06,
+          "translation": "to"
+        },
+        {
+          "word": "Schwachstellen",
+          "start": 105.06,
+          "end": 106.02,
+          "translation": "Weak points"
+        },
+        {
+          "word": "schneller",
+          "start": 106.02,
+          "end": 106.78,
+          "translation": "faster"
+        },
+        {
+          "word": "aufzuspüren",
+          "start": 106.78,
+          "end": 108.36,
+          "translation": "to track down"
+        },
+        {
+          "word": "und",
+          "start": 108.36,
+          "end": 109.28,
+          "translation": "and"
+        },
+        {
+          "word": "auszunutzen.",
+          "start": 109.28,
+          "end": 110.78,
+          "translation": "to take advantage of."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Macron warnt USA vor Einmischung in Frankreichs Wahlkampf",
+      "words": [
+        {
+          "word": "Macron",
+          "start": 111.82,
+          "end": 112.5,
+          "translation": "Macron"
+        },
+        {
+          "word": "warnt",
+          "start": 112.5,
+          "end": 113.36,
+          "translation": "warns"
+        },
+        {
+          "word": "USA",
+          "start": 113.36,
+          "end": 114.32,
+          "translation": "USA"
+        },
+        {
+          "word": "vor",
+          "start": 114.32,
+          "end": 115.04,
+          "translation": "before"
+        },
+        {
+          "word": "Einmischung",
+          "start": 115.04,
+          "end": 116.22,
+          "translation": "Interference"
+        },
+        {
+          "word": "in",
+          "start": 116.22,
+          "end": 116.54,
+          "translation": "in"
+        },
+        {
+          "word": "Frankreichs",
+          "start": 116.54,
+          "end": 117.7,
+          "translation": "France"
+        },
+        {
+          "word": "Wahlkampf",
+          "start": 117.7,
+          "end": 118.58,
+          "translation": "Election campaign"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Frankreichs Präsident Emmanuel Macron hat die USA rund viereinhalb Monate vor der französischen Präsidentschaftswahl aufgefordert, sich aus dem Wahlkampf herauszuhalten. Gegenseitiger Respekt gebiete es, sich nicht in die Wahlen anderer Länder einzumischen, sagte Macron dem US-Nachrichtenportal „Politico“. US-Präsident Donald Trump hatte sich wiederholt positiv über die französische Rechtspopulistin Marine Le Pen geäußert. Diese hatte sich jedoch zuletzt wegen des Iran-Kriegs von Trump distanziert. Le Pen liegt in Umfragen derzeit deutlich vorn. Macron selbst darf nach zwei Amtszeiten nicht erneut kandidieren. Der erste Wahlgang findet am 18. April statt, eine mögliche Stichwahl am 2. Mai.",
+      "words": [
+        {
+          "word": "Frankreichs",
+          "start": 119.2,
+          "end": 120.4,
+          "translation": "France"
+        },
+        {
+          "word": "Präsident",
+          "start": 120.4,
+          "end": 120.96,
+          "translation": "President"
+        },
+        {
+          "word": "Emmanuel",
+          "start": 120.96,
+          "end": 122.16,
+          "translation": "Emmanuel"
+        },
+        {
+          "word": "Macron",
+          "start": 122.16,
+          "end": 122.8,
+          "translation": "Macron"
+        },
+        {
+          "word": "hat",
+          "start": 122.8,
+          "end": 123.6,
+          "translation": "has"
+        },
+        {
+          "word": "die",
+          "start": 123.6,
+          "end": 124.08,
+          "translation": "the"
+        },
+        {
+          "word": "USA",
+          "start": 124.08,
+          "end": 125.12,
+          "translation": "USA"
+        },
+        {
+          "word": "rund",
+          "start": 125.12,
+          "end": 126.08,
+          "translation": "round"
+        },
+        {
+          "word": "viereinhalb",
+          "start": 126.08,
+          "end": 127.26,
+          "translation": "four and a half"
+        },
+        {
+          "word": "Monate",
+          "start": 127.26,
+          "end": 128.08,
+          "translation": "months"
+        },
+        {
+          "word": "vor",
+          "start": 128.08,
+          "end": 128.78,
+          "translation": "before"
+        },
+        {
+          "word": "der",
+          "start": 128.78,
+          "end": 129.14,
+          "translation": "the"
+        },
+        {
+          "word": "französischen",
+          "start": 129.14,
+          "end": 129.8,
+          "translation": "French"
+        },
+        {
+          "word": "Präsidentschaftswahl",
+          "start": 132.12,
+          "end": 133.42,
+          "translation": "Presidential election"
+        },
+        {
+          "word": "aufgefordert,",
+          "start": 133.42,
+          "end": 134.72,
+          "translation": "requested,"
+        },
+        {
+          "word": "sich",
+          "start": 135.14,
+          "end": 135.64,
+          "translation": "itself"
+        },
+        {
+          "word": "aus",
+          "start": 135.64,
+          "end": 135.98,
+          "translation": "from"
+        },
+        {
+          "word": "dem",
+          "start": 135.98,
+          "end": 136.32,
+          "translation": "the"
+        },
+        {
+          "word": "Wahlkampf",
+          "start": 136.32,
+          "end": 137.24,
+          "translation": "Election campaign"
+        },
+        {
+          "word": "herauszuhalten.",
+          "start": 137.24,
+          "end": 139.1,
+          "translation": "to stay out of it."
+        },
+        {
+          "word": "Gegenseitiger",
+          "start": 140.26,
+          "end": 141.56,
+          "translation": "Mutual"
+        },
+        {
+          "word": "Respekt",
+          "start": 141.56,
+          "end": 142.51,
+          "translation": "Respect"
+        },
+        {
+          "word": "gebiete",
+          "start": 142.51,
+          "end": 143.45,
+          "translation": "areas"
+        },
+        {
+          "word": "es,",
+          "start": 143.45,
+          "end": 144.4,
+          "translation": "it,"
+        },
+        {
+          "word": "sich",
+          "start": 144.4,
+          "end": 144.74,
+          "translation": "itself"
+        },
+        {
+          "word": "nicht",
+          "start": 144.74,
+          "end": 145.1,
+          "translation": "not"
+        },
+        {
+          "word": "in",
+          "start": 145.1,
+          "end": 145.56,
+          "translation": "in"
+        },
+        {
+          "word": "die",
+          "start": 145.56,
+          "end": 145.78,
+          "translation": "the"
+        },
+        {
+          "word": "Wahlen",
+          "start": 145.78,
+          "end": 146.42,
+          "translation": "Elections"
+        },
+        {
+          "word": "anderer",
+          "start": 146.42,
+          "end": 147.08,
+          "translation": "other"
+        },
+        {
+          "word": "Länder",
+          "start": 147.08,
+          "end": 147.76,
+          "translation": "Countries"
+        },
+        {
+          "word": "einzumischen,",
+          "start": 147.76,
+          "end": 149.02,
+          "translation": "to get involved,"
+        },
+        {
+          "word": "sagte",
+          "start": 149.02,
+          "end": 150.14,
+          "translation": "said"
+        },
+        {
+          "word": "Macron",
+          "start": 150.14,
+          "end": 150.82,
+          "translation": "Macron"
+        },
+        {
+          "word": "dem",
+          "start": 150.82,
+          "end": 151.66,
+          "translation": "the"
+        },
+        {
+          "word": "US-Nachrichtenportal",
+          "start": 151.66,
+          "end": 154.56,
+          "translation": "US news portal"
+        },
+        {
+          "word": "„Politico“.",
+          "start": 154.56,
+          "end": 155.82,
+          "translation": "\"Politico.\""
+        },
+        {
+          "word": "US-Präsident",
+          "start": 155.82,
+          "end": 158.38,
+          "translation": "US President"
+        },
+        {
+          "word": "Donald",
+          "start": 158.38,
+          "end": 158.98,
+          "translation": "Donald"
+        },
+        {
+          "word": "Trump",
+          "start": 158.98,
+          "end": 159.76,
+          "translation": "Trump"
+        },
+        {
+          "word": "hatte",
+          "start": 159.76,
+          "end": 160.52,
+          "translation": "had"
+        },
+        {
+          "word": "sich",
+          "start": 160.52,
+          "end": 161.08,
+          "translation": "itself"
+        },
+        {
+          "word": "wiederholt",
+          "start": 161.08,
+          "end": 162.12,
+          "translation": "repeated"
+        },
+        {
+          "word": "positiv",
+          "start": 162.5,
+          "end": 163.14,
+          "translation": "positive"
+        },
+        {
+          "word": "über",
+          "start": 163.14,
+          "end": 164.28,
+          "translation": "about"
+        },
+        {
+          "word": "die",
+          "start": 164.28,
+          "end": 164.6,
+          "translation": "the"
+        },
+        {
+          "word": "französische",
+          "start": 164.6,
+          "end": 166.0,
+          "translation": "French"
+        },
+        {
+          "word": "Rechtspopulistin",
+          "start": 166.0,
+          "end": 167.8,
+          "translation": "Right-wing populist"
+        },
+        {
+          "word": "Marine",
+          "start": 167.8,
+          "end": 168.62,
+          "translation": "Navy"
+        },
+        {
+          "word": "Le",
+          "start": 168.62,
+          "end": 169.06,
+          "translation": "Le"
+        },
+        {
+          "word": "Pen",
+          "start": 169.06,
+          "end": 169.36,
+          "translation": "Pen"
+        },
+        {
+          "word": "geäußert.",
+          "start": 169.36,
+          "end": 170.68,
+          "translation": "expressed."
+        },
+        {
+          "word": "Diese",
+          "start": 171.62,
+          "end": 172.18,
+          "translation": "These"
+        },
+        {
+          "word": "hatte",
+          "start": 172.18,
+          "end": 172.6,
+          "translation": "had"
+        },
+        {
+          "word": "sich",
+          "start": 172.6,
+          "end": 173.2,
+          "translation": "itself"
+        },
+        {
+          "word": "jedoch",
+          "start": 173.2,
+          "end": 173.54,
+          "translation": "however"
+        },
+        {
+          "word": "zuletzt",
+          "start": 173.54,
+          "end": 174.48,
+          "translation": "last"
+        },
+        {
+          "word": "wegen",
+          "start": 174.48,
+          "end": 175.26,
+          "translation": "because of"
+        },
+        {
+          "word": "des",
+          "start": 175.26,
+          "end": 175.7,
+          "translation": "of the"
+        },
+        {
+          "word": "Iran-Kriegs",
+          "start": 175.7,
+          "end": 177.18,
+          "translation": "Iran war"
+        },
+        {
+          "word": "von",
+          "start": 177.18,
+          "end": 177.8,
+          "translation": "from"
+        },
+        {
+          "word": "Trump",
+          "start": 177.8,
+          "end": 178.44,
+          "translation": "Trump"
+        },
+        {
+          "word": "distanziert.",
+          "start": 178.44,
+          "end": 179.68,
+          "translation": "distanced himself."
+        },
+        {
+          "word": "Le",
+          "start": 180.78,
+          "end": 180.98,
+          "translation": "Le"
+        },
+        {
+          "word": "Pen",
+          "start": 180.98,
+          "end": 181.24,
+          "translation": "Pen"
+        },
+        {
+          "word": "liegt",
+          "start": 181.24,
+          "end": 181.92,
+          "translation": "lies"
+        },
+        {
+          "word": "in",
+          "start": 181.92,
+          "end": 182.28,
+          "translation": "in"
+        },
+        {
+          "word": "Umfragen",
+          "start": 182.28,
+          "end": 183.2,
+          "translation": "Surveys"
+        },
+        {
+          "word": "derzeit",
+          "start": 183.2,
+          "end": 184.38,
+          "translation": "currently"
+        },
+        {
+          "word": "deutlich",
+          "start": 184.38,
+          "end": 185.26,
+          "translation": "clear"
+        },
+        {
+          "word": "vorn.",
+          "start": 185.26,
+          "end": 186.04,
+          "translation": "front."
+        },
+        {
+          "word": "Macron",
+          "start": 186.94,
+          "end": 187.56,
+          "translation": "Macron"
+        },
+        {
+          "word": "selbst",
+          "start": 187.56,
+          "end": 188.3,
+          "translation": "itself"
+        },
+        {
+          "word": "darf",
+          "start": 188.3,
+          "end": 189.04,
+          "translation": "may"
+        },
+        {
+          "word": "nach",
+          "start": 189.04,
+          "end": 189.54,
+          "translation": "to"
+        },
+        {
+          "word": "zwei",
+          "start": 189.54,
+          "end": 190.2,
+          "translation": "two"
+        },
+        {
+          "word": "Amtszeiten",
+          "start": 190.2,
+          "end": 191.52,
+          "translation": "Terms of Office"
+        },
+        {
+          "word": "nicht",
+          "start": 191.52,
+          "end": 192.32,
+          "translation": "not"
+        },
+        {
+          "word": "erneut",
+          "start": 192.32,
+          "end": 193.44,
+          "translation": "again"
+        },
+        {
+          "word": "kandidieren.",
+          "start": 193.44,
+          "end": 194.56,
+          "translation": "run for office."
+        },
+        {
+          "word": "Der",
+          "start": 195.72,
+          "end": 196.06,
+          "translation": "The"
+        },
+        {
+          "word": "erste",
+          "start": 196.06,
+          "end": 196.84,
+          "translation": "first"
+        },
+        {
+          "word": "Wahlgang",
+          "start": 196.84,
+          "end": 197.7,
+          "translation": "Ballot"
+        },
+        {
+          "word": "findet",
+          "start": 197.7,
+          "end": 198.62,
+          "translation": "finds"
+        },
+        {
+          "word": "am",
+          "start": 198.62,
+          "end": 199.1,
+          "translation": "on"
+        },
+        {
+          "word": "18.",
+          "start": 199.1,
+          "end": 199.9,
+          "translation": "18."
+        },
+        {
+          "word": "April",
+          "start": 200.32,
+          "end": 200.88,
+          "translation": "April"
+        },
+        {
+          "word": "statt,",
+          "start": 200.88,
+          "end": 201.6,
+          "translation": "takes place,"
+        },
+        {
+          "word": "eine",
+          "start": 202.36,
+          "end": 202.66,
+          "translation": "one"
+        },
+        {
+          "word": "mögliche",
+          "start": 202.66,
+          "end": 203.52,
+          "translation": "possible"
+        },
+        {
+          "word": "Stichwahl",
+          "start": 203.52,
+          "end": 204.26,
+          "translation": "Run-off election"
+        },
+        {
+          "word": "am",
+          "start": 204.26,
+          "end": 204.98,
+          "translation": "on"
+        },
+        {
+          "word": "2.",
+          "start": 204.98,
+          "end": 205.44,
+          "translation": "2."
+        },
+        {
+          "word": "Mai.",
+          "start": 205.86,
+          "end": 206.32,
+          "translation": "May."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Haftstrafe für Frankreichs Ex-Präsidenten Sarkozy bestätigt",
+      "words": [
+        {
+          "word": "Haftstrafe",
+          "start": 207.18,
+          "end": 208.76,
+          "translation": "Prison sentence"
+        },
+        {
+          "word": "für",
+          "start": 208.76,
+          "end": 209.3,
+          "translation": "for"
+        },
+        {
+          "word": "Frankreichs",
+          "start": 209.3,
+          "end": 210.52,
+          "translation": "France"
+        },
+        {
+          "word": "Ex-Präsidenten",
+          "start": 210.52,
+          "end": 211.82,
+          "translation": "Ex-Presidents"
+        },
+        {
+          "word": "Sarkozy",
+          "start": 211.82,
+          "end": 213.12,
+          "translation": "Sarkozy"
+        },
+        {
+          "word": "bestätigt",
+          "start": 213.12,
+          "end": 214.36,
+          "translation": "confirmed"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Ein Berufungsgericht in Paris hat den früheren französischen Präsidenten Nicolas Sarkozy zu fünf Jahren Haft verurteilt. Die Richter bestätigten damit eine frühere Verurteilung Sarkozys wegen Bildung einer kriminellen Vereinigung im Zusammenhang mit dem Versuch, ​sich Wahlkampfgelder aus Libyen zu beschaffen. Der 71-Jährige muss allerdings nicht sofort ins Gefängnis. Er war nach dem Urteil im vergangenen Jahr nach rund drei Wochen wieder freigekommen, weil das Gericht Haftverschonung bis zum Berufungsverfahren angeordnet hatte. Sarkozy kann nun noch vor Frankreichs höchstes Gericht ziehen, den Kassationshof. Dieser würde den Fall ​jedoch lediglich rechtlich prüfen ‌und die Beweise nicht neu untersuchen.",
+      "words": [
+        {
+          "word": "Ein",
+          "start": 214.94,
+          "end": 215.28,
+          "translation": "A"
+        },
+        {
+          "word": "Berufungsgericht",
+          "start": 215.28,
+          "end": 217.06,
+          "translation": "Court of Appeal"
+        },
+        {
+          "word": "in",
+          "start": 217.06,
+          "end": 217.48,
+          "translation": "in"
+        },
+        {
+          "word": "Paris",
+          "start": 217.48,
+          "end": 218.14,
+          "translation": "Paris"
+        },
+        {
+          "word": "hat",
+          "start": 218.14,
+          "end": 219.16,
+          "translation": "has"
+        },
+        {
+          "word": "den",
+          "start": 219.16,
+          "end": 219.56,
+          "translation": "the"
+        },
+        {
+          "word": "früheren",
+          "start": 219.56,
+          "end": 220.74,
+          "translation": "earlier"
+        },
+        {
+          "word": "französischen",
+          "start": 220.74,
+          "end": 221.8,
+          "translation": "French"
+        },
+        {
+          "word": "Präsidenten",
+          "start": 221.8,
+          "end": 223.22,
+          "translation": "Presidents"
+        },
+        {
+          "word": "Nicolas",
+          "start": 223.22,
+          "end": 224.24,
+          "translation": "Nicolas"
+        },
+        {
+          "word": "Sarkozy",
+          "start": 224.24,
+          "end": 225.26,
+          "translation": "Sarkozy"
+        },
+        {
+          "word": "zu",
+          "start": 225.26,
+          "end": 225.9,
+          "translation": "to"
+        },
+        {
+          "word": "fünf",
+          "start": 225.9,
+          "end": 226.44,
+          "translation": "five"
+        },
+        {
+          "word": "Jahren",
+          "start": 226.44,
+          "end": 227.0,
+          "translation": "years"
+        },
+        {
+          "word": "Haft",
+          "start": 227.0,
+          "end": 227.62,
+          "translation": "Detention"
+        },
+        {
+          "word": "verurteilt.",
+          "start": 227.62,
+          "end": 228.8,
+          "translation": "condemned."
+        },
+        {
+          "word": "Die",
+          "start": 228.8,
+          "end": 229.92,
+          "translation": "The"
+        },
+        {
+          "word": "Richter",
+          "start": 229.92,
+          "end": 230.62,
+          "translation": "Judge"
+        },
+        {
+          "word": "bestätigten",
+          "start": 230.62,
+          "end": 231.88,
+          "translation": "confirmed"
+        },
+        {
+          "word": "damit",
+          "start": 231.88,
+          "end": 232.62,
+          "translation": "so that"
+        },
+        {
+          "word": "eine",
+          "start": 232.62,
+          "end": 233.4,
+          "translation": "one"
+        },
+        {
+          "word": "frühere",
+          "start": 233.4,
+          "end": 234.34,
+          "translation": "earlier"
+        },
+        {
+          "word": "Verurteilung",
+          "start": 234.34,
+          "end": 235.7,
+          "translation": "Conviction"
+        },
+        {
+          "word": "Sarkozys",
+          "start": 235.7,
+          "end": 236.82,
+          "translation": "Sarkozys"
+        },
+        {
+          "word": "wegen",
+          "start": 236.82,
+          "end": 237.72,
+          "translation": "because of"
+        },
+        {
+          "word": "Bildung",
+          "start": 237.72,
+          "end": 238.58,
+          "translation": "Education"
+        },
+        {
+          "word": "einer",
+          "start": 238.58,
+          "end": 239.04,
+          "translation": "one"
+        },
+        {
+          "word": "kriminellen",
+          "start": 239.04,
+          "end": 240.16,
+          "translation": "criminal"
+        },
+        {
+          "word": "Vereinigung",
+          "start": 240.16,
+          "end": 241.28,
+          "translation": "Association"
+        },
+        {
+          "word": "im",
+          "start": 241.84,
+          "end": 242.14,
+          "translation": "in the"
+        },
+        {
+          "word": "Zusammenhang",
+          "start": 242.14,
+          "end": 243.22,
+          "translation": "Context"
+        },
+        {
+          "word": "mit",
+          "start": 243.22,
+          "end": 243.98,
+          "translation": "with"
+        },
+        {
+          "word": "dem",
+          "start": 243.98,
+          "end": 244.38,
+          "translation": "the"
+        },
+        {
+          "word": "Versuch,",
+          "start": 244.38,
+          "end": 245.34,
+          "translation": "Try,"
+        },
+        {
+          "word": "​sich",
+          "start": 245.64,
+          "end": 246.2,
+          "translation": "itself"
+        },
+        {
+          "word": "Wahlkampfgelder",
+          "start": 246.2,
+          "end": 247.94,
+          "translation": "Campaign Funds"
+        },
+        {
+          "word": "aus",
+          "start": 247.94,
+          "end": 248.64,
+          "translation": "from"
+        },
+        {
+          "word": "Libyen",
+          "start": 248.64,
+          "end": 249.48,
+          "translation": "Libya"
+        },
+        {
+          "word": "zu",
+          "start": 249.48,
+          "end": 249.9,
+          "translation": "to"
+        },
+        {
+          "word": "beschaffen.",
+          "start": 249.9,
+          "end": 250.52,
+          "translation": "procure."
+        },
+        {
+          "word": "Der",
+          "start": 251.28,
+          "end": 251.9,
+          "translation": "The"
+        },
+        {
+          "word": "71-Jährige",
+          "start": 251.9,
+          "end": 253.92,
+          "translation": "71-year-old"
+        },
+        {
+          "word": "muss",
+          "start": 253.92,
+          "end": 254.5,
+          "translation": "must"
+        },
+        {
+          "word": "allerdings",
+          "start": 254.5,
+          "end": 255.14,
+          "translation": "however"
+        },
+        {
+          "word": "nicht",
+          "start": 255.14,
+          "end": 255.78,
+          "translation": "not"
+        },
+        {
+          "word": "sofort",
+          "start": 255.78,
+          "end": 256.54,
+          "translation": "immediately"
+        },
+        {
+          "word": "ins",
+          "start": 256.54,
+          "end": 257.18,
+          "translation": "ins"
+        },
+        {
+          "word": "Gefängnis.",
+          "start": 257.18,
+          "end": 257.94,
+          "translation": "Prison."
+        },
+        {
+          "word": "Er",
+          "start": 259.0,
+          "end": 259.22,
+          "translation": "He"
+        },
+        {
+          "word": "war",
+          "start": 259.22,
+          "end": 259.52,
+          "translation": "was"
+        },
+        {
+          "word": "nach",
+          "start": 259.52,
+          "end": 259.96,
+          "translation": "to"
+        },
+        {
+          "word": "dem",
+          "start": 259.96,
+          "end": 260.44,
+          "translation": "the"
+        },
+        {
+          "word": "Urteil",
+          "start": 260.44,
+          "end": 261.14,
+          "translation": "Verdict"
+        },
+        {
+          "word": "im",
+          "start": 261.14,
+          "end": 261.62,
+          "translation": "in the"
+        },
+        {
+          "word": "vergangenen",
+          "start": 261.62,
+          "end": 262.6,
+          "translation": "past"
+        },
+        {
+          "word": "Jahr",
+          "start": 262.6,
+          "end": 262.88,
+          "translation": "Year"
+        },
+        {
+          "word": "nach",
+          "start": 262.88,
+          "end": 263.7,
+          "translation": "to"
+        },
+        {
+          "word": "rund",
+          "start": 263.7,
+          "end": 264.18,
+          "translation": "round"
+        },
+        {
+          "word": "drei",
+          "start": 264.18,
+          "end": 264.74,
+          "translation": "three"
+        },
+        {
+          "word": "Wochen",
+          "start": 264.74,
+          "end": 265.34,
+          "translation": "Weeks"
+        },
+        {
+          "word": "wieder",
+          "start": 265.34,
+          "end": 265.92,
+          "translation": "again"
+        },
+        {
+          "word": "freigekommen,",
+          "start": 265.92,
+          "end": 267.96,
+          "translation": "became available,"
+        },
+        {
+          "word": "weil",
+          "start": 267.96,
+          "end": 268.16,
+          "translation": "because"
+        },
+        {
+          "word": "das",
+          "start": 268.16,
+          "end": 268.58,
+          "translation": "the"
+        },
+        {
+          "word": "Gericht",
+          "start": 268.58,
+          "end": 269.22,
+          "translation": "Court of law"
+        },
+        {
+          "word": "Haftverschonung",
+          "start": 269.22,
+          "end": 271.28,
+          "translation": "Exemption from Detention"
+        },
+        {
+          "word": "bis",
+          "start": 271.28,
+          "end": 271.84,
+          "translation": "to"
+        },
+        {
+          "word": "zum",
+          "start": 271.84,
+          "end": 272.34,
+          "translation": "to the"
+        },
+        {
+          "word": "Berufungsverfahren",
+          "start": 272.34,
+          "end": 274.2,
+          "translation": "Appeals Process"
+        },
+        {
+          "word": "angeordnet",
+          "start": 274.2,
+          "end": 275.74,
+          "translation": "arranged"
+        },
+        {
+          "word": "hatte.",
+          "start": 275.74,
+          "end": 276.28,
+          "translation": "had."
+        },
+        {
+          "word": "Sarkozy",
+          "start": 276.28,
+          "end": 278.5,
+          "translation": "Sarkozy"
+        },
+        {
+          "word": "kann",
+          "start": 278.5,
+          "end": 278.98,
+          "translation": "can"
+        },
+        {
+          "word": "nun",
+          "start": 278.98,
+          "end": 279.38,
+          "translation": "now"
+        },
+        {
+          "word": "noch",
+          "start": 279.38,
+          "end": 279.74,
+          "translation": "still"
+        },
+        {
+          "word": "vor",
+          "start": 279.74,
+          "end": 280.2,
+          "translation": "before"
+        },
+        {
+          "word": "Frankreichs",
+          "start": 280.2,
+          "end": 281.5,
+          "translation": "France"
+        },
+        {
+          "word": "höchstes",
+          "start": 281.5,
+          "end": 282.2,
+          "translation": "highest"
+        },
+        {
+          "word": "Gericht",
+          "start": 282.2,
+          "end": 282.8,
+          "translation": "Court of law"
+        },
+        {
+          "word": "ziehen,",
+          "start": 282.8,
+          "end": 283.38,
+          "translation": "draw,"
+        },
+        {
+          "word": "den",
+          "start": 284.12,
+          "end": 284.3,
+          "translation": "the"
+        },
+        {
+          "word": "Kassationshof.",
+          "start": 284.3,
+          "end": 287.02,
+          "translation": "Court of Cassation."
+        },
+        {
+          "word": "Dieser",
+          "start": 287.02,
+          "end": 287.52,
+          "translation": "This"
+        },
+        {
+          "word": "würde",
+          "start": 287.52,
+          "end": 288.04,
+          "translation": "would"
+        },
+        {
+          "word": "den",
+          "start": 288.04,
+          "end": 288.54,
+          "translation": "the"
+        },
+        {
+          "word": "Fall",
+          "start": 288.54,
+          "end": 288.88,
+          "translation": "Case"
+        },
+        {
+          "word": "​jedoch",
+          "start": 288.88,
+          "end": 289.44,
+          "translation": "​however"
+        },
+        {
+          "word": "lediglich",
+          "start": 289.44,
+          "end": 290.56,
+          "translation": "merely"
+        },
+        {
+          "word": "rechtlich",
+          "start": 290.56,
+          "end": 291.7,
+          "translation": "legally"
+        },
+        {
+          "word": "prüfen",
+          "start": 291.7,
+          "end": 292.42,
+          "translation": "check"
+        },
+        {
+          "word": "‌und",
+          "start": 292.42,
+          "end": 293.34,
+          "translation": "and"
+        },
+        {
+          "word": "die",
+          "start": 293.34,
+          "end": 293.74,
+          "translation": "the"
+        },
+        {
+          "word": "Beweise",
+          "start": 293.74,
+          "end": 294.48,
+          "translation": "Evidence"
+        },
+        {
+          "word": "nicht",
+          "start": 294.48,
+          "end": 295.18,
+          "translation": "not"
+        },
+        {
+          "word": "neu",
+          "start": 295.18,
+          "end": 295.98,
+          "translation": "new"
+        },
+        {
+          "word": "untersuchen.",
+          "start": 295.98,
+          "end": 297.2,
+          "translation": "examine."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Fort-Hood-Attentäter erhält Aufschub seiner Hinrichtung",
+      "words": [
+        {
+          "word": "Fort-Hood-Attentäter",
+          "start": 297.2,
+          "end": 300.4,
+          "translation": "Fort Hood shooter"
+        },
+        {
+          "word": "erhält",
+          "start": 300.4,
+          "end": 301.36,
+          "translation": "receives"
+        },
+        {
+          "word": "Aufschub",
+          "start": 301.36,
+          "end": 302.28,
+          "translation": "Deferral"
+        },
+        {
+          "word": "seiner",
+          "start": 302.28,
+          "end": 302.8,
+          "translation": "his"
+        },
+        {
+          "word": "Hinrichtung",
+          "start": 302.8,
+          "end": 304.08,
+          "translation": "Execution"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der zum Tode verurteilte frühere US-Armeepsychiater Nidal Hasan erhält die Möglichkeit, sein Urteil vor Gericht anzufechten. Ein Bundesrichter setzte die für Donnerstag geplante Exekution vorläufig aus und räumte Hasan eine Frist bis zum 1. Juni ein. Der Verurteilte will die Verfassungsmäßigkeit der gegen ihn verhängten Todesstrafe überprüfen lassen. Die Staatsanwaltschaft legte umgehend Berufung ein. Hasan hatte 2009 auf dem texanischen Militärstützpunkt Fort Hood 13 Menschen getötet. Ein Militärgericht verurteilte ihn 2013 zum Tode. Es wäre die erste Hinrichtung durch die US-Armee seit 65 Jahren. Eine geplante Liveübertragung hatte US-Präsident Donald Trump nach heftiger Kritik abgesagt.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 304.66,
+          "end": 304.88,
+          "translation": "The"
+        },
+        {
+          "word": "zum",
+          "start": 304.88,
+          "end": 305.3,
+          "translation": "to the"
+        },
+        {
+          "word": "Tode",
+          "start": 305.3,
+          "end": 305.84,
+          "translation": "Death"
+        },
+        {
+          "word": "verurteilte",
+          "start": 305.84,
+          "end": 307.3,
+          "translation": "condemned"
+        },
+        {
+          "word": "frühere",
+          "start": 307.3,
+          "end": 308.18,
+          "translation": "earlier"
+        },
+        {
+          "word": "US-Armeepsychiater",
+          "start": 308.18,
+          "end": 310.9,
+          "translation": "U.S. Army psychiatrist"
+        },
+        {
+          "word": "Nidal",
+          "start": 310.9,
+          "end": 311.92,
+          "translation": "Nidal"
+        },
+        {
+          "word": "Hasan",
+          "start": 311.92,
+          "end": 312.96,
+          "translation": "Hasan"
+        },
+        {
+          "word": "erhält",
+          "start": 312.96,
+          "end": 313.98,
+          "translation": "receives"
+        },
+        {
+          "word": "die",
+          "start": 313.98,
+          "end": 314.3,
+          "translation": "the"
+        },
+        {
+          "word": "Möglichkeit,",
+          "start": 314.3,
+          "end": 315.08,
+          "translation": "Possibility,"
+        },
+        {
+          "word": "sein",
+          "start": 315.5,
+          "end": 315.76,
+          "translation": "be"
+        },
+        {
+          "word": "Urteil",
+          "start": 315.76,
+          "end": 316.48,
+          "translation": "Verdict"
+        },
+        {
+          "word": "vor",
+          "start": 316.48,
+          "end": 317.26,
+          "translation": "before"
+        },
+        {
+          "word": "Gericht",
+          "start": 317.26,
+          "end": 317.88,
+          "translation": "Court of law"
+        },
+        {
+          "word": "anzufechten.",
+          "start": 317.88,
+          "end": 319.93,
+          "translation": "to challenge."
+        },
+        {
+          "word": "Ein",
+          "start": 319.93,
+          "end": 320.58,
+          "translation": "A"
+        },
+        {
+          "word": "Bundesrichter",
+          "start": 320.58,
+          "end": 321.84,
+          "translation": "Federal judge"
+        },
+        {
+          "word": "setzte",
+          "start": 321.84,
+          "end": 322.84,
+          "translation": "set"
+        },
+        {
+          "word": "die",
+          "start": 322.84,
+          "end": 323.26,
+          "translation": "the"
+        },
+        {
+          "word": "für",
+          "start": 323.26,
+          "end": 323.66,
+          "translation": "for"
+        },
+        {
+          "word": "Donnerstag",
+          "start": 323.66,
+          "end": 324.74,
+          "translation": "Thursday"
+        },
+        {
+          "word": "geplante",
+          "start": 324.74,
+          "end": 325.82,
+          "translation": "planned"
+        },
+        {
+          "word": "Exekution",
+          "start": 325.82,
+          "end": 327.22,
+          "translation": "Enforcement"
+        },
+        {
+          "word": "vorläufig",
+          "start": 327.22,
+          "end": 329.0,
+          "translation": "preliminary"
+        },
+        {
+          "word": "aus",
+          "start": 329.0,
+          "end": 329.36,
+          "translation": "from"
+        },
+        {
+          "word": "und",
+          "start": 329.36,
+          "end": 330.5,
+          "translation": "and"
+        },
+        {
+          "word": "räumte",
+          "start": 330.5,
+          "end": 331.16,
+          "translation": "conceded"
+        },
+        {
+          "word": "Hasan",
+          "start": 331.16,
+          "end": 331.96,
+          "translation": "Hasan"
+        },
+        {
+          "word": "eine",
+          "start": 331.96,
+          "end": 332.72,
+          "translation": "one"
+        },
+        {
+          "word": "Frist",
+          "start": 332.72,
+          "end": 333.26,
+          "translation": "Deadline"
+        },
+        {
+          "word": "bis",
+          "start": 333.26,
+          "end": 333.68,
+          "translation": "to"
+        },
+        {
+          "word": "zum",
+          "start": 333.68,
+          "end": 334.26,
+          "translation": "to the"
+        },
+        {
+          "word": "1.",
+          "start": 334.26,
+          "end": 334.58,
+          "translation": "1."
+        },
+        {
+          "word": "Juni",
+          "start": 335.04,
+          "end": 335.68,
+          "translation": "June"
+        },
+        {
+          "word": "ein.",
+          "start": 335.68,
+          "end": 336.22,
+          "translation": "in."
+        },
+        {
+          "word": "Der",
+          "start": 337.16,
+          "end": 337.44,
+          "translation": "The"
+        },
+        {
+          "word": "Verurteilte",
+          "start": 337.44,
+          "end": 338.88,
+          "translation": "Convicts"
+        },
+        {
+          "word": "will",
+          "start": 338.88,
+          "end": 339.18,
+          "translation": "wants"
+        },
+        {
+          "word": "die",
+          "start": 339.18,
+          "end": 339.62,
+          "translation": "the"
+        },
+        {
+          "word": "Verfassungsmäßigkeit",
+          "start": 339.62,
+          "end": 341.94,
+          "translation": "Constitutionality"
+        },
+        {
+          "word": "der",
+          "start": 342.4,
+          "end": 342.7,
+          "translation": "the"
+        },
+        {
+          "word": "gegen",
+          "start": 342.7,
+          "end": 343.22,
+          "translation": "vs."
+        },
+        {
+          "word": "ihn",
+          "start": 343.22,
+          "end": 343.7,
+          "translation": "him"
+        },
+        {
+          "word": "verhängten",
+          "start": 343.7,
+          "end": 344.7,
+          "translation": "imposed"
+        },
+        {
+          "word": "Todesstrafe",
+          "start": 344.7,
+          "end": 346.06,
+          "translation": "Death penalty"
+        },
+        {
+          "word": "überprüfen",
+          "start": 346.06,
+          "end": 347.58,
+          "translation": "check"
+        },
+        {
+          "word": "lassen.",
+          "start": 347.58,
+          "end": 348.02,
+          "translation": "leave."
+        },
+        {
+          "word": "Die",
+          "start": 348.76,
+          "end": 349.46,
+          "translation": "The"
+        },
+        {
+          "word": "Staatsanwaltschaft",
+          "start": 349.46,
+          "end": 351.04,
+          "translation": "Public prosecutor's office"
+        },
+        {
+          "word": "legte",
+          "start": 351.04,
+          "end": 351.86,
+          "translation": "laid"
+        },
+        {
+          "word": "umgehend",
+          "start": 351.86,
+          "end": 353.12,
+          "translation": "immediately"
+        },
+        {
+          "word": "Berufung",
+          "start": 353.12,
+          "end": 354.08,
+          "translation": "Appeal"
+        },
+        {
+          "word": "ein.",
+          "start": 354.08,
+          "end": 354.46,
+          "translation": "in."
+        },
+        {
+          "word": "Hasan",
+          "start": 354.46,
+          "end": 356.2,
+          "translation": "Hasan"
+        },
+        {
+          "word": "hatte",
+          "start": 356.2,
+          "end": 356.8,
+          "translation": "had"
+        },
+        {
+          "word": "2009",
+          "start": 356.8,
+          "end": 358.48,
+          "translation": "2009"
+        },
+        {
+          "word": "auf",
+          "start": 358.48,
+          "end": 359.44,
+          "translation": "on"
+        },
+        {
+          "word": "dem",
+          "start": 359.44,
+          "end": 359.8,
+          "translation": "the"
+        },
+        {
+          "word": "texanischen",
+          "start": 359.8,
+          "end": 360.98,
+          "translation": "Texan"
+        },
+        {
+          "word": "Militärstützpunkt",
+          "start": 360.98,
+          "end": 363.24,
+          "translation": "Military base"
+        },
+        {
+          "word": "Fort",
+          "start": 363.24,
+          "end": 363.98,
+          "translation": "Away"
+        },
+        {
+          "word": "Hood",
+          "start": 363.98,
+          "end": 364.26,
+          "translation": "Hood"
+        },
+        {
+          "word": "13",
+          "start": 364.26,
+          "end": 365.36,
+          "translation": "13"
+        },
+        {
+          "word": "Menschen",
+          "start": 365.36,
+          "end": 366.1,
+          "translation": "People"
+        },
+        {
+          "word": "getötet.",
+          "start": 366.1,
+          "end": 367.06,
+          "translation": "killed."
+        },
+        {
+          "word": "Ein",
+          "start": 367.06,
+          "end": 367.88,
+          "translation": "A"
+        },
+        {
+          "word": "Militärgericht",
+          "start": 367.88,
+          "end": 369.34,
+          "translation": "Military Court"
+        },
+        {
+          "word": "verurteilte",
+          "start": 369.34,
+          "end": 370.66,
+          "translation": "condemned"
+        },
+        {
+          "word": "ihn",
+          "start": 370.66,
+          "end": 371.0,
+          "translation": "him"
+        },
+        {
+          "word": "2013",
+          "start": 371.0,
+          "end": 372.62,
+          "translation": "2013"
+        },
+        {
+          "word": "zum",
+          "start": 372.62,
+          "end": 373.9,
+          "translation": "to the"
+        },
+        {
+          "word": "Tode.",
+          "start": 373.9,
+          "end": 374.52,
+          "translation": "Deaths."
+        },
+        {
+          "word": "Es",
+          "start": 374.94,
+          "end": 375.9,
+          "translation": "It"
+        },
+        {
+          "word": "wäre",
+          "start": 375.9,
+          "end": 376.18,
+          "translation": "would be"
+        },
+        {
+          "word": "die",
+          "start": 376.18,
+          "end": 376.64,
+          "translation": "the"
+        },
+        {
+          "word": "erste",
+          "start": 376.64,
+          "end": 377.3,
+          "translation": "first"
+        },
+        {
+          "word": "Hinrichtung",
+          "start": 377.3,
+          "end": 378.46,
+          "translation": "Execution"
+        },
+        {
+          "word": "durch",
+          "start": 378.46,
+          "end": 379.04,
+          "translation": "through"
+        },
+        {
+          "word": "die",
+          "start": 379.04,
+          "end": 379.38,
+          "translation": "the"
+        },
+        {
+          "word": "US-Armee",
+          "start": 379.38,
+          "end": 380.86,
+          "translation": "US Army"
+        },
+        {
+          "word": "seit",
+          "start": 380.86,
+          "end": 381.66,
+          "translation": "since"
+        },
+        {
+          "word": "65",
+          "start": 381.66,
+          "end": 382.82,
+          "translation": "65"
+        },
+        {
+          "word": "Jahren.",
+          "start": 382.82,
+          "end": 383.86,
+          "translation": "years."
+        },
+        {
+          "word": "Eine",
+          "start": 384.76,
+          "end": 385.14,
+          "translation": "One"
+        },
+        {
+          "word": "geplante",
+          "start": 385.14,
+          "end": 386.1,
+          "translation": "planned"
+        },
+        {
+          "word": "Liveübertragung",
+          "start": 386.1,
+          "end": 388.26,
+          "translation": "Live Broadcast"
+        },
+        {
+          "word": "hatte",
+          "start": 388.26,
+          "end": 388.9,
+          "translation": "had"
+        },
+        {
+          "word": "US-Präsident",
+          "start": 388.9,
+          "end": 390.64,
+          "translation": "US President"
+        },
+        {
+          "word": "Donald",
+          "start": 390.64,
+          "end": 391.28,
+          "translation": "Donald"
+        },
+        {
+          "word": "Trump",
+          "start": 391.28,
+          "end": 391.98,
+          "translation": "Trump"
+        },
+        {
+          "word": "nach",
+          "start": 391.98,
+          "end": 392.7,
+          "translation": "to"
+        },
+        {
+          "word": "heftiger",
+          "start": 392.7,
+          "end": 393.6,
+          "translation": "more violent"
+        },
+        {
+          "word": "Kritik",
+          "start": 393.6,
+          "end": 394.52,
+          "translation": "Criticism"
+        },
+        {
+          "word": "abgesagt.",
+          "start": 394.52,
+          "end": 395.7,
+          "translation": "canceled."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Deutschland begrüßt Billigung von Gaza-Friedenstruppe",
+      "words": [
+        {
+          "word": "Deutschland",
+          "start": 396.7,
+          "end": 397.58,
+          "translation": "Germany"
+        },
+        {
+          "word": "begrüßt",
+          "start": 397.58,
+          "end": 398.78,
+          "translation": "Welcomes"
+        },
+        {
+          "word": "Billigung",
+          "start": 398.78,
+          "end": 399.36,
+          "translation": "Approval"
+        },
+        {
+          "word": "von",
+          "start": 399.36,
+          "end": 399.94,
+          "translation": "from"
+        },
+        {
+          "word": "Gaza-Friedenstruppe",
+          "start": 399.94,
+          "end": 402.64,
+          "translation": "Gaza Peacekeeping Force"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die Billigung einer internationalen Stabilisierungstruppe für den Gazastreifen durch Israel ist bei der Bundesregierung auf ein positives Echo gestoßen. Das israelische Sicherheitskabinett habe damit eine wichtige Entscheidung getroffen, sagte eine Sprecherin des Auswärtigen Amtes in Berlin. Es sei begrüßenswert, wenn sich insbesondere regionale Staaten intensiv einbrächten. Auf die Frage nach einer deutschen Beteiligung wollte sich die Sprecherin nicht konkret äußern. Eine Hauptaufgabe der Friedenstruppe wäre die Entwaffnung der im Gazastreifen herrschenden Palästinenserorganisation Hamas. Nach Medieninformationen wollen möglicherweise Albanien, Kasachstan, Kosovo, Marokko und Uganda Kontingente bereitstellen.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 402.64,
+          "end": 402.98,
+          "translation": "The"
+        },
+        {
+          "word": "Billigung",
+          "start": 402.98,
+          "end": 403.78,
+          "translation": "Approval"
+        },
+        {
+          "word": "einer",
+          "start": 403.78,
+          "end": 404.34,
+          "translation": "one"
+        },
+        {
+          "word": "internationalen",
+          "start": 404.34,
+          "end": 406.4,
+          "translation": "international"
+        },
+        {
+          "word": "Stabilisierungstruppe",
+          "start": 406.4,
+          "end": 408.74,
+          "translation": "Stabilization Force"
+        },
+        {
+          "word": "für",
+          "start": 408.74,
+          "end": 409.28,
+          "translation": "for"
+        },
+        {
+          "word": "den",
+          "start": 409.28,
+          "end": 409.6,
+          "translation": "the"
+        },
+        {
+          "word": "Gazastreifen",
+          "start": 409.6,
+          "end": 410.98,
+          "translation": "Gaza Strip"
+        },
+        {
+          "word": "durch",
+          "start": 410.98,
+          "end": 411.38,
+          "translation": "through"
+        },
+        {
+          "word": "Israel",
+          "start": 411.38,
+          "end": 412.3,
+          "translation": "Israel"
+        },
+        {
+          "word": "ist",
+          "start": 412.3,
+          "end": 413.24,
+          "translation": "is"
+        },
+        {
+          "word": "bei",
+          "start": 413.24,
+          "end": 413.68,
+          "translation": "with"
+        },
+        {
+          "word": "der",
+          "start": 413.68,
+          "end": 413.96,
+          "translation": "the"
+        },
+        {
+          "word": "Bundesregierung",
+          "start": 413.96,
+          "end": 415.2,
+          "translation": "Federal Government"
+        },
+        {
+          "word": "auf",
+          "start": 415.2,
+          "end": 416.16,
+          "translation": "on"
+        },
+        {
+          "word": "ein",
+          "start": 416.16,
+          "end": 416.54,
+          "translation": "a"
+        },
+        {
+          "word": "positives",
+          "start": 416.54,
+          "end": 417.56,
+          "translation": "positive"
+        },
+        {
+          "word": "Echo",
+          "start": 417.56,
+          "end": 418.2,
+          "translation": "Echo"
+        },
+        {
+          "word": "gestoßen.",
+          "start": 418.2,
+          "end": 419.18,
+          "translation": "encountered."
+        },
+        {
+          "word": "Das",
+          "start": 419.72,
+          "end": 420.42,
+          "translation": "The"
+        },
+        {
+          "word": "israelische",
+          "start": 420.42,
+          "end": 421.9,
+          "translation": "Israeli"
+        },
+        {
+          "word": "Sicherheitskabinett",
+          "start": 421.9,
+          "end": 423.94,
+          "translation": "Security cabinet"
+        },
+        {
+          "word": "habe",
+          "start": 423.94,
+          "end": 424.68,
+          "translation": "have"
+        },
+        {
+          "word": "damit",
+          "start": 424.68,
+          "end": 425.4,
+          "translation": "so that"
+        },
+        {
+          "word": "eine",
+          "start": 425.4,
+          "end": 425.88,
+          "translation": "one"
+        },
+        {
+          "word": "wichtige",
+          "start": 425.88,
+          "end": 426.52,
+          "translation": "important"
+        },
+        {
+          "word": "Entscheidung",
+          "start": 426.52,
+          "end": 427.48,
+          "translation": "Decision"
+        },
+        {
+          "word": "getroffen,",
+          "start": 427.48,
+          "end": 428.28,
+          "translation": "met,"
+        },
+        {
+          "word": "sagte",
+          "start": 428.28,
+          "end": 429.58,
+          "translation": "said"
+        },
+        {
+          "word": "eine",
+          "start": 429.58,
+          "end": 430.12,
+          "translation": "one"
+        },
+        {
+          "word": "Sprecherin",
+          "start": 430.12,
+          "end": 431.22,
+          "translation": "Speaker"
+        },
+        {
+          "word": "des",
+          "start": 431.22,
+          "end": 431.64,
+          "translation": "of the"
+        },
+        {
+          "word": "Auswärtigen",
+          "start": 431.64,
+          "end": 432.86,
+          "translation": "Foreigners"
+        },
+        {
+          "word": "Amtes",
+          "start": 432.86,
+          "end": 433.44,
+          "translation": "Office"
+        },
+        {
+          "word": "in",
+          "start": 433.44,
+          "end": 433.98,
+          "translation": "in"
+        },
+        {
+          "word": "Berlin.",
+          "start": 433.98,
+          "end": 434.6,
+          "translation": "Berlin."
+        },
+        {
+          "word": "Es",
+          "start": 435.6,
+          "end": 436.0,
+          "translation": "It"
+        },
+        {
+          "word": "sei",
+          "start": 436.0,
+          "end": 436.48,
+          "translation": "be"
+        },
+        {
+          "word": "begrüßenswert,",
+          "start": 436.48,
+          "end": 438.0,
+          "translation": "welcome,"
+        },
+        {
+          "word": "wenn",
+          "start": 438.46,
+          "end": 438.84,
+          "translation": "when"
+        },
+        {
+          "word": "sich",
+          "start": 438.84,
+          "end": 439.2,
+          "translation": "itself"
+        },
+        {
+          "word": "insbesondere",
+          "start": 439.2,
+          "end": 440.42,
+          "translation": "in particular"
+        },
+        {
+          "word": "regionale",
+          "start": 440.42,
+          "end": 442.02,
+          "translation": "regional"
+        },
+        {
+          "word": "Staaten",
+          "start": 442.02,
+          "end": 442.76,
+          "translation": "States"
+        },
+        {
+          "word": "intensiv",
+          "start": 442.76,
+          "end": 444.16,
+          "translation": "intensive"
+        },
+        {
+          "word": "einbrächten.",
+          "start": 444.16,
+          "end": 445.84,
+          "translation": "brought in."
+        },
+        {
+          "word": "Auf",
+          "start": 445.84,
+          "end": 446.54,
+          "translation": "On"
+        },
+        {
+          "word": "die",
+          "start": 446.54,
+          "end": 446.8,
+          "translation": "the"
+        },
+        {
+          "word": "Frage",
+          "start": 446.8,
+          "end": 447.18,
+          "translation": "Question"
+        },
+        {
+          "word": "nach",
+          "start": 447.18,
+          "end": 447.78,
+          "translation": "to"
+        },
+        {
+          "word": "einer",
+          "start": 447.78,
+          "end": 448.32,
+          "translation": "one"
+        },
+        {
+          "word": "deutschen",
+          "start": 448.32,
+          "end": 449.02,
+          "translation": "German"
+        },
+        {
+          "word": "Beteiligung",
+          "start": 449.02,
+          "end": 450.2,
+          "translation": "Participation"
+        },
+        {
+          "word": "wollte",
+          "start": 450.2,
+          "end": 451.1,
+          "translation": "wanted"
+        },
+        {
+          "word": "sich",
+          "start": 451.1,
+          "end": 451.66,
+          "translation": "itself"
+        },
+        {
+          "word": "die",
+          "start": 451.66,
+          "end": 451.94,
+          "translation": "the"
+        },
+        {
+          "word": "Sprecherin",
+          "start": 451.94,
+          "end": 452.96,
+          "translation": "Speaker"
+        },
+        {
+          "word": "nicht",
+          "start": 452.96,
+          "end": 453.4,
+          "translation": "not"
+        },
+        {
+          "word": "konkret",
+          "start": 453.4,
+          "end": 454.22,
+          "translation": "concrete"
+        },
+        {
+          "word": "äußern.",
+          "start": 454.22,
+          "end": 455.26,
+          "translation": "express."
+        },
+        {
+          "word": "Eine",
+          "start": 456.14,
+          "end": 456.56,
+          "translation": "One"
+        },
+        {
+          "word": "Hauptaufgabe",
+          "start": 456.56,
+          "end": 457.98,
+          "translation": "Main Task"
+        },
+        {
+          "word": "der",
+          "start": 457.98,
+          "end": 458.28,
+          "translation": "the"
+        },
+        {
+          "word": "Friedenstruppe",
+          "start": 458.28,
+          "end": 459.56,
+          "translation": "Peacekeeping Force"
+        },
+        {
+          "word": "wäre",
+          "start": 459.56,
+          "end": 460.52,
+          "translation": "would be"
+        },
+        {
+          "word": "die",
+          "start": 460.52,
+          "end": 460.96,
+          "translation": "the"
+        },
+        {
+          "word": "Entwaffnung",
+          "start": 460.96,
+          "end": 462.1,
+          "translation": "Disarmament"
+        },
+        {
+          "word": "der",
+          "start": 462.1,
+          "end": 462.84,
+          "translation": "the"
+        },
+        {
+          "word": "im",
+          "start": 462.84,
+          "end": 463.26,
+          "translation": "in the"
+        },
+        {
+          "word": "Gazastreifen",
+          "start": 463.26,
+          "end": 464.5,
+          "translation": "Gaza Strip"
+        },
+        {
+          "word": "herrschenden",
+          "start": 464.5,
+          "end": 465.52,
+          "translation": "prevailing"
+        },
+        {
+          "word": "Palästinenserorganisation",
+          "start": 465.52,
+          "end": 468.18,
+          "translation": "Palestinian organization"
+        },
+        {
+          "word": "Hamas.",
+          "start": 468.18,
+          "end": 469.44,
+          "translation": "Hamas."
+        },
+        {
+          "word": "Nach",
+          "start": 470.0,
+          "end": 470.7,
+          "translation": "After"
+        },
+        {
+          "word": "Medieninformationen",
+          "start": 470.7,
+          "end": 473.44,
+          "translation": "Media Information"
+        },
+        {
+          "word": "wollen",
+          "start": 473.44,
+          "end": 474.04,
+          "translation": "want"
+        },
+        {
+          "word": "möglicherweise",
+          "start": 474.04,
+          "end": 475.7,
+          "translation": "possibly"
+        },
+        {
+          "word": "Albanien,",
+          "start": 475.7,
+          "end": 476.96,
+          "translation": "Albania,"
+        },
+        {
+          "word": "Kasachstan,",
+          "start": 477.42,
+          "end": 478.16,
+          "translation": "Kazakhstan,"
+        },
+        {
+          "word": "Kosovo,",
+          "start": 478.9,
+          "end": 479.56,
+          "translation": "Kosovo,"
+        },
+        {
+          "word": "Marokko",
+          "start": 480.12,
+          "end": 480.8,
+          "translation": "Morocco"
+        },
+        {
+          "word": "und",
+          "start": 480.8,
+          "end": 481.72,
+          "translation": "and"
+        },
+        {
+          "word": "Uganda",
+          "start": 481.72,
+          "end": 482.5,
+          "translation": "Uganda"
+        },
+        {
+          "word": "Kontingente",
+          "start": 482.5,
+          "end": 484.24,
+          "translation": "Quotas"
+        },
+        {
+          "word": "bereitstellen.",
+          "start": 484.24,
+          "end": 485.5,
+          "translation": "provide."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "UN-Bericht zu Menschenhandel vorgelegt",
+      "words": [
+        {
+          "word": "UN-Bericht",
+          "start": 485.5,
+          "end": 487.88,
+          "translation": "UN Report"
+        },
+        {
+          "word": "zu",
+          "start": 487.88,
+          "end": 488.24,
+          "translation": "to"
+        },
+        {
+          "word": "Menschenhandel",
+          "start": 488.24,
+          "end": 489.56,
+          "translation": "Human trafficking"
+        },
+        {
+          "word": "vorgelegt",
+          "start": 489.56,
+          "end": 490.6,
+          "translation": "submitted"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Laut einem Bericht der Vereinten Nationen nehmen Menschenhändler immer mehr minderjährige Mädchen ins Visier, um sie sexuell auszubeuten. Insgesamt seien im vorletzten Jahr rund 75.000 Fälle von Menschenhandel gemeldet worden, davon 18.600 mit sexuellem Hintergrund, teilte das UN-Büro für Drogen- und Verbrechensbekämpfung (UNODC) in Wien mit. Der Anteil der Mädchen unter den Opfern stieg demnach seit 2019 von 23 auf 33 Prozent. Um an ihre Opfer heranzukommen, nutzten die Menschenhändler dem Bericht zufolge verstärkt Online-Plattformen wie etwa soziale Netzwerke, Dating-Apps oder Spiele. Auch Künstliche Intelligenz und sogenannte Deepfakes spielten zunehmend eine Rolle.",
+      "words": [
+        {
+          "word": "Laut",
+          "start": 491.16,
+          "end": 491.56,
+          "translation": "According to"
+        },
+        {
+          "word": "einem",
+          "start": 491.56,
+          "end": 492.06,
+          "translation": "one"
+        },
+        {
+          "word": "Bericht",
+          "start": 492.06,
+          "end": 492.76,
+          "translation": "Report"
+        },
+        {
+          "word": "der",
+          "start": 492.76,
+          "end": 493.06,
+          "translation": "the"
+        },
+        {
+          "word": "Vereinten",
+          "start": 493.06,
+          "end": 494.06,
+          "translation": "United"
+        },
+        {
+          "word": "Nationen",
+          "start": 494.06,
+          "end": 495.32,
+          "translation": "Nations"
+        },
+        {
+          "word": "nehmen",
+          "start": 495.6,
+          "end": 495.94,
+          "translation": "take"
+        },
+        {
+          "word": "Menschenhändler",
+          "start": 495.94,
+          "end": 497.28,
+          "translation": "human trafficker"
+        },
+        {
+          "word": "immer",
+          "start": 497.28,
+          "end": 498.06,
+          "translation": "always"
+        },
+        {
+          "word": "mehr",
+          "start": 498.06,
+          "end": 498.56,
+          "translation": "more"
+        },
+        {
+          "word": "minderjährige",
+          "start": 498.56,
+          "end": 499.86,
+          "translation": "minors"
+        },
+        {
+          "word": "Mädchen",
+          "start": 499.86,
+          "end": 500.5,
+          "translation": "Girls"
+        },
+        {
+          "word": "ins",
+          "start": 500.5,
+          "end": 501.02,
+          "translation": "ins"
+        },
+        {
+          "word": "Visier,",
+          "start": 501.02,
+          "end": 501.68,
+          "translation": "Visor,"
+        },
+        {
+          "word": "um",
+          "start": 502.16,
+          "end": 502.34,
+          "translation": "to"
+        },
+        {
+          "word": "sie",
+          "start": 502.34,
+          "end": 502.62,
+          "translation": "them"
+        },
+        {
+          "word": "sexuell",
+          "start": 502.62,
+          "end": 503.48,
+          "translation": "sexual"
+        },
+        {
+          "word": "auszubeuten.",
+          "start": 503.48,
+          "end": 504.9,
+          "translation": "to exploit."
+        },
+        {
+          "word": "Insgesamt",
+          "start": 505.9,
+          "end": 506.78,
+          "translation": "Total"
+        },
+        {
+          "word": "seien",
+          "start": 506.78,
+          "end": 507.44,
+          "translation": "be"
+        },
+        {
+          "word": "im",
+          "start": 507.44,
+          "end": 507.74,
+          "translation": "in the"
+        },
+        {
+          "word": "vorletzten",
+          "start": 507.74,
+          "end": 508.74,
+          "translation": "penultimate"
+        },
+        {
+          "word": "Jahr",
+          "start": 508.74,
+          "end": 509.08,
+          "translation": "Year"
+        },
+        {
+          "word": "rund",
+          "start": 509.08,
+          "end": 509.86,
+          "translation": "round"
+        },
+        {
+          "word": "75.000",
+          "start": 509.86,
+          "end": 511.88,
+          "translation": "75,000"
+        },
+        {
+          "word": "Fälle",
+          "start": 511.88,
+          "end": 512.34,
+          "translation": "Cases"
+        },
+        {
+          "word": "von",
+          "start": 512.34,
+          "end": 512.98,
+          "translation": "from"
+        },
+        {
+          "word": "Menschenhandel",
+          "start": 512.98,
+          "end": 514.38,
+          "translation": "Human trafficking"
+        },
+        {
+          "word": "gemeldet",
+          "start": 514.38,
+          "end": 515.12,
+          "translation": "reported"
+        },
+        {
+          "word": "worden,",
+          "start": 515.12,
+          "end": 515.68,
+          "translation": "been,"
+        },
+        {
+          "word": "davon",
+          "start": 516.44,
+          "end": 517.16,
+          "translation": "thereof"
+        },
+        {
+          "word": "18.600",
+          "start": 517.16,
+          "end": 519.08,
+          "translation": "18,600"
+        },
+        {
+          "word": "mit",
+          "start": 519.08,
+          "end": 520.3,
+          "translation": "with"
+        },
+        {
+          "word": "sexuellem",
+          "start": 520.3,
+          "end": 521.38,
+          "translation": "sexual"
+        },
+        {
+          "word": "Hintergrund,",
+          "start": 521.38,
+          "end": 522.22,
+          "translation": "Background,"
+        },
+        {
+          "word": "teilte",
+          "start": 522.22,
+          "end": 523.56,
+          "translation": "shared"
+        },
+        {
+          "word": "das",
+          "start": 523.56,
+          "end": 523.96,
+          "translation": "the"
+        },
+        {
+          "word": "UN-Büro",
+          "start": 523.96,
+          "end": 525.26,
+          "translation": "UN Office"
+        },
+        {
+          "word": "für",
+          "start": 525.26,
+          "end": 526.1,
+          "translation": "for"
+        },
+        {
+          "word": "Drogen-",
+          "start": 526.1,
+          "end": 526.8,
+          "translation": "Drug-"
+        },
+        {
+          "word": "und",
+          "start": 527.0,
+          "end": 527.38,
+          "translation": "and"
+        },
+        {
+          "word": "Verbrechensbekämpfung",
+          "start": 527.38,
+          "end": 529.46,
+          "translation": "Crime Prevention"
+        },
+        {
+          "word": "(UNODC)",
+          "start": 529.46,
+          "end": 531.18,
+          "translation": "(UNODC)"
+        },
+        {
+          "word": "in",
+          "start": 531.18,
+          "end": 532.1,
+          "translation": "in"
+        },
+        {
+          "word": "Wien",
+          "start": 532.1,
+          "end": 532.62,
+          "translation": "Vienna"
+        },
+        {
+          "word": "mit.",
+          "start": 532.62,
+          "end": 532.96,
+          "translation": "with."
+        },
+        {
+          "word": "Der",
+          "start": 534.02,
+          "end": 534.18,
+          "translation": "The"
+        },
+        {
+          "word": "Anteil",
+          "start": 534.18,
+          "end": 534.98,
+          "translation": "Share"
+        },
+        {
+          "word": "der",
+          "start": 534.98,
+          "end": 535.3,
+          "translation": "the"
+        },
+        {
+          "word": "Mädchen",
+          "start": 535.3,
+          "end": 536.04,
+          "translation": "Girls"
+        },
+        {
+          "word": "unter",
+          "start": 536.04,
+          "end": 536.58,
+          "translation": "under"
+        },
+        {
+          "word": "den",
+          "start": 536.58,
+          "end": 536.94,
+          "translation": "the"
+        },
+        {
+          "word": "Opfern",
+          "start": 536.94,
+          "end": 537.54,
+          "translation": "Sacrifice"
+        },
+        {
+          "word": "stieg",
+          "start": 537.54,
+          "end": 538.74,
+          "translation": "rose"
+        },
+        {
+          "word": "demnach",
+          "start": 538.74,
+          "end": 539.7,
+          "translation": "therefore"
+        },
+        {
+          "word": "seit",
+          "start": 539.7,
+          "end": 540.14,
+          "translation": "since"
+        },
+        {
+          "word": "2019",
+          "start": 540.14,
+          "end": 541.62,
+          "translation": "2019"
+        },
+        {
+          "word": "von",
+          "start": 541.62,
+          "end": 542.96,
+          "translation": "from"
+        },
+        {
+          "word": "23",
+          "start": 542.96,
+          "end": 544.02,
+          "translation": "23"
+        },
+        {
+          "word": "auf",
+          "start": 544.02,
+          "end": 545.18,
+          "translation": "on"
+        },
+        {
+          "word": "33",
+          "start": 545.18,
+          "end": 547.86,
+          "translation": "33"
+        },
+        {
+          "word": "Prozent.",
+          "start": 547.86,
+          "end": 548.4,
+          "translation": "percent."
+        },
+        {
+          "word": "Um",
+          "start": 548.4,
+          "end": 549.1,
+          "translation": "To"
+        },
+        {
+          "word": "an",
+          "start": 549.1,
+          "end": 549.58,
+          "translation": "on"
+        },
+        {
+          "word": "ihre",
+          "start": 549.58,
+          "end": 550.04,
+          "translation": "their"
+        },
+        {
+          "word": "Opfer",
+          "start": 550.04,
+          "end": 550.68,
+          "translation": "Victim"
+        },
+        {
+          "word": "heranzukommen,",
+          "start": 550.68,
+          "end": 551.98,
+          "translation": "to get close to,"
+        },
+        {
+          "word": "nutzten",
+          "start": 552.6,
+          "end": 553.3,
+          "translation": "used"
+        },
+        {
+          "word": "die",
+          "start": 553.3,
+          "end": 553.58,
+          "translation": "the"
+        },
+        {
+          "word": "Menschenhändler",
+          "start": 553.58,
+          "end": 554.84,
+          "translation": "human trafficker"
+        },
+        {
+          "word": "dem",
+          "start": 554.84,
+          "end": 555.22,
+          "translation": "the"
+        },
+        {
+          "word": "Bericht",
+          "start": 555.22,
+          "end": 555.74,
+          "translation": "Report"
+        },
+        {
+          "word": "zufolge",
+          "start": 555.74,
+          "end": 556.6,
+          "translation": "according to"
+        },
+        {
+          "word": "verstärkt",
+          "start": 557.34,
+          "end": 558.14,
+          "translation": "reinforced"
+        },
+        {
+          "word": "Online-Plattformen",
+          "start": 558.14,
+          "end": 560.42,
+          "translation": "Online platforms"
+        },
+        {
+          "word": "wie",
+          "start": 560.42,
+          "end": 561.0,
+          "translation": "like"
+        },
+        {
+          "word": "etwa",
+          "start": 561.0,
+          "end": 561.66,
+          "translation": "about"
+        },
+        {
+          "word": "soziale",
+          "start": 561.66,
+          "end": 562.86,
+          "translation": "social"
+        },
+        {
+          "word": "Netzwerke,",
+          "start": 562.86,
+          "end": 563.84,
+          "translation": "Networks,"
+        },
+        {
+          "word": "Dating-Apps",
+          "start": 563.84,
+          "end": 565.9,
+          "translation": "Dating Apps"
+        },
+        {
+          "word": "oder",
+          "start": 565.9,
+          "end": 566.5,
+          "translation": "or"
+        },
+        {
+          "word": "Spiele.",
+          "start": 566.5,
+          "end": 567.4,
+          "translation": "Games."
+        },
+        {
+          "word": "Auch",
+          "start": 568.1,
+          "end": 568.8,
+          "translation": "Also"
+        },
+        {
+          "word": "Künstliche",
+          "start": 568.8,
+          "end": 569.88,
+          "translation": "Artificial"
+        },
+        {
+          "word": "Intelligenz",
+          "start": 569.88,
+          "end": 571.32,
+          "translation": "Intelligence"
+        },
+        {
+          "word": "und",
+          "start": 571.32,
+          "end": 571.96,
+          "translation": "and"
+        },
+        {
+          "word": "sogenannte",
+          "start": 571.96,
+          "end": 573.06,
+          "translation": "so-called"
+        },
+        {
+          "word": "Deepfakes",
+          "start": 573.06,
+          "end": 574.22,
+          "translation": "Deepfakes"
+        },
+        {
+          "word": "spielten",
+          "start": 574.22,
+          "end": 575.36,
+          "translation": "played"
+        },
+        {
+          "word": "zunehmend",
+          "start": 575.36,
+          "end": 576.58,
+          "translation": "increasingly"
+        },
+        {
+          "word": "eine",
+          "start": 576.58,
+          "end": 577.12,
+          "translation": "one"
+        },
+        {
+          "word": "Rolle.",
+          "start": 577.12,
+          "end": 577.58,
+          "translation": "Role."
+        }
+      ]
+    }
+  ]
+}

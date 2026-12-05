@@ -1,0 +1,3430 @@
+{
+  "id": 80126442,
+  "title": "03.12.2026 – Langsam Gesprochene Nachrichten",
+  "date": "2026-12-03",
+  "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/dwelle/dira/mp3/deutschkurse/langsamenachrichten/E17DA461_2.mp3",
+  "duration": 453,
+  "imageUrl": "https://static.dw.com/image/80125847_303.jpg",
+  "paragraphs": [
+    {
+      "isHeadline": true,
+      "text": "Drohnenangriff auf deutsche Botschaft in Kyjiw sorgt für Empörung",
+      "words": [
+        {
+          "word": "Drohnenangriff",
+          "start": 16.26,
+          "end": 17.42,
+          "translation": "Drone attack"
+        },
+        {
+          "word": "auf",
+          "start": 17.42,
+          "end": 17.8,
+          "translation": "on"
+        },
+        {
+          "word": "deutsche",
+          "start": 17.8,
+          "end": 18.24,
+          "translation": "German"
+        },
+        {
+          "word": "Botschaft",
+          "start": 18.24,
+          "end": 18.84,
+          "translation": "Message"
+        },
+        {
+          "word": "in",
+          "start": 18.84,
+          "end": 19.24,
+          "translation": "in"
+        },
+        {
+          "word": "Kyjiw",
+          "start": 19.24,
+          "end": 19.72,
+          "translation": "Kyiv"
+        },
+        {
+          "word": "sorgt",
+          "start": 19.72,
+          "end": 20.3,
+          "translation": "provides"
+        },
+        {
+          "word": "für",
+          "start": 20.3,
+          "end": 20.68,
+          "translation": "for"
+        },
+        {
+          "word": "Empörung",
+          "start": 20.68,
+          "end": 21.32,
+          "translation": "Outrage"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Bundeskanzler Friedrich Merz hat die massiven russischen Angriffe auf die Ukraine und die Beschädigung der deutschen Botschaft in Kyjiw verurteilt. Auf X schrieb er, seine Gedanken seien bei den Betroffenen. Zugleich zeigte er sich erleichtert, dass das Botschaftspersonal unverletzt geblieben sei. Deutschland werde die Ukraine weiterhin unbeirrt unterstützen, betonte Merz. Der Flugkörper war am Mittwoch nahe der deutschen Botschaft eingeschlagen. Durch die Wucht der Explosion gingen mehrere Fensterscheiben zu Bruch. In der Schweiz beginnt unterdessen an diesem Donnerstag ein Treffen der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE). Die weltweit größte Sicherheitsorganisation befasst sich unter anderem mit der Ukraine und den laufenden Friedensbemühungen.",
+      "words": [
+        {
+          "word": "Bundeskanzler",
+          "start": 22.8,
+          "end": 23.78,
+          "translation": "Federal Chancellor"
+        },
+        {
+          "word": "Friedrich",
+          "start": 23.78,
+          "end": 24.36,
+          "translation": "Frederick"
+        },
+        {
+          "word": "Merz",
+          "start": 24.36,
+          "end": 24.86,
+          "translation": "Merz"
+        },
+        {
+          "word": "hat",
+          "start": 24.86,
+          "end": 25.12,
+          "translation": "has"
+        },
+        {
+          "word": "die",
+          "start": 25.12,
+          "end": 25.44,
+          "translation": "the"
+        },
+        {
+          "word": "massiven",
+          "start": 25.44,
+          "end": 26.1,
+          "translation": "massive"
+        },
+        {
+          "word": "russischen",
+          "start": 26.1,
+          "end": 26.92,
+          "translation": "russian"
+        },
+        {
+          "word": "Angriffe",
+          "start": 26.92,
+          "end": 27.72,
+          "translation": "Attacks"
+        },
+        {
+          "word": "auf",
+          "start": 27.72,
+          "end": 28.2,
+          "translation": "on"
+        },
+        {
+          "word": "die",
+          "start": 28.2,
+          "end": 28.5,
+          "translation": "the"
+        },
+        {
+          "word": "Ukraine",
+          "start": 28.5,
+          "end": 29.1,
+          "translation": "Ukraine"
+        },
+        {
+          "word": "und",
+          "start": 29.1,
+          "end": 30.22,
+          "translation": "and"
+        },
+        {
+          "word": "die",
+          "start": 30.22,
+          "end": 30.54,
+          "translation": "the"
+        },
+        {
+          "word": "Beschädigung",
+          "start": 30.54,
+          "end": 31.38,
+          "translation": "Damage"
+        },
+        {
+          "word": "der",
+          "start": 31.38,
+          "end": 31.76,
+          "translation": "the"
+        },
+        {
+          "word": "deutschen",
+          "start": 31.76,
+          "end": 32.3,
+          "translation": "German"
+        },
+        {
+          "word": "Botschaft",
+          "start": 32.3,
+          "end": 33.0,
+          "translation": "Message"
+        },
+        {
+          "word": "in",
+          "start": 33.0,
+          "end": 33.4,
+          "translation": "in"
+        },
+        {
+          "word": "Kyjiw",
+          "start": 33.4,
+          "end": 33.84,
+          "translation": "Kyiv"
+        },
+        {
+          "word": "verurteilt.",
+          "start": 33.84,
+          "end": 35.08,
+          "translation": "condemned."
+        },
+        {
+          "word": "Auf",
+          "start": 35.98,
+          "end": 36.3,
+          "translation": "On"
+        },
+        {
+          "word": "X",
+          "start": 36.3,
+          "end": 36.6,
+          "translation": "X"
+        },
+        {
+          "word": "schrieb",
+          "start": 36.6,
+          "end": 37.06,
+          "translation": "wrote"
+        },
+        {
+          "word": "er,",
+          "start": 37.06,
+          "end": 37.44,
+          "translation": "he,"
+        },
+        {
+          "word": "seine",
+          "start": 37.86,
+          "end": 38.26,
+          "translation": "his"
+        },
+        {
+          "word": "Gedanken",
+          "start": 38.26,
+          "end": 38.64,
+          "translation": "Thoughts"
+        },
+        {
+          "word": "seien",
+          "start": 38.64,
+          "end": 39.46,
+          "translation": "be"
+        },
+        {
+          "word": "bei",
+          "start": 39.46,
+          "end": 39.8,
+          "translation": "with"
+        },
+        {
+          "word": "den",
+          "start": 39.8,
+          "end": 40.1,
+          "translation": "the"
+        },
+        {
+          "word": "Betroffenen.",
+          "start": 40.1,
+          "end": 40.94,
+          "translation": "Those affected."
+        },
+        {
+          "word": "Zugleich",
+          "start": 41.86,
+          "end": 42.56,
+          "translation": "At the same time"
+        },
+        {
+          "word": "zeigte",
+          "start": 42.56,
+          "end": 43.36,
+          "translation": "showed"
+        },
+        {
+          "word": "er",
+          "start": 43.36,
+          "end": 43.54,
+          "translation": "he"
+        },
+        {
+          "word": "sich",
+          "start": 43.54,
+          "end": 43.92,
+          "translation": "itself"
+        },
+        {
+          "word": "erleichtert,",
+          "start": 43.92,
+          "end": 44.74,
+          "translation": "easier,"
+        },
+        {
+          "word": "dass",
+          "start": 45.14,
+          "end": 45.38,
+          "translation": "that"
+        },
+        {
+          "word": "das",
+          "start": 45.38,
+          "end": 45.8,
+          "translation": "the"
+        },
+        {
+          "word": "Botschaftspersonal",
+          "start": 45.8,
+          "end": 47.44,
+          "translation": "Embassy staff"
+        },
+        {
+          "word": "unverletzt",
+          "start": 47.44,
+          "end": 48.42,
+          "translation": "unharmed"
+        },
+        {
+          "word": "geblieben",
+          "start": 48.42,
+          "end": 49.04,
+          "translation": "remained"
+        },
+        {
+          "word": "sei.",
+          "start": 49.04,
+          "end": 49.38,
+          "translation": "be."
+        },
+        {
+          "word": "Deutschland",
+          "start": 51.08,
+          "end": 52.26,
+          "translation": "Germany"
+        },
+        {
+          "word": "werde",
+          "start": 52.26,
+          "end": 52.8,
+          "translation": "will"
+        },
+        {
+          "word": "die",
+          "start": 52.8,
+          "end": 53.36,
+          "translation": "the"
+        },
+        {
+          "word": "Ukraine",
+          "start": 53.36,
+          "end": 53.82,
+          "translation": "Ukraine"
+        },
+        {
+          "word": "weiterhin",
+          "start": 53.82,
+          "end": 55.02,
+          "translation": "furthermore"
+        },
+        {
+          "word": "unbeirrt",
+          "start": 55.02,
+          "end": 56.24,
+          "translation": "undeterred"
+        },
+        {
+          "word": "unterstützen,",
+          "start": 56.24,
+          "end": 57.08,
+          "translation": "support,"
+        },
+        {
+          "word": "betonte",
+          "start": 57.7,
+          "end": 58.06,
+          "translation": "emphasized"
+        },
+        {
+          "word": "Merz.",
+          "start": 58.06,
+          "end": 59.52,
+          "translation": "Merz."
+        },
+        {
+          "word": "Der",
+          "start": 59.52,
+          "end": 59.76,
+          "translation": "The"
+        },
+        {
+          "word": "Flugkörper",
+          "start": 59.76,
+          "end": 60.62,
+          "translation": "Missile"
+        },
+        {
+          "word": "war",
+          "start": 60.62,
+          "end": 61.08,
+          "translation": "was"
+        },
+        {
+          "word": "am",
+          "start": 61.08,
+          "end": 61.52,
+          "translation": "on"
+        },
+        {
+          "word": "Mittwoch",
+          "start": 61.52,
+          "end": 62.08,
+          "translation": "Wednesday"
+        },
+        {
+          "word": "nahe",
+          "start": 62.08,
+          "end": 62.9,
+          "translation": "near"
+        },
+        {
+          "word": "der",
+          "start": 62.9,
+          "end": 63.04,
+          "translation": "the"
+        },
+        {
+          "word": "deutschen",
+          "start": 63.04,
+          "end": 63.5,
+          "translation": "German"
+        },
+        {
+          "word": "Botschaft",
+          "start": 63.5,
+          "end": 64.16,
+          "translation": "Message"
+        },
+        {
+          "word": "eingeschlagen.",
+          "start": 64.16,
+          "end": 65.14,
+          "translation": "struck."
+        },
+        {
+          "word": "Durch",
+          "start": 65.88,
+          "end": 66.58,
+          "translation": "Through"
+        },
+        {
+          "word": "die",
+          "start": 66.58,
+          "end": 66.88,
+          "translation": "the"
+        },
+        {
+          "word": "Wucht",
+          "start": 66.88,
+          "end": 67.28,
+          "translation": "Force"
+        },
+        {
+          "word": "der",
+          "start": 67.28,
+          "end": 67.66,
+          "translation": "the"
+        },
+        {
+          "word": "Explosion",
+          "start": 67.66,
+          "end": 68.52,
+          "translation": "Explosion"
+        },
+        {
+          "word": "gingen",
+          "start": 68.52,
+          "end": 69.52,
+          "translation": "went"
+        },
+        {
+          "word": "mehrere",
+          "start": 69.52,
+          "end": 69.88,
+          "translation": "several"
+        },
+        {
+          "word": "Fensterscheiben",
+          "start": 69.88,
+          "end": 71.06,
+          "translation": "Window panes"
+        },
+        {
+          "word": "zu",
+          "start": 71.06,
+          "end": 71.38,
+          "translation": "to"
+        },
+        {
+          "word": "Bruch.",
+          "start": 71.38,
+          "end": 72.17,
+          "translation": "Break."
+        },
+        {
+          "word": "In",
+          "start": 72.17,
+          "end": 72.8,
+          "translation": "In"
+        },
+        {
+          "word": "der",
+          "start": 72.8,
+          "end": 73.02,
+          "translation": "the"
+        },
+        {
+          "word": "Schweiz",
+          "start": 73.02,
+          "end": 73.44,
+          "translation": "Switzerland"
+        },
+        {
+          "word": "beginnt",
+          "start": 73.44,
+          "end": 74.42,
+          "translation": "begins"
+        },
+        {
+          "word": "unterdessen",
+          "start": 74.42,
+          "end": 75.38,
+          "translation": "meanwhile"
+        },
+        {
+          "word": "an",
+          "start": 75.38,
+          "end": 75.78,
+          "translation": "on"
+        },
+        {
+          "word": "diesem",
+          "start": 75.78,
+          "end": 76.26,
+          "translation": "this"
+        },
+        {
+          "word": "Donnerstag",
+          "start": 76.26,
+          "end": 77.26,
+          "translation": "Thursday"
+        },
+        {
+          "word": "ein",
+          "start": 77.26,
+          "end": 77.84,
+          "translation": "a"
+        },
+        {
+          "word": "Treffen",
+          "start": 77.84,
+          "end": 78.36,
+          "translation": "Meeting"
+        },
+        {
+          "word": "der",
+          "start": 78.36,
+          "end": 78.82,
+          "translation": "the"
+        },
+        {
+          "word": "Organisation",
+          "start": 78.82,
+          "end": 79.96,
+          "translation": "Organization"
+        },
+        {
+          "word": "für",
+          "start": 79.96,
+          "end": 80.74,
+          "translation": "for"
+        },
+        {
+          "word": "Sicherheit",
+          "start": 80.74,
+          "end": 81.38,
+          "translation": "Security"
+        },
+        {
+          "word": "und",
+          "start": 81.38,
+          "end": 82.12,
+          "translation": "and"
+        },
+        {
+          "word": "Zusammenarbeit",
+          "start": 82.12,
+          "end": 83.4,
+          "translation": "Cooperation"
+        },
+        {
+          "word": "in",
+          "start": 83.4,
+          "end": 83.94,
+          "translation": "in"
+        },
+        {
+          "word": "Europa",
+          "start": 83.94,
+          "end": 84.68,
+          "translation": "Europe"
+        },
+        {
+          "word": "(OSZE).",
+          "start": 84.68,
+          "end": 87.18,
+          "translation": "(OSCE)."
+        },
+        {
+          "word": "Die",
+          "start": 87.18,
+          "end": 87.6,
+          "translation": "The"
+        },
+        {
+          "word": "weltweit",
+          "start": 87.6,
+          "end": 88.2,
+          "translation": "Worldwide"
+        },
+        {
+          "word": "größte",
+          "start": 88.2,
+          "end": 88.94,
+          "translation": "largest"
+        },
+        {
+          "word": "Sicherheitsorganisation",
+          "start": 88.94,
+          "end": 90.82,
+          "translation": "Security Organization"
+        },
+        {
+          "word": "befasst",
+          "start": 90.82,
+          "end": 91.98,
+          "translation": "deals with"
+        },
+        {
+          "word": "sich",
+          "start": 91.98,
+          "end": 92.28,
+          "translation": "itself"
+        },
+        {
+          "word": "unter",
+          "start": 92.28,
+          "end": 92.86,
+          "translation": "under"
+        },
+        {
+          "word": "anderem",
+          "start": 92.86,
+          "end": 93.58,
+          "translation": "other"
+        },
+        {
+          "word": "mit",
+          "start": 93.58,
+          "end": 94.2,
+          "translation": "with"
+        },
+        {
+          "word": "der",
+          "start": 94.2,
+          "end": 94.54,
+          "translation": "the"
+        },
+        {
+          "word": "Ukraine",
+          "start": 94.54,
+          "end": 95.14,
+          "translation": "Ukraine"
+        },
+        {
+          "word": "und",
+          "start": 95.14,
+          "end": 95.9,
+          "translation": "and"
+        },
+        {
+          "word": "den",
+          "start": 95.9,
+          "end": 96.32,
+          "translation": "the"
+        },
+        {
+          "word": "laufenden",
+          "start": 96.32,
+          "end": 97.0,
+          "translation": "running"
+        },
+        {
+          "word": "Friedensbemühungen.",
+          "start": 97.0,
+          "end": 98.48,
+          "translation": "Peace efforts."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "US-Senat erhöht Druck auf Trump im Fall Epstein",
+      "words": [
+        {
+          "word": "US-Senat",
+          "start": 98.48,
+          "end": 101.56,
+          "translation": "US Senate"
+        },
+        {
+          "word": "erhöht",
+          "start": 101.56,
+          "end": 102.2,
+          "translation": "increased"
+        },
+        {
+          "word": "Druck",
+          "start": 102.2,
+          "end": 102.58,
+          "translation": "Print"
+        },
+        {
+          "word": "auf",
+          "start": 102.58,
+          "end": 103.04,
+          "translation": "on"
+        },
+        {
+          "word": "Trump",
+          "start": 103.04,
+          "end": 103.4,
+          "translation": "Trump"
+        },
+        {
+          "word": "im",
+          "start": 103.4,
+          "end": 103.86,
+          "translation": "in the"
+        },
+        {
+          "word": "Fall",
+          "start": 103.86,
+          "end": 104.18,
+          "translation": "Case"
+        },
+        {
+          "word": "Epstein",
+          "start": 104.18,
+          "end": 105.96,
+          "translation": "Epstein"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der US-Senat hat einstimmig einen Gesetzentwurf verabschiedet, der die Veröffentlichung weiterer Akten zum verstorbenen Sexualstraftäter Jeffrey Epstein erzwingen soll. Die Vorlage geht nun an Präsident Donald Trump, nachdem bereits das Repräsentantenhaus mit großer Mehrheit zugestimmt hatte. Das Gesetz würde Generalstaatsanwälten, Epstein-Opfern und Kongressabgeordneten ermöglichen, gegen Entscheidungen des Justizministeriums vorzugehen, mit denen Dokumente unter Verschluss gehalten werden. Der US-Finanzier Epstein hatte einen Missbrauchsring betrieben, dem junge Frauen und Minderjährige zum Opfer fielen. Über mehrere Jahre hinweg soll er Minderjährige etwa in New York und Florida auch selbst missbraucht haben.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 105.96,
+          "end": 106.54,
+          "translation": "The"
+        },
+        {
+          "word": "US-Senat",
+          "start": 106.54,
+          "end": 107.62,
+          "translation": "US Senate"
+        },
+        {
+          "word": "hat",
+          "start": 107.62,
+          "end": 107.9,
+          "translation": "has"
+        },
+        {
+          "word": "einstimmig",
+          "start": 107.9,
+          "end": 109.0,
+          "translation": "unanimously"
+        },
+        {
+          "word": "einen",
+          "start": 109.0,
+          "end": 109.44,
+          "translation": "one"
+        },
+        {
+          "word": "Gesetzentwurf",
+          "start": 109.44,
+          "end": 110.64,
+          "translation": "Draft law"
+        },
+        {
+          "word": "verabschiedet,",
+          "start": 110.64,
+          "end": 111.86,
+          "translation": "adopted,"
+        },
+        {
+          "word": "der",
+          "start": 112.12,
+          "end": 112.34,
+          "translation": "the"
+        },
+        {
+          "word": "die",
+          "start": 112.34,
+          "end": 112.64,
+          "translation": "the"
+        },
+        {
+          "word": "Veröffentlichung",
+          "start": 112.64,
+          "end": 113.92,
+          "translation": "Publication"
+        },
+        {
+          "word": "weiterer",
+          "start": 113.92,
+          "end": 114.82,
+          "translation": "more"
+        },
+        {
+          "word": "Akten",
+          "start": 114.82,
+          "end": 115.3,
+          "translation": "Files"
+        },
+        {
+          "word": "zum",
+          "start": 115.3,
+          "end": 115.94,
+          "translation": "to the"
+        },
+        {
+          "word": "verstorbenen",
+          "start": 115.94,
+          "end": 117.24,
+          "translation": "deceased"
+        },
+        {
+          "word": "Sexualstraftäter",
+          "start": 117.24,
+          "end": 119.02,
+          "translation": "Sex offenders"
+        },
+        {
+          "word": "Jeffrey",
+          "start": 119.02,
+          "end": 119.58,
+          "translation": "Jeffrey"
+        },
+        {
+          "word": "Epstein",
+          "start": 119.58,
+          "end": 120.38,
+          "translation": "Epstein"
+        },
+        {
+          "word": "erzwingen",
+          "start": 120.38,
+          "end": 121.18,
+          "translation": "enforce"
+        },
+        {
+          "word": "soll.",
+          "start": 121.18,
+          "end": 121.5,
+          "translation": "should."
+        },
+        {
+          "word": "Die",
+          "start": 122.18,
+          "end": 122.78,
+          "translation": "The"
+        },
+        {
+          "word": "Vorlage",
+          "start": 122.78,
+          "end": 123.42,
+          "translation": "Template"
+        },
+        {
+          "word": "geht",
+          "start": 123.42,
+          "end": 124.02,
+          "translation": "goes"
+        },
+        {
+          "word": "nun",
+          "start": 124.02,
+          "end": 124.38,
+          "translation": "now"
+        },
+        {
+          "word": "an",
+          "start": 124.38,
+          "end": 124.78,
+          "translation": "on"
+        },
+        {
+          "word": "Präsident",
+          "start": 124.78,
+          "end": 125.38,
+          "translation": "President"
+        },
+        {
+          "word": "Donald",
+          "start": 125.38,
+          "end": 126.02,
+          "translation": "Donald"
+        },
+        {
+          "word": "Trump,",
+          "start": 126.02,
+          "end": 126.5,
+          "translation": "Trump,"
+        },
+        {
+          "word": "nachdem",
+          "start": 127.06,
+          "end": 127.5,
+          "translation": "after"
+        },
+        {
+          "word": "bereits",
+          "start": 127.5,
+          "end": 128.0,
+          "translation": "already"
+        },
+        {
+          "word": "das",
+          "start": 128.0,
+          "end": 128.5,
+          "translation": "the"
+        },
+        {
+          "word": "Repräsentantenhaus",
+          "start": 128.5,
+          "end": 130.3,
+          "translation": "House of Representatives"
+        },
+        {
+          "word": "mit",
+          "start": 130.3,
+          "end": 130.86,
+          "translation": "with"
+        },
+        {
+          "word": "großer",
+          "start": 130.86,
+          "end": 131.54,
+          "translation": "large"
+        },
+        {
+          "word": "Mehrheit",
+          "start": 131.54,
+          "end": 132.3,
+          "translation": "Majority"
+        },
+        {
+          "word": "zugestimmt",
+          "start": 132.3,
+          "end": 133.22,
+          "translation": "agreed"
+        },
+        {
+          "word": "hatte.",
+          "start": 133.22,
+          "end": 133.68,
+          "translation": "had."
+        },
+        {
+          "word": "Das",
+          "start": 134.44,
+          "end": 135.1,
+          "translation": "The"
+        },
+        {
+          "word": "Gesetz",
+          "start": 135.1,
+          "end": 135.58,
+          "translation": "Law"
+        },
+        {
+          "word": "würde",
+          "start": 135.58,
+          "end": 136.24,
+          "translation": "would"
+        },
+        {
+          "word": "Generalstaatsanwälten,",
+          "start": 136.24,
+          "end": 138.6,
+          "translation": "Attorneys General,"
+        },
+        {
+          "word": "Epstein-Opfern",
+          "start": 138.6,
+          "end": 140.24,
+          "translation": "Epstein Victims"
+        },
+        {
+          "word": "und",
+          "start": 140.24,
+          "end": 140.8,
+          "translation": "and"
+        },
+        {
+          "word": "Kongressabgeordneten",
+          "start": 140.8,
+          "end": 142.56,
+          "translation": "Congressman"
+        },
+        {
+          "word": "ermöglichen,",
+          "start": 142.56,
+          "end": 143.78,
+          "translation": "enable,"
+        },
+        {
+          "word": "gegen",
+          "start": 144.14,
+          "end": 144.6,
+          "translation": "vs."
+        },
+        {
+          "word": "Entscheidungen",
+          "start": 144.6,
+          "end": 145.64,
+          "translation": "Decisions"
+        },
+        {
+          "word": "des",
+          "start": 145.64,
+          "end": 146.08,
+          "translation": "of the"
+        },
+        {
+          "word": "Justizministeriums",
+          "start": 146.08,
+          "end": 147.84,
+          "translation": "Ministry of Justice"
+        },
+        {
+          "word": "vorzugehen,",
+          "start": 147.84,
+          "end": 148.98,
+          "translation": "to proceed,"
+        },
+        {
+          "word": "mit",
+          "start": 149.42,
+          "end": 149.58,
+          "translation": "with"
+        },
+        {
+          "word": "denen",
+          "start": 149.58,
+          "end": 150.06,
+          "translation": "those"
+        },
+        {
+          "word": "Dokumente",
+          "start": 150.06,
+          "end": 151.08,
+          "translation": "Documents"
+        },
+        {
+          "word": "unter",
+          "start": 151.08,
+          "end": 151.74,
+          "translation": "under"
+        },
+        {
+          "word": "Verschluss",
+          "start": 151.74,
+          "end": 152.44,
+          "translation": "Closure"
+        },
+        {
+          "word": "gehalten",
+          "start": 152.44,
+          "end": 153.12,
+          "translation": "held"
+        },
+        {
+          "word": "werden.",
+          "start": 153.12,
+          "end": 153.62,
+          "translation": "become."
+        },
+        {
+          "word": "Der",
+          "start": 154.62,
+          "end": 155.26,
+          "translation": "The"
+        },
+        {
+          "word": "US-Finanzier",
+          "start": 155.26,
+          "end": 156.39,
+          "translation": "U.S. financier"
+        },
+        {
+          "word": "Epstein",
+          "start": 156.39,
+          "end": 157.52,
+          "translation": "Epstein"
+        },
+        {
+          "word": "hatte",
+          "start": 157.52,
+          "end": 158.12,
+          "translation": "had"
+        },
+        {
+          "word": "einen",
+          "start": 158.12,
+          "end": 158.82,
+          "translation": "one"
+        },
+        {
+          "word": "Missbrauchsring",
+          "start": 158.82,
+          "end": 159.94,
+          "translation": "Abuse ring"
+        },
+        {
+          "word": "betrieben,",
+          "start": 159.94,
+          "end": 160.74,
+          "translation": "operated,"
+        },
+        {
+          "word": "dem",
+          "start": 161.28,
+          "end": 161.44,
+          "translation": "the"
+        },
+        {
+          "word": "junge",
+          "start": 161.44,
+          "end": 161.8,
+          "translation": "young"
+        },
+        {
+          "word": "Frauen",
+          "start": 161.8,
+          "end": 162.28,
+          "translation": "Women"
+        },
+        {
+          "word": "und",
+          "start": 162.28,
+          "end": 162.82,
+          "translation": "and"
+        },
+        {
+          "word": "Minderjährige",
+          "start": 162.82,
+          "end": 163.76,
+          "translation": "Minors"
+        },
+        {
+          "word": "zum",
+          "start": 163.76,
+          "end": 164.22,
+          "translation": "to the"
+        },
+        {
+          "word": "Opfer",
+          "start": 164.22,
+          "end": 164.74,
+          "translation": "Victim"
+        },
+        {
+          "word": "fielen.",
+          "start": 164.74,
+          "end": 166.1,
+          "translation": "fell."
+        },
+        {
+          "word": "Über",
+          "start": 166.1,
+          "end": 166.48,
+          "translation": "About"
+        },
+        {
+          "word": "mehrere",
+          "start": 166.48,
+          "end": 167.0,
+          "translation": "several"
+        },
+        {
+          "word": "Jahre",
+          "start": 167.0,
+          "end": 167.46,
+          "translation": "years"
+        },
+        {
+          "word": "hinweg",
+          "start": 167.46,
+          "end": 168.18,
+          "translation": "away"
+        },
+        {
+          "word": "soll",
+          "start": 168.18,
+          "end": 168.5,
+          "translation": "should"
+        },
+        {
+          "word": "er",
+          "start": 168.5,
+          "end": 168.82,
+          "translation": "he"
+        },
+        {
+          "word": "Minderjährige",
+          "start": 168.82,
+          "end": 169.98,
+          "translation": "Minors"
+        },
+        {
+          "word": "etwa",
+          "start": 169.98,
+          "end": 170.72,
+          "translation": "about"
+        },
+        {
+          "word": "in",
+          "start": 170.72,
+          "end": 171.14,
+          "translation": "in"
+        },
+        {
+          "word": "New",
+          "start": 171.14,
+          "end": 171.34,
+          "translation": "New"
+        },
+        {
+          "word": "York",
+          "start": 171.34,
+          "end": 171.68,
+          "translation": "York"
+        },
+        {
+          "word": "und",
+          "start": 171.68,
+          "end": 172.12,
+          "translation": "and"
+        },
+        {
+          "word": "Florida",
+          "start": 172.12,
+          "end": 172.68,
+          "translation": "Florida"
+        },
+        {
+          "word": "auch",
+          "start": 172.68,
+          "end": 173.24,
+          "translation": "also"
+        },
+        {
+          "word": "selbst",
+          "start": 173.24,
+          "end": 173.66,
+          "translation": "itself"
+        },
+        {
+          "word": "missbraucht",
+          "start": 173.66,
+          "end": 174.56,
+          "translation": "abused"
+        },
+        {
+          "word": "haben.",
+          "start": 174.56,
+          "end": 174.9,
+          "translation": "have."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "EU-Kommission will Füllziele für Gasspeicher abschaffen",
+      "words": [
+        {
+          "word": "EU-Kommission",
+          "start": 174.9,
+          "end": 177.52,
+          "translation": "EU Commission"
+        },
+        {
+          "word": "will",
+          "start": 177.52,
+          "end": 178.08,
+          "translation": "wants"
+        },
+        {
+          "word": "Füllziele",
+          "start": 178.08,
+          "end": 178.94,
+          "translation": "Filling Targets"
+        },
+        {
+          "word": "für",
+          "start": 178.94,
+          "end": 179.28,
+          "translation": "for"
+        },
+        {
+          "word": "Gasspeicher",
+          "start": 179.28,
+          "end": 180.24,
+          "translation": "Gas Storage"
+        },
+        {
+          "word": "abschaffen",
+          "start": 180.24,
+          "end": 180.98,
+          "translation": "abolish"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die EU-Kommission will den Mitgliedstaaten künftig nicht mehr vorschreiben, wie viel Gas sie für den Winter vorhalten müssen. Das bisherige EU-weite Füllziel von 90 Prozent für unterirdische Gasspeicher vor Beginn der Heizperiode soll Ende 2027 entfallen. Danach bestünde „keine von oben vorgegebene Einheitslösung mehr“, sagte EU-Energiekommissar Dan Jørgensen. Stattdessen würden nationale Risikobewertungen herangezogen. Die einzelnen Staaten dürften den Unternehmen weiterhin Speichervorgaben machen, sie müssten dies aber nicht tun. Verpflichtend sei nur die Vorlage eines individuellen Plans, wie die Gasversorgung sichergestellt werden soll.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 181.98,
+          "end": 182.6,
+          "translation": "The"
+        },
+        {
+          "word": "EU-Kommission",
+          "start": 182.6,
+          "end": 183.8,
+          "translation": "EU Commission"
+        },
+        {
+          "word": "will",
+          "start": 183.8,
+          "end": 184.38,
+          "translation": "wants"
+        },
+        {
+          "word": "den",
+          "start": 184.38,
+          "end": 184.72,
+          "translation": "the"
+        },
+        {
+          "word": "Mitgliedstaaten",
+          "start": 184.72,
+          "end": 185.98,
+          "translation": "Member states"
+        },
+        {
+          "word": "künftig",
+          "start": 185.98,
+          "end": 186.76,
+          "translation": "in the future"
+        },
+        {
+          "word": "nicht",
+          "start": 186.76,
+          "end": 187.22,
+          "translation": "not"
+        },
+        {
+          "word": "mehr",
+          "start": 187.22,
+          "end": 187.58,
+          "translation": "more"
+        },
+        {
+          "word": "vorschreiben,",
+          "start": 187.58,
+          "end": 188.44,
+          "translation": "require,"
+        },
+        {
+          "word": "wie",
+          "start": 188.44,
+          "end": 188.99,
+          "translation": "like"
+        },
+        {
+          "word": "viel",
+          "start": 188.99,
+          "end": 189.54,
+          "translation": "much"
+        },
+        {
+          "word": "Gas",
+          "start": 189.54,
+          "end": 189.86,
+          "translation": "Gas"
+        },
+        {
+          "word": "sie",
+          "start": 189.86,
+          "end": 190.44,
+          "translation": "them"
+        },
+        {
+          "word": "für",
+          "start": 190.44,
+          "end": 190.7,
+          "translation": "for"
+        },
+        {
+          "word": "den",
+          "start": 190.7,
+          "end": 190.92,
+          "translation": "the"
+        },
+        {
+          "word": "Winter",
+          "start": 190.92,
+          "end": 191.32,
+          "translation": "Winter"
+        },
+        {
+          "word": "vorhalten",
+          "start": 191.32,
+          "end": 192.08,
+          "translation": "set aside"
+        },
+        {
+          "word": "müssen.",
+          "start": 192.08,
+          "end": 192.62,
+          "translation": "must."
+        },
+        {
+          "word": "Das",
+          "start": 193.56,
+          "end": 193.9,
+          "translation": "The"
+        },
+        {
+          "word": "bisherige",
+          "start": 193.9,
+          "end": 194.76,
+          "translation": "previous"
+        },
+        {
+          "word": "EU-weite",
+          "start": 194.76,
+          "end": 195.86,
+          "translation": "EU-wide"
+        },
+        {
+          "word": "Füllziel",
+          "start": 195.86,
+          "end": 196.58,
+          "translation": "Filling Target"
+        },
+        {
+          "word": "von",
+          "start": 196.58,
+          "end": 196.96,
+          "translation": "from"
+        },
+        {
+          "word": "90",
+          "start": 196.96,
+          "end": 197.44,
+          "translation": "90"
+        },
+        {
+          "word": "Prozent",
+          "start": 197.44,
+          "end": 198.0,
+          "translation": "Percent"
+        },
+        {
+          "word": "für",
+          "start": 198.0,
+          "end": 198.6,
+          "translation": "for"
+        },
+        {
+          "word": "unterirdische",
+          "start": 198.6,
+          "end": 199.78,
+          "translation": "underground"
+        },
+        {
+          "word": "Gasspeicher",
+          "start": 199.78,
+          "end": 200.74,
+          "translation": "Gas Storage"
+        },
+        {
+          "word": "vor",
+          "start": 200.74,
+          "end": 201.38,
+          "translation": "before"
+        },
+        {
+          "word": "Beginn",
+          "start": 201.38,
+          "end": 202.02,
+          "translation": "Start"
+        },
+        {
+          "word": "der",
+          "start": 202.02,
+          "end": 202.22,
+          "translation": "the"
+        },
+        {
+          "word": "Heizperiode",
+          "start": 202.22,
+          "end": 203.42,
+          "translation": "Heating Season"
+        },
+        {
+          "word": "soll",
+          "start": 203.42,
+          "end": 204.14,
+          "translation": "should"
+        },
+        {
+          "word": "Ende",
+          "start": 204.14,
+          "end": 204.76,
+          "translation": "End"
+        },
+        {
+          "word": "2027",
+          "start": 204.76,
+          "end": 206.34,
+          "translation": "2027"
+        },
+        {
+          "word": "entfallen.",
+          "start": 206.34,
+          "end": 207.46,
+          "translation": "not applicable."
+        },
+        {
+          "word": "Danach",
+          "start": 208.46,
+          "end": 209.32,
+          "translation": "Afterwards"
+        },
+        {
+          "word": "bestünde",
+          "start": 209.32,
+          "end": 209.92,
+          "translation": "would exist"
+        },
+        {
+          "word": "„keine",
+          "start": 209.92,
+          "end": 210.68,
+          "translation": "\"none"
+        },
+        {
+          "word": "von",
+          "start": 210.68,
+          "end": 211.1,
+          "translation": "from"
+        },
+        {
+          "word": "oben",
+          "start": 211.1,
+          "end": 211.58,
+          "translation": "top"
+        },
+        {
+          "word": "vorgegebene",
+          "start": 211.58,
+          "end": 212.64,
+          "translation": "specified"
+        },
+        {
+          "word": "Einheitslösung",
+          "start": 212.64,
+          "end": 214.06,
+          "translation": "One-size-fits-all solution"
+        },
+        {
+          "word": "mehr“,",
+          "start": 214.06,
+          "end": 214.34,
+          "translation": "\"more,\""
+        },
+        {
+          "word": "sagte",
+          "start": 214.86,
+          "end": 215.26,
+          "translation": "said"
+        },
+        {
+          "word": "EU-Energiekommissar",
+          "start": 215.26,
+          "end": 216.65,
+          "translation": "EU Energy Commissioner"
+        },
+        {
+          "word": "Dan",
+          "start": 216.65,
+          "end": 218.03,
+          "translation": "Dan"
+        },
+        {
+          "word": "Jørgensen.",
+          "start": 218.03,
+          "end": 219.42,
+          "translation": "Jørgensen."
+        },
+        {
+          "word": "Stattdessen",
+          "start": 219.42,
+          "end": 220.52,
+          "translation": "Instead"
+        },
+        {
+          "word": "würden",
+          "start": 220.52,
+          "end": 220.98,
+          "translation": "would"
+        },
+        {
+          "word": "nationale",
+          "start": 220.98,
+          "end": 222.06,
+          "translation": "national"
+        },
+        {
+          "word": "Risikobewertungen",
+          "start": 222.06,
+          "end": 223.88,
+          "translation": "Risk Assessments"
+        },
+        {
+          "word": "herangezogen.",
+          "start": 223.88,
+          "end": 225.12,
+          "translation": "used."
+        },
+        {
+          "word": "Die",
+          "start": 225.86,
+          "end": 226.7,
+          "translation": "The"
+        },
+        {
+          "word": "einzelnen",
+          "start": 226.7,
+          "end": 227.56,
+          "translation": "individual"
+        },
+        {
+          "word": "Staaten",
+          "start": 227.56,
+          "end": 228.22,
+          "translation": "States"
+        },
+        {
+          "word": "dürften",
+          "start": 228.22,
+          "end": 229.2,
+          "translation": "likely"
+        },
+        {
+          "word": "den",
+          "start": 229.2,
+          "end": 229.58,
+          "translation": "the"
+        },
+        {
+          "word": "Unternehmen",
+          "start": 229.58,
+          "end": 230.36,
+          "translation": "The company"
+        },
+        {
+          "word": "weiterhin",
+          "start": 230.36,
+          "end": 231.52,
+          "translation": "furthermore"
+        },
+        {
+          "word": "Speichervorgaben",
+          "start": 231.52,
+          "end": 233.06,
+          "translation": "Storage Guidelines"
+        },
+        {
+          "word": "machen,",
+          "start": 233.06,
+          "end": 233.56,
+          "translation": "make,"
+        },
+        {
+          "word": "sie",
+          "start": 234.12,
+          "end": 234.2,
+          "translation": "them"
+        },
+        {
+          "word": "müssten",
+          "start": 234.2,
+          "end": 234.74,
+          "translation": "would have to"
+        },
+        {
+          "word": "dies",
+          "start": 234.74,
+          "end": 234.94,
+          "translation": "this"
+        },
+        {
+          "word": "aber",
+          "start": 234.94,
+          "end": 235.32,
+          "translation": "but"
+        },
+        {
+          "word": "nicht",
+          "start": 235.32,
+          "end": 235.56,
+          "translation": "not"
+        },
+        {
+          "word": "tun.",
+          "start": 235.56,
+          "end": 236.02,
+          "translation": "do."
+        },
+        {
+          "word": "Verpflichtend",
+          "start": 236.02,
+          "end": 237.88,
+          "translation": "Required"
+        },
+        {
+          "word": "sei",
+          "start": 237.88,
+          "end": 238.14,
+          "translation": "be"
+        },
+        {
+          "word": "nur",
+          "start": 238.14,
+          "end": 238.5,
+          "translation": "only"
+        },
+        {
+          "word": "die",
+          "start": 238.5,
+          "end": 238.82,
+          "translation": "the"
+        },
+        {
+          "word": "Vorlage",
+          "start": 238.82,
+          "end": 239.52,
+          "translation": "Template"
+        },
+        {
+          "word": "eines",
+          "start": 239.52,
+          "end": 240.18,
+          "translation": "one"
+        },
+        {
+          "word": "individuellen",
+          "start": 240.18,
+          "end": 241.52,
+          "translation": "individual"
+        },
+        {
+          "word": "Plans,",
+          "start": 241.52,
+          "end": 242.18,
+          "translation": "Plans,"
+        },
+        {
+          "word": "wie",
+          "start": 242.52,
+          "end": 242.76,
+          "translation": "like"
+        },
+        {
+          "word": "die",
+          "start": 242.76,
+          "end": 243.02,
+          "translation": "the"
+        },
+        {
+          "word": "Gasversorgung",
+          "start": 243.02,
+          "end": 244.3,
+          "translation": "Gas Supply"
+        },
+        {
+          "word": "sichergestellt",
+          "start": 244.3,
+          "end": 245.22,
+          "translation": "ensured"
+        },
+        {
+          "word": "werden",
+          "start": 245.22,
+          "end": 245.84,
+          "translation": "become"
+        },
+        {
+          "word": "soll.",
+          "start": 245.84,
+          "end": 246.26,
+          "translation": "should."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Kenia erschließt erstmals Erdölvorkommen",
+      "words": [
+        {
+          "word": "Kenia",
+          "start": 248.0,
+          "end": 248.58,
+          "translation": "Kenya"
+        },
+        {
+          "word": "erschließt",
+          "start": 248.58,
+          "end": 249.54,
+          "translation": "taps into"
+        },
+        {
+          "word": "erstmals",
+          "start": 249.54,
+          "end": 250.32,
+          "translation": "for the first time"
+        },
+        {
+          "word": "Erdölvorkommen",
+          "start": 250.32,
+          "end": 252.7,
+          "translation": "Oil reserves"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Kenia hat mit der kommerziellen Förderung von Erdöl begonnen. Im South-Lokichar-Becken im nördlichen Bezirk Turkana nahm eine entsprechende Anlage ihren Betrieb auf. Das schon 2012 entdeckte Vorkommen wird auf rund 560 Millionen Barrel Rohöl geschätzt. Präsident William Ruto sprach von einem „neuen Kapitel in der Geschichte Kenias“ und einem wichtigen Schritt für die Entwicklung des ostafrikanischen Landes. Die Förderung soll nach seinen Angaben zunächst 20.000 Barrel pro Tag betragen. Bis 2032 soll diese Menge auf 50.000 Barrel steigen.",
+      "words": [
+        {
+          "word": "Kenia",
+          "start": 252.7,
+          "end": 253.36,
+          "translation": "Kenya"
+        },
+        {
+          "word": "hat",
+          "start": 253.36,
+          "end": 253.66,
+          "translation": "has"
+        },
+        {
+          "word": "mit",
+          "start": 253.66,
+          "end": 253.9,
+          "translation": "with"
+        },
+        {
+          "word": "der",
+          "start": 253.9,
+          "end": 254.28,
+          "translation": "the"
+        },
+        {
+          "word": "kommerziellen",
+          "start": 254.28,
+          "end": 255.14,
+          "translation": "commercial"
+        },
+        {
+          "word": "Förderung",
+          "start": 255.14,
+          "end": 255.86,
+          "translation": "Promotion"
+        },
+        {
+          "word": "von",
+          "start": 255.86,
+          "end": 256.22,
+          "translation": "from"
+        },
+        {
+          "word": "Erdöl",
+          "start": 256.22,
+          "end": 256.98,
+          "translation": "Crude oil"
+        },
+        {
+          "word": "begonnen.",
+          "start": 256.98,
+          "end": 257.52,
+          "translation": "started."
+        },
+        {
+          "word": "Im",
+          "start": 257.92,
+          "end": 258.54,
+          "translation": "In the"
+        },
+        {
+          "word": "South-Lokichar-Becken",
+          "start": 258.54,
+          "end": 260.44,
+          "translation": "South Lokichar Basin"
+        },
+        {
+          "word": "im",
+          "start": 260.44,
+          "end": 260.62,
+          "translation": "in the"
+        },
+        {
+          "word": "nördlichen",
+          "start": 260.62,
+          "end": 261.26,
+          "translation": "northern"
+        },
+        {
+          "word": "Bezirk",
+          "start": 261.26,
+          "end": 261.82,
+          "translation": "District"
+        },
+        {
+          "word": "Turkana",
+          "start": 261.82,
+          "end": 263.28,
+          "translation": "Turkana"
+        },
+        {
+          "word": "nahm",
+          "start": 263.28,
+          "end": 263.6,
+          "translation": "took"
+        },
+        {
+          "word": "eine",
+          "start": 263.6,
+          "end": 263.94,
+          "translation": "one"
+        },
+        {
+          "word": "entsprechende",
+          "start": 263.94,
+          "end": 264.9,
+          "translation": "corresponding"
+        },
+        {
+          "word": "Anlage",
+          "start": 264.9,
+          "end": 265.5,
+          "translation": "Attachment"
+        },
+        {
+          "word": "ihren",
+          "start": 265.5,
+          "end": 266.26,
+          "translation": "their"
+        },
+        {
+          "word": "Betrieb",
+          "start": 266.26,
+          "end": 266.88,
+          "translation": "Operation"
+        },
+        {
+          "word": "auf.",
+          "start": 266.88,
+          "end": 267.28,
+          "translation": "on."
+        },
+        {
+          "word": "Das",
+          "start": 268.24,
+          "end": 268.58,
+          "translation": "The"
+        },
+        {
+          "word": "schon",
+          "start": 268.58,
+          "end": 268.9,
+          "translation": "already"
+        },
+        {
+          "word": "2012",
+          "start": 268.9,
+          "end": 270.06,
+          "translation": "2012"
+        },
+        {
+          "word": "entdeckte",
+          "start": 270.06,
+          "end": 271.18,
+          "translation": "discovered"
+        },
+        {
+          "word": "Vorkommen",
+          "start": 271.18,
+          "end": 271.86,
+          "translation": "Occurrence"
+        },
+        {
+          "word": "wird",
+          "start": 272.46,
+          "end": 272.58,
+          "translation": "becomes"
+        },
+        {
+          "word": "auf",
+          "start": 272.58,
+          "end": 272.98,
+          "translation": "on"
+        },
+        {
+          "word": "rund",
+          "start": 272.98,
+          "end": 273.22,
+          "translation": "round"
+        },
+        {
+          "word": "560",
+          "start": 273.22,
+          "end": 274.72,
+          "translation": "560"
+        },
+        {
+          "word": "Millionen",
+          "start": 274.72,
+          "end": 275.16,
+          "translation": "million"
+        },
+        {
+          "word": "Barrel",
+          "start": 275.16,
+          "end": 275.98,
+          "translation": "Barrel"
+        },
+        {
+          "word": "Rohöl",
+          "start": 275.98,
+          "end": 276.74,
+          "translation": "Crude oil"
+        },
+        {
+          "word": "geschätzt.",
+          "start": 276.74,
+          "end": 277.36,
+          "translation": "estimated."
+        },
+        {
+          "word": "Präsident",
+          "start": 278.32,
+          "end": 278.94,
+          "translation": "President"
+        },
+        {
+          "word": "William",
+          "start": 278.94,
+          "end": 279.56,
+          "translation": "William"
+        },
+        {
+          "word": "Ruto",
+          "start": 279.56,
+          "end": 280.04,
+          "translation": "Ruto"
+        },
+        {
+          "word": "sprach",
+          "start": 280.04,
+          "end": 280.7,
+          "translation": "spoke"
+        },
+        {
+          "word": "von",
+          "start": 280.7,
+          "end": 281.08,
+          "translation": "from"
+        },
+        {
+          "word": "einem",
+          "start": 281.08,
+          "end": 281.6,
+          "translation": "one"
+        },
+        {
+          "word": "„neuen",
+          "start": 281.6,
+          "end": 282.44,
+          "translation": "\"new"
+        },
+        {
+          "word": "Kapitel",
+          "start": 282.44,
+          "end": 283.28,
+          "translation": "Chapter"
+        },
+        {
+          "word": "in",
+          "start": 283.28,
+          "end": 283.7,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 283.7,
+          "end": 283.9,
+          "translation": "the"
+        },
+        {
+          "word": "Geschichte",
+          "start": 283.9,
+          "end": 284.28,
+          "translation": "History"
+        },
+        {
+          "word": "Kenias“",
+          "start": 284.28,
+          "end": 285.26,
+          "translation": "\"Kenya's\""
+        },
+        {
+          "word": "und",
+          "start": 285.26,
+          "end": 286.2,
+          "translation": "and"
+        },
+        {
+          "word": "einem",
+          "start": 286.2,
+          "end": 286.64,
+          "translation": "one"
+        },
+        {
+          "word": "wichtigen",
+          "start": 286.64,
+          "end": 287.38,
+          "translation": "important"
+        },
+        {
+          "word": "Schritt",
+          "start": 287.38,
+          "end": 287.64,
+          "translation": "Step"
+        },
+        {
+          "word": "für",
+          "start": 287.64,
+          "end": 288.1,
+          "translation": "for"
+        },
+        {
+          "word": "die",
+          "start": 288.1,
+          "end": 288.32,
+          "translation": "the"
+        },
+        {
+          "word": "Entwicklung",
+          "start": 288.32,
+          "end": 288.84,
+          "translation": "Development"
+        },
+        {
+          "word": "des",
+          "start": 288.84,
+          "end": 289.48,
+          "translation": "of the"
+        },
+        {
+          "word": "ostafrikanischen",
+          "start": 289.48,
+          "end": 290.82,
+          "translation": "East African"
+        },
+        {
+          "word": "Landes.",
+          "start": 290.82,
+          "end": 291.3,
+          "translation": "Country."
+        },
+        {
+          "word": "Die",
+          "start": 292.6,
+          "end": 292.94,
+          "translation": "The"
+        },
+        {
+          "word": "Förderung",
+          "start": 292.94,
+          "end": 293.78,
+          "translation": "Promotion"
+        },
+        {
+          "word": "soll",
+          "start": 293.78,
+          "end": 294.06,
+          "translation": "should"
+        },
+        {
+          "word": "nach",
+          "start": 294.06,
+          "end": 294.42,
+          "translation": "to"
+        },
+        {
+          "word": "seinen",
+          "start": 294.42,
+          "end": 295.04,
+          "translation": "his"
+        },
+        {
+          "word": "Angaben",
+          "start": 295.04,
+          "end": 295.88,
+          "translation": "Details"
+        },
+        {
+          "word": "zunächst",
+          "start": 295.88,
+          "end": 296.92,
+          "translation": "first"
+        },
+        {
+          "word": "20.000",
+          "start": 296.92,
+          "end": 298.56,
+          "translation": "20.000"
+        },
+        {
+          "word": "Barrel",
+          "start": 298.56,
+          "end": 299.06,
+          "translation": "Barrel"
+        },
+        {
+          "word": "pro",
+          "start": 299.06,
+          "end": 299.36,
+          "translation": "per"
+        },
+        {
+          "word": "Tag",
+          "start": 299.36,
+          "end": 299.78,
+          "translation": "Day"
+        },
+        {
+          "word": "betragen.",
+          "start": 299.78,
+          "end": 300.58,
+          "translation": "amount."
+        },
+        {
+          "word": "Bis",
+          "start": 301.21,
+          "end": 301.82,
+          "translation": "Until"
+        },
+        {
+          "word": "2032",
+          "start": 301.82,
+          "end": 303.54,
+          "translation": "2032"
+        },
+        {
+          "word": "soll",
+          "start": 303.54,
+          "end": 304.34,
+          "translation": "should"
+        },
+        {
+          "word": "diese",
+          "start": 304.34,
+          "end": 304.78,
+          "translation": "these"
+        },
+        {
+          "word": "Menge",
+          "start": 304.78,
+          "end": 305.14,
+          "translation": "Quantity"
+        },
+        {
+          "word": "auf",
+          "start": 305.14,
+          "end": 305.52,
+          "translation": "on"
+        },
+        {
+          "word": "50.000",
+          "start": 305.52,
+          "end": 306.7,
+          "translation": "50.000"
+        },
+        {
+          "word": "Barrel",
+          "start": 306.7,
+          "end": 307.14,
+          "translation": "Barrel"
+        },
+        {
+          "word": "steigen.",
+          "start": 307.14,
+          "end": 307.76,
+          "translation": "rise."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Mehr als 700.000 Ford-SUV müssen in die Werkstatt",
+      "words": [
+        {
+          "word": "Mehr",
+          "start": 309.8,
+          "end": 309.96,
+          "translation": "More"
+        },
+        {
+          "word": "als",
+          "start": 309.96,
+          "end": 310.48,
+          "translation": "as"
+        },
+        {
+          "word": "700.000",
+          "start": 310.48,
+          "end": 311.83,
+          "translation": "700.000"
+        },
+        {
+          "word": "Ford-SUV",
+          "start": 311.83,
+          "end": 313.18,
+          "translation": "Ford SUV"
+        },
+        {
+          "word": "müssen",
+          "start": 313.18,
+          "end": 313.94,
+          "translation": "must"
+        },
+        {
+          "word": "in",
+          "start": 313.94,
+          "end": 314.4,
+          "translation": "in"
+        },
+        {
+          "word": "die",
+          "start": 314.4,
+          "end": 314.58,
+          "translation": "the"
+        },
+        {
+          "word": "Werkstatt",
+          "start": 314.58,
+          "end": 315.28,
+          "translation": "Workshop"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der Autokonzern Ford ruft in den USA mehr als 704.000 Geländewagen zurück. Die Katalysatoren bestimmter Fahrzeuge der Baureihen Bronco Sport und Escape könnten Risse entwickeln, teilte das Unternehmen mit. Dadurch könne vor allem im Leerlauf das tödliche Gas Kohlenmonoxid in den Innenraum gelangen. Laut der US-Verkehrssicherheitsbehörde NHTSA könnten zwei Todesfälle in diesem Jahr mit dem Mangel zusammenhängen. Zudem gebe es Berichte über Kopfschmerzen, Schwindel und Ohnmacht bei Insassen. Nach Schätzungen des Unternehmens dürfte fast jedes fünfte zurückgerufene Auto tatsächlich von dem Problem betroffen sein.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 316.48,
+          "end": 316.92,
+          "translation": "The"
+        },
+        {
+          "word": "Autokonzern",
+          "start": 316.92,
+          "end": 317.94,
+          "translation": "Automotive Group"
+        },
+        {
+          "word": "Ford",
+          "start": 317.94,
+          "end": 318.48,
+          "translation": "Ford"
+        },
+        {
+          "word": "ruft",
+          "start": 318.48,
+          "end": 319.18,
+          "translation": "calls"
+        },
+        {
+          "word": "in",
+          "start": 319.18,
+          "end": 319.36,
+          "translation": "in"
+        },
+        {
+          "word": "den",
+          "start": 319.36,
+          "end": 319.58,
+          "translation": "the"
+        },
+        {
+          "word": "USA",
+          "start": 319.58,
+          "end": 320.22,
+          "translation": "USA"
+        },
+        {
+          "word": "mehr",
+          "start": 320.22,
+          "end": 321.02,
+          "translation": "more"
+        },
+        {
+          "word": "als",
+          "start": 321.02,
+          "end": 321.46,
+          "translation": "as"
+        },
+        {
+          "word": "704.000",
+          "start": 321.46,
+          "end": 323.74,
+          "translation": "704,000"
+        },
+        {
+          "word": "Geländewagen",
+          "start": 323.74,
+          "end": 324.62,
+          "translation": "SUV"
+        },
+        {
+          "word": "zurück.",
+          "start": 324.62,
+          "end": 325.08,
+          "translation": "back."
+        },
+        {
+          "word": "Die",
+          "start": 325.82,
+          "end": 326.38,
+          "translation": "The"
+        },
+        {
+          "word": "Katalysatoren",
+          "start": 326.38,
+          "end": 327.51,
+          "translation": "Catalysts"
+        },
+        {
+          "word": "bestimmter",
+          "start": 327.51,
+          "end": 328.64,
+          "translation": "certain"
+        },
+        {
+          "word": "Fahrzeuge",
+          "start": 328.64,
+          "end": 329.5,
+          "translation": "Vehicles"
+        },
+        {
+          "word": "der",
+          "start": 329.5,
+          "end": 330.0,
+          "translation": "the"
+        },
+        {
+          "word": "Baureihen",
+          "start": 330.0,
+          "end": 330.82,
+          "translation": "Series"
+        },
+        {
+          "word": "Bronco",
+          "start": 330.82,
+          "end": 331.33,
+          "translation": "Bronco"
+        },
+        {
+          "word": "Sport",
+          "start": 331.33,
+          "end": 331.84,
+          "translation": "Sport"
+        },
+        {
+          "word": "und",
+          "start": 331.84,
+          "end": 332.36,
+          "translation": "and"
+        },
+        {
+          "word": "Escape",
+          "start": 332.36,
+          "end": 332.9,
+          "translation": "Escape"
+        },
+        {
+          "word": "könnten",
+          "start": 332.9,
+          "end": 333.84,
+          "translation": "could"
+        },
+        {
+          "word": "Risse",
+          "start": 333.84,
+          "end": 334.4,
+          "translation": "Cracks"
+        },
+        {
+          "word": "entwickeln,",
+          "start": 334.4,
+          "end": 335.12,
+          "translation": "develop,"
+        },
+        {
+          "word": "teilte",
+          "start": 335.42,
+          "end": 335.82,
+          "translation": "shared"
+        },
+        {
+          "word": "das",
+          "start": 335.82,
+          "end": 336.24,
+          "translation": "the"
+        },
+        {
+          "word": "Unternehmen",
+          "start": 336.24,
+          "end": 336.76,
+          "translation": "The company"
+        },
+        {
+          "word": "mit.",
+          "start": 336.76,
+          "end": 337.32,
+          "translation": "with."
+        },
+        {
+          "word": "Dadurch",
+          "start": 338.06,
+          "end": 338.66,
+          "translation": "Thereby"
+        },
+        {
+          "word": "könne",
+          "start": 338.66,
+          "end": 339.2,
+          "translation": "can"
+        },
+        {
+          "word": "vor",
+          "start": 339.2,
+          "end": 339.5,
+          "translation": "before"
+        },
+        {
+          "word": "allem",
+          "start": 339.5,
+          "end": 339.88,
+          "translation": "all"
+        },
+        {
+          "word": "im",
+          "start": 339.88,
+          "end": 340.28,
+          "translation": "in the"
+        },
+        {
+          "word": "Leerlauf",
+          "start": 340.28,
+          "end": 341.04,
+          "translation": "Idle"
+        },
+        {
+          "word": "das",
+          "start": 341.04,
+          "end": 341.64,
+          "translation": "the"
+        },
+        {
+          "word": "tödliche",
+          "start": 341.64,
+          "end": 342.42,
+          "translation": "deadly"
+        },
+        {
+          "word": "Gas",
+          "start": 342.42,
+          "end": 342.98,
+          "translation": "Gas"
+        },
+        {
+          "word": "Kohlenmonoxid",
+          "start": 342.98,
+          "end": 344.26,
+          "translation": "Carbon monoxide"
+        },
+        {
+          "word": "in",
+          "start": 344.26,
+          "end": 344.74,
+          "translation": "in"
+        },
+        {
+          "word": "den",
+          "start": 344.74,
+          "end": 345.02,
+          "translation": "the"
+        },
+        {
+          "word": "Innenraum",
+          "start": 345.02,
+          "end": 345.64,
+          "translation": "Interior"
+        },
+        {
+          "word": "gelangen.",
+          "start": 345.64,
+          "end": 346.14,
+          "translation": "reach."
+        },
+        {
+          "word": "Laut",
+          "start": 346.96,
+          "end": 347.58,
+          "translation": "According to"
+        },
+        {
+          "word": "der",
+          "start": 347.58,
+          "end": 348.04,
+          "translation": "the"
+        },
+        {
+          "word": "US-Verkehrssicherheitsbehörde",
+          "start": 348.04,
+          "end": 350.82,
+          "translation": "U.S. National Highway Traffic Safety Administration"
+        },
+        {
+          "word": "NHTSA",
+          "start": 350.82,
+          "end": 352.68,
+          "translation": "NHTSA"
+        },
+        {
+          "word": "könnten",
+          "start": 352.68,
+          "end": 353.5,
+          "translation": "could"
+        },
+        {
+          "word": "zwei",
+          "start": 353.5,
+          "end": 354.12,
+          "translation": "two"
+        },
+        {
+          "word": "Todesfälle",
+          "start": 354.12,
+          "end": 355.02,
+          "translation": "Deaths"
+        },
+        {
+          "word": "in",
+          "start": 355.02,
+          "end": 355.48,
+          "translation": "in"
+        },
+        {
+          "word": "diesem",
+          "start": 355.48,
+          "end": 355.9,
+          "translation": "this"
+        },
+        {
+          "word": "Jahr",
+          "start": 355.9,
+          "end": 356.3,
+          "translation": "Year"
+        },
+        {
+          "word": "mit",
+          "start": 356.3,
+          "end": 356.86,
+          "translation": "with"
+        },
+        {
+          "word": "dem",
+          "start": 356.86,
+          "end": 357.24,
+          "translation": "the"
+        },
+        {
+          "word": "Mangel",
+          "start": 357.24,
+          "end": 357.64,
+          "translation": "Deficiency"
+        },
+        {
+          "word": "zusammenhängen.",
+          "start": 357.64,
+          "end": 358.26,
+          "translation": "are related."
+        },
+        {
+          "word": "Zudem",
+          "start": 359.6,
+          "end": 360.46,
+          "translation": "In addition"
+        },
+        {
+          "word": "gebe",
+          "start": 360.46,
+          "end": 360.72,
+          "translation": "give"
+        },
+        {
+          "word": "es",
+          "start": 360.72,
+          "end": 361.2,
+          "translation": "it"
+        },
+        {
+          "word": "Berichte",
+          "start": 361.2,
+          "end": 361.76,
+          "translation": "Reports"
+        },
+        {
+          "word": "über",
+          "start": 361.76,
+          "end": 362.4,
+          "translation": "about"
+        },
+        {
+          "word": "Kopfschmerzen,",
+          "start": 362.4,
+          "end": 363.44,
+          "translation": "Headaches,"
+        },
+        {
+          "word": "Schwindel",
+          "start": 364.08,
+          "end": 364.48,
+          "translation": "Dizziness"
+        },
+        {
+          "word": "und",
+          "start": 364.48,
+          "end": 364.98,
+          "translation": "and"
+        },
+        {
+          "word": "Ohnmacht",
+          "start": 364.98,
+          "end": 365.72,
+          "translation": "Fainting"
+        },
+        {
+          "word": "bei",
+          "start": 365.72,
+          "end": 366.12,
+          "translation": "with"
+        },
+        {
+          "word": "Insassen.",
+          "start": 366.12,
+          "end": 367.48,
+          "translation": "Inmates."
+        },
+        {
+          "word": "Nach",
+          "start": 367.48,
+          "end": 368.18,
+          "translation": "After"
+        },
+        {
+          "word": "Schätzungen",
+          "start": 368.18,
+          "end": 368.84,
+          "translation": "Estimates"
+        },
+        {
+          "word": "des",
+          "start": 368.84,
+          "end": 369.2,
+          "translation": "of the"
+        },
+        {
+          "word": "Unternehmens",
+          "start": 369.2,
+          "end": 370.18,
+          "translation": "Company"
+        },
+        {
+          "word": "dürfte",
+          "start": 370.18,
+          "end": 370.98,
+          "translation": "should"
+        },
+        {
+          "word": "fast",
+          "start": 370.98,
+          "end": 371.32,
+          "translation": "almost"
+        },
+        {
+          "word": "jedes",
+          "start": 371.32,
+          "end": 371.7,
+          "translation": "each"
+        },
+        {
+          "word": "fünfte",
+          "start": 371.7,
+          "end": 372.4,
+          "translation": "fifth"
+        },
+        {
+          "word": "zurückgerufene",
+          "start": 372.4,
+          "end": 373.78,
+          "translation": "recalled"
+        },
+        {
+          "word": "Auto",
+          "start": 373.78,
+          "end": 374.24,
+          "translation": "Car"
+        },
+        {
+          "word": "tatsächlich",
+          "start": 374.24,
+          "end": 375.28,
+          "translation": "actually"
+        },
+        {
+          "word": "von",
+          "start": 375.28,
+          "end": 375.78,
+          "translation": "from"
+        },
+        {
+          "word": "dem",
+          "start": 375.78,
+          "end": 376.02,
+          "translation": "the"
+        },
+        {
+          "word": "Problem",
+          "start": 376.02,
+          "end": 376.58,
+          "translation": "Problem"
+        },
+        {
+          "word": "betroffen",
+          "start": 376.58,
+          "end": 377.36,
+          "translation": "affected"
+        },
+        {
+          "word": "sein.",
+          "start": 377.36,
+          "end": 377.82,
+          "translation": "be."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Israelischer Historiker Moshe Zimmermann gestorben",
+      "words": [
+        {
+          "word": "Israelischer",
+          "start": 379.56,
+          "end": 380.5,
+          "translation": "Israeli"
+        },
+        {
+          "word": "Historiker",
+          "start": 380.5,
+          "end": 381.36,
+          "translation": "Historian"
+        },
+        {
+          "word": "Moshe",
+          "start": 381.36,
+          "end": 381.92,
+          "translation": "Moshe"
+        },
+        {
+          "word": "Zimmermann",
+          "start": 381.92,
+          "end": 382.66,
+          "translation": "Carpenter"
+        },
+        {
+          "word": "gestorben",
+          "start": 382.66,
+          "end": 383.34,
+          "translation": "died"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der israelische Historiker Moshe Zimmermann ist tot. Er starb im Alter von 82 Jahren, wie eine Sprecherin der Hebräischen Universität in Jerusalem bestätigte. Laut der Traueranzeige soll der meinungsstarke Intellektuelle an diesem Donnerstag in der Ortschaft Or Jehuda bei Tel Aviv beigesetzt werden. Nach einem Bericht der israelischen Zeitung „Haaretz“ war bei ihm vor einem Monat unheilbarer Krebs diagnostiziert worden. Er hinterlässt seine Ehefrau und einen Sohn. In Israel war Zimmermann eine bekannte und kritische Stimme gegen den politischen Kurs der Regierung.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 384.54,
+          "end": 384.94,
+          "translation": "The"
+        },
+        {
+          "word": "israelische",
+          "start": 384.94,
+          "end": 385.92,
+          "translation": "Israeli"
+        },
+        {
+          "word": "Historiker",
+          "start": 385.92,
+          "end": 386.76,
+          "translation": "Historian"
+        },
+        {
+          "word": "Moshe",
+          "start": 386.76,
+          "end": 387.26,
+          "translation": "Moshe"
+        },
+        {
+          "word": "Zimmermann",
+          "start": 387.26,
+          "end": 388.06,
+          "translation": "Carpenter"
+        },
+        {
+          "word": "ist",
+          "start": 388.06,
+          "end": 388.4,
+          "translation": "is"
+        },
+        {
+          "word": "tot.",
+          "start": 388.4,
+          "end": 388.68,
+          "translation": "dead."
+        },
+        {
+          "word": "Er",
+          "start": 388.68,
+          "end": 389.6,
+          "translation": "He"
+        },
+        {
+          "word": "starb",
+          "start": 389.6,
+          "end": 390.16,
+          "translation": "died"
+        },
+        {
+          "word": "im",
+          "start": 390.16,
+          "end": 390.38,
+          "translation": "in the"
+        },
+        {
+          "word": "Alter",
+          "start": 390.38,
+          "end": 390.78,
+          "translation": "Age"
+        },
+        {
+          "word": "von",
+          "start": 390.78,
+          "end": 391.18,
+          "translation": "from"
+        },
+        {
+          "word": "82",
+          "start": 391.18,
+          "end": 392.08,
+          "translation": "82"
+        },
+        {
+          "word": "Jahren,",
+          "start": 392.08,
+          "end": 392.86,
+          "translation": "years,"
+        },
+        {
+          "word": "wie",
+          "start": 393.18,
+          "end": 393.56,
+          "translation": "like"
+        },
+        {
+          "word": "eine",
+          "start": 393.56,
+          "end": 394.0,
+          "translation": "one"
+        },
+        {
+          "word": "Sprecherin",
+          "start": 394.0,
+          "end": 394.92,
+          "translation": "Speaker"
+        },
+        {
+          "word": "der",
+          "start": 394.92,
+          "end": 395.18,
+          "translation": "the"
+        },
+        {
+          "word": "Hebräischen",
+          "start": 395.18,
+          "end": 395.94,
+          "translation": "Hebrew"
+        },
+        {
+          "word": "Universität",
+          "start": 395.94,
+          "end": 397.0,
+          "translation": "University"
+        },
+        {
+          "word": "in",
+          "start": 397.0,
+          "end": 397.62,
+          "translation": "in"
+        },
+        {
+          "word": "Jerusalem",
+          "start": 397.62,
+          "end": 398.16,
+          "translation": "Jerusalem"
+        },
+        {
+          "word": "bestätigte.",
+          "start": 398.16,
+          "end": 399.56,
+          "translation": "confirmed."
+        },
+        {
+          "word": "Laut",
+          "start": 400.42,
+          "end": 400.9,
+          "translation": "According to"
+        },
+        {
+          "word": "der",
+          "start": 400.9,
+          "end": 401.28,
+          "translation": "the"
+        },
+        {
+          "word": "Traueranzeige",
+          "start": 401.28,
+          "end": 402.6,
+          "translation": "Obituary"
+        },
+        {
+          "word": "soll",
+          "start": 402.6,
+          "end": 403.3,
+          "translation": "should"
+        },
+        {
+          "word": "der",
+          "start": 403.3,
+          "end": 403.6,
+          "translation": "the"
+        },
+        {
+          "word": "meinungsstarke",
+          "start": 403.6,
+          "end": 404.72,
+          "translation": "outspoken"
+        },
+        {
+          "word": "Intellektuelle",
+          "start": 404.72,
+          "end": 406.06,
+          "translation": "Intellectuals"
+        },
+        {
+          "word": "an",
+          "start": 406.06,
+          "end": 406.84,
+          "translation": "on"
+        },
+        {
+          "word": "diesem",
+          "start": 406.84,
+          "end": 407.32,
+          "translation": "this"
+        },
+        {
+          "word": "Donnerstag",
+          "start": 407.32,
+          "end": 408.38,
+          "translation": "Thursday"
+        },
+        {
+          "word": "in",
+          "start": 408.38,
+          "end": 408.92,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 408.92,
+          "end": 409.12,
+          "translation": "the"
+        },
+        {
+          "word": "Ortschaft",
+          "start": 409.12,
+          "end": 409.64,
+          "translation": "Town"
+        },
+        {
+          "word": "Or",
+          "start": 409.64,
+          "end": 410.18,
+          "translation": "Or"
+        },
+        {
+          "word": "Jehuda",
+          "start": 410.18,
+          "end": 410.88,
+          "translation": "Jehuda"
+        },
+        {
+          "word": "bei",
+          "start": 410.88,
+          "end": 411.62,
+          "translation": "with"
+        },
+        {
+          "word": "Tel",
+          "start": 411.62,
+          "end": 411.94,
+          "translation": "Tel"
+        },
+        {
+          "word": "Aviv",
+          "start": 411.94,
+          "end": 412.46,
+          "translation": "Aviv"
+        },
+        {
+          "word": "beigesetzt",
+          "start": 412.46,
+          "end": 413.24,
+          "translation": "buried"
+        },
+        {
+          "word": "werden.",
+          "start": 413.24,
+          "end": 413.68,
+          "translation": "become."
+        },
+        {
+          "word": "Nach",
+          "start": 414.66,
+          "end": 415.2,
+          "translation": "After"
+        },
+        {
+          "word": "einem",
+          "start": 415.2,
+          "end": 415.74,
+          "translation": "one"
+        },
+        {
+          "word": "Bericht",
+          "start": 415.74,
+          "end": 416.32,
+          "translation": "Report"
+        },
+        {
+          "word": "der",
+          "start": 416.36,
+          "end": 416.7,
+          "translation": "the"
+        },
+        {
+          "word": "israelischen",
+          "start": 416.7,
+          "end": 417.72,
+          "translation": "Israeli"
+        },
+        {
+          "word": "Zeitung",
+          "start": 417.72,
+          "end": 418.4,
+          "translation": "Newspaper"
+        },
+        {
+          "word": "„Haaretz“",
+          "start": 418.4,
+          "end": 419.36,
+          "translation": "\"Haaretz\""
+        },
+        {
+          "word": "war",
+          "start": 419.74,
+          "end": 420.02,
+          "translation": "was"
+        },
+        {
+          "word": "bei",
+          "start": 420.02,
+          "end": 420.36,
+          "translation": "with"
+        },
+        {
+          "word": "ihm",
+          "start": 420.36,
+          "end": 420.68,
+          "translation": "him"
+        },
+        {
+          "word": "vor",
+          "start": 420.68,
+          "end": 421.08,
+          "translation": "before"
+        },
+        {
+          "word": "einem",
+          "start": 421.08,
+          "end": 421.56,
+          "translation": "one"
+        },
+        {
+          "word": "Monat",
+          "start": 421.56,
+          "end": 422.3,
+          "translation": "month"
+        },
+        {
+          "word": "unheilbarer",
+          "start": 422.3,
+          "end": 423.5,
+          "translation": "incurable"
+        },
+        {
+          "word": "Krebs",
+          "start": 423.5,
+          "end": 424.08,
+          "translation": "Cancer"
+        },
+        {
+          "word": "diagnostiziert",
+          "start": 424.08,
+          "end": 425.24,
+          "translation": "diagnosed"
+        },
+        {
+          "word": "worden.",
+          "start": 425.24,
+          "end": 425.74,
+          "translation": "been."
+        },
+        {
+          "word": "Er",
+          "start": 426.44,
+          "end": 426.98,
+          "translation": "He"
+        },
+        {
+          "word": "hinterlässt",
+          "start": 426.98,
+          "end": 427.9,
+          "translation": "leaves behind"
+        },
+        {
+          "word": "seine",
+          "start": 427.9,
+          "end": 428.28,
+          "translation": "his"
+        },
+        {
+          "word": "Ehefrau",
+          "start": 428.28,
+          "end": 428.94,
+          "translation": "Wife"
+        },
+        {
+          "word": "und",
+          "start": 428.94,
+          "end": 429.46,
+          "translation": "and"
+        },
+        {
+          "word": "einen",
+          "start": 429.46,
+          "end": 429.88,
+          "translation": "one"
+        },
+        {
+          "word": "Sohn.",
+          "start": 429.88,
+          "end": 430.38,
+          "translation": "Son."
+        },
+        {
+          "word": "In",
+          "start": 431.18,
+          "end": 431.5,
+          "translation": "In"
+        },
+        {
+          "word": "Israel",
+          "start": 431.5,
+          "end": 432.4,
+          "translation": "Israel"
+        },
+        {
+          "word": "war",
+          "start": 432.4,
+          "end": 432.64,
+          "translation": "was"
+        },
+        {
+          "word": "Zimmermann",
+          "start": 432.64,
+          "end": 433.44,
+          "translation": "Carpenter"
+        },
+        {
+          "word": "eine",
+          "start": 433.44,
+          "end": 433.88,
+          "translation": "one"
+        },
+        {
+          "word": "bekannte",
+          "start": 433.88,
+          "end": 434.58,
+          "translation": "known"
+        },
+        {
+          "word": "und",
+          "start": 434.58,
+          "end": 435.04,
+          "translation": "and"
+        },
+        {
+          "word": "kritische",
+          "start": 435.04,
+          "end": 435.74,
+          "translation": "critical"
+        },
+        {
+          "word": "Stimme",
+          "start": 435.74,
+          "end": 436.16,
+          "translation": "Voice"
+        },
+        {
+          "word": "gegen",
+          "start": 436.16,
+          "end": 437.0,
+          "translation": "vs."
+        },
+        {
+          "word": "den",
+          "start": 437.0,
+          "end": 437.46,
+          "translation": "the"
+        },
+        {
+          "word": "politischen",
+          "start": 437.46,
+          "end": 438.28,
+          "translation": "political"
+        },
+        {
+          "word": "Kurs",
+          "start": 438.28,
+          "end": 438.72,
+          "translation": "Course"
+        },
+        {
+          "word": "der",
+          "start": 438.72,
+          "end": 439.1,
+          "translation": "the"
+        },
+        {
+          "word": "Regierung.",
+          "start": 439.1,
+          "end": 439.68,
+          "translation": "Government."
+        }
+      ]
+    }
+  ]
+}
