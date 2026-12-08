@@ -1,5 +1,12 @@
 [
   {
+    "id": 80164899,
+    "title": "08.12.2026 – Langsam Gesprochene Nachrichten",
+    "date": "2026-12-08",
+    "imageUrl": "https://static.dw.com/image/77612725_303.jpg",
+    "duration": 523
+  },
+  {
     "id": 80155826,
     "title": "07.12.2026 – Langsam Gesprochene Nachrichten",
     "date": "2026-12-07",
@@ -68,6 +75,20 @@
     "date": "2026-11-26",
     "imageUrl": "https://static.dw.com/image/78366376_303.jpg",
     "duration": 567
+  },
+  {
+    "id": 80044715,
+    "title": "25.11.2026 – Langsam Gesprochene Nachrichten",
+    "date": "2026-11-25",
+    "imageUrl": "https://static.dw.com/image/80040945_303.jpg",
+    "duration": 457
+  },
+  {
+    "id": 80029385,
+    "title": "24.11.2026 – Langsam Gesprochene Nachrichten",
+    "date": "2026-11-24",
+    "imageUrl": "https://static.dw.com/image/65836264_303.jpg",
+    "duration": 480
   },
   {
     "id": 80017572,
