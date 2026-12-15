@@ -1,0 +1,3436 @@
+{
+  "id": 80216798,
+  "title": "14.12.2026 – Langsam Gesprochene Nachrichten",
+  "date": "2026-12-14",
+  "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/dwelle/dira/mp3/deutschkurse/langsamenachrichten/A7F200CE_2.mp3",
+  "duration": 534,
+  "imageUrl": "https://static.dw.com/image/79998043_303.jpg",
+  "paragraphs": [
+    {
+      "isHeadline": true,
+      "text": "Iran meldet Angriffe auf US-Militärbasis in Kuwait",
+      "words": [
+        {
+          "word": "Iran",
+          "start": 17.96,
+          "end": 18.52,
+          "translation": "Iran"
+        },
+        {
+          "word": "meldet",
+          "start": 18.52,
+          "end": 19.1,
+          "translation": "reports"
+        },
+        {
+          "word": "Angriffe",
+          "start": 19.1,
+          "end": 20.02,
+          "translation": "Attacks"
+        },
+        {
+          "word": "auf",
+          "start": 20.02,
+          "end": 20.56,
+          "translation": "on"
+        },
+        {
+          "word": "US-Militärbasis",
+          "start": 20.56,
+          "end": 23.06,
+          "translation": "U.S. military base"
+        },
+        {
+          "word": "in",
+          "start": 23.06,
+          "end": 23.38,
+          "translation": "in"
+        },
+        {
+          "word": "Kuwait",
+          "start": 23.38,
+          "end": 24.2,
+          "translation": "Kuwait"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der Iran hat nach eigenen Angaben eine US-Militärbasis im Golfstaat Kuwait angegriffen. Mit Raketen und Drohnen seien Telekommunikationsanlagen auf dem Luftwaffenstützpunkt Ali Al Salem attackiert worden. Das berichtet der regierungsnahe Sender Press TV unter Berufung auf die Revolutionsgarden, die größten Streitkräfte der Islamischen Republik. Später hieß es zur Begründung, der Iran habe auf einen US-Militärangriff auf eine Insel in der Straße von Hormus reagiert. Kuwait sprach von einer gefährlichen Eskalation und erklärte, feindliche Drohnen seien abgefangen worden.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 24.2,
+          "end": 25.14,
+          "translation": "The"
+        },
+        {
+          "word": "Iran",
+          "start": 25.14,
+          "end": 25.88,
+          "translation": "Iran"
+        },
+        {
+          "word": "hat",
+          "start": 25.88,
+          "end": 26.3,
+          "translation": "has"
+        },
+        {
+          "word": "nach",
+          "start": 26.3,
+          "end": 26.72,
+          "translation": "to"
+        },
+        {
+          "word": "eigenen",
+          "start": 26.72,
+          "end": 27.46,
+          "translation": "own"
+        },
+        {
+          "word": "Angaben",
+          "start": 27.46,
+          "end": 28.52,
+          "translation": "Details"
+        },
+        {
+          "word": "eine",
+          "start": 28.52,
+          "end": 29.44,
+          "translation": "one"
+        },
+        {
+          "word": "US-Militärbasis",
+          "start": 29.44,
+          "end": 32.42,
+          "translation": "U.S. military base"
+        },
+        {
+          "word": "im",
+          "start": 32.42,
+          "end": 33.16,
+          "translation": "in the"
+        },
+        {
+          "word": "Golfstaat",
+          "start": 33.16,
+          "end": 34.18,
+          "translation": "Gulf state"
+        },
+        {
+          "word": "Kuwait",
+          "start": 34.18,
+          "end": 34.9,
+          "translation": "Kuwait"
+        },
+        {
+          "word": "angegriffen.",
+          "start": 34.9,
+          "end": 36.36,
+          "translation": "attacked."
+        },
+        {
+          "word": "Mit",
+          "start": 37.0,
+          "end": 37.3,
+          "translation": "With"
+        },
+        {
+          "word": "Raketen",
+          "start": 37.3,
+          "end": 38.16,
+          "translation": "Rockets"
+        },
+        {
+          "word": "und",
+          "start": 38.16,
+          "end": 38.78,
+          "translation": "and"
+        },
+        {
+          "word": "Drohnen",
+          "start": 38.78,
+          "end": 39.52,
+          "translation": "Drones"
+        },
+        {
+          "word": "seien",
+          "start": 39.52,
+          "end": 40.7,
+          "translation": "be"
+        },
+        {
+          "word": "Telekommunikationsanlagen",
+          "start": 40.7,
+          "end": 43.86,
+          "translation": "Telecommunications Systems"
+        },
+        {
+          "word": "auf",
+          "start": 43.86,
+          "end": 44.78,
+          "translation": "on"
+        },
+        {
+          "word": "dem",
+          "start": 44.78,
+          "end": 45.14,
+          "translation": "the"
+        },
+        {
+          "word": "Luftwaffenstützpunkt",
+          "start": 45.14,
+          "end": 47.1,
+          "translation": "Air force base"
+        },
+        {
+          "word": "Ali",
+          "start": 47.1,
+          "end": 47.92,
+          "translation": "Ali"
+        },
+        {
+          "word": "Al",
+          "start": 47.92,
+          "end": 48.36,
+          "translation": "Al"
+        },
+        {
+          "word": "Salem",
+          "start": 48.36,
+          "end": 49.21,
+          "translation": "Salem"
+        },
+        {
+          "word": "attackiert",
+          "start": 49.21,
+          "end": 50.06,
+          "translation": "attacked"
+        },
+        {
+          "word": "worden.",
+          "start": 50.06,
+          "end": 50.66,
+          "translation": "been."
+        },
+        {
+          "word": "Das",
+          "start": 51.36,
+          "end": 52.06,
+          "translation": "The"
+        },
+        {
+          "word": "berichtet",
+          "start": 52.06,
+          "end": 52.72,
+          "translation": "reported"
+        },
+        {
+          "word": "der",
+          "start": 52.72,
+          "end": 53.3,
+          "translation": "the"
+        },
+        {
+          "word": "regierungsnahe",
+          "start": 53.3,
+          "end": 54.43,
+          "translation": "pro-government"
+        },
+        {
+          "word": "Sender",
+          "start": 54.43,
+          "end": 55.56,
+          "translation": "Transmitter"
+        },
+        {
+          "word": "Press",
+          "start": 55.56,
+          "end": 56.14,
+          "translation": "Press"
+        },
+        {
+          "word": "TV",
+          "start": 56.14,
+          "end": 56.9,
+          "translation": "TV"
+        },
+        {
+          "word": "unter",
+          "start": 56.9,
+          "end": 58.22,
+          "translation": "under"
+        },
+        {
+          "word": "Berufung",
+          "start": 58.22,
+          "end": 59.48,
+          "translation": "Appeal"
+        },
+        {
+          "word": "auf",
+          "start": 59.48,
+          "end": 59.74,
+          "translation": "on"
+        },
+        {
+          "word": "die",
+          "start": 59.74,
+          "end": 60.1,
+          "translation": "the"
+        },
+        {
+          "word": "Revolutionsgarden,",
+          "start": 60.1,
+          "end": 63.0,
+          "translation": "Revolutionary Guards,"
+        },
+        {
+          "word": "die",
+          "start": 63.0,
+          "end": 63.34,
+          "translation": "the"
+        },
+        {
+          "word": "größten",
+          "start": 63.34,
+          "end": 64.14,
+          "translation": "largest"
+        },
+        {
+          "word": "Streitkräfte",
+          "start": 64.14,
+          "end": 65.36,
+          "translation": "Armed forces"
+        },
+        {
+          "word": "der",
+          "start": 65.36,
+          "end": 66.08,
+          "translation": "the"
+        },
+        {
+          "word": "Islamischen",
+          "start": 66.08,
+          "end": 67.24,
+          "translation": "Islamic"
+        },
+        {
+          "word": "Republik.",
+          "start": 67.24,
+          "end": 68.14,
+          "translation": "Republic."
+        },
+        {
+          "word": "Später",
+          "start": 69.14,
+          "end": 70.12,
+          "translation": "Later"
+        },
+        {
+          "word": "hieß",
+          "start": 70.12,
+          "end": 70.68,
+          "translation": "was called"
+        },
+        {
+          "word": "es",
+          "start": 70.68,
+          "end": 70.96,
+          "translation": "it"
+        },
+        {
+          "word": "zur",
+          "start": 70.96,
+          "end": 71.54,
+          "translation": "to the"
+        },
+        {
+          "word": "Begründung,",
+          "start": 71.54,
+          "end": 72.62,
+          "translation": "Justification,"
+        },
+        {
+          "word": "der",
+          "start": 72.62,
+          "end": 73.58,
+          "translation": "the"
+        },
+        {
+          "word": "Iran",
+          "start": 73.58,
+          "end": 74.28,
+          "translation": "Iran"
+        },
+        {
+          "word": "habe",
+          "start": 74.28,
+          "end": 74.92,
+          "translation": "have"
+        },
+        {
+          "word": "auf",
+          "start": 74.92,
+          "end": 75.42,
+          "translation": "on"
+        },
+        {
+          "word": "einen",
+          "start": 75.42,
+          "end": 75.9,
+          "translation": "one"
+        },
+        {
+          "word": "US-Militärangriff",
+          "start": 75.9,
+          "end": 78.52,
+          "translation": "U.S. military attack"
+        },
+        {
+          "word": "auf",
+          "start": 78.52,
+          "end": 79.54,
+          "translation": "on"
+        },
+        {
+          "word": "eine",
+          "start": 79.54,
+          "end": 80.06,
+          "translation": "one"
+        },
+        {
+          "word": "Insel",
+          "start": 80.06,
+          "end": 80.72,
+          "translation": "Island"
+        },
+        {
+          "word": "in",
+          "start": 80.72,
+          "end": 81.14,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 81.14,
+          "end": 81.4,
+          "translation": "the"
+        },
+        {
+          "word": "Straße",
+          "start": 81.4,
+          "end": 82.0,
+          "translation": "Street"
+        },
+        {
+          "word": "von",
+          "start": 82.0,
+          "end": 82.62,
+          "translation": "from"
+        },
+        {
+          "word": "Hormus",
+          "start": 82.62,
+          "end": 83.48,
+          "translation": "Hormuz"
+        },
+        {
+          "word": "reagiert.",
+          "start": 83.48,
+          "end": 84.48,
+          "translation": "reacts."
+        },
+        {
+          "word": "Kuwait",
+          "start": 84.48,
+          "end": 86.18,
+          "translation": "Kuwait"
+        },
+        {
+          "word": "sprach",
+          "start": 86.18,
+          "end": 86.94,
+          "translation": "spoke"
+        },
+        {
+          "word": "von",
+          "start": 86.94,
+          "end": 87.38,
+          "translation": "from"
+        },
+        {
+          "word": "einer",
+          "start": 87.38,
+          "end": 87.94,
+          "translation": "one"
+        },
+        {
+          "word": "gefährlichen",
+          "start": 87.94,
+          "end": 89.18,
+          "translation": "dangerous"
+        },
+        {
+          "word": "Eskalation",
+          "start": 89.18,
+          "end": 90.5,
+          "translation": "Escalation"
+        },
+        {
+          "word": "und",
+          "start": 90.5,
+          "end": 91.76,
+          "translation": "and"
+        },
+        {
+          "word": "erklärte,",
+          "start": 91.76,
+          "end": 92.88,
+          "translation": "explained,"
+        },
+        {
+          "word": "feindliche",
+          "start": 92.88,
+          "end": 94.28,
+          "translation": "hostile"
+        },
+        {
+          "word": "Drohnen",
+          "start": 94.28,
+          "end": 95.02,
+          "translation": "Drones"
+        },
+        {
+          "word": "seien",
+          "start": 95.02,
+          "end": 96.02,
+          "translation": "be"
+        },
+        {
+          "word": "abgefangen",
+          "start": 96.02,
+          "end": 96.92,
+          "translation": "intercepted"
+        },
+        {
+          "word": "worden.",
+          "start": 96.92,
+          "end": 97.66,
+          "translation": "been."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "G20-Gipfel beginnt in Florida",
+      "words": [
+        {
+          "word": "G20-Gipfel",
+          "start": 97.66,
+          "end": 100.8,
+          "translation": "G20 Summit"
+        },
+        {
+          "word": "beginnt",
+          "start": 100.8,
+          "end": 101.7,
+          "translation": "begins"
+        },
+        {
+          "word": "in",
+          "start": 101.7,
+          "end": 101.98,
+          "translation": "in"
+        },
+        {
+          "word": "Florida",
+          "start": 101.98,
+          "end": 102.7,
+          "translation": "Florida"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "In den USA kommen ab diesem Montag die Staats- und Regierungschefs der Gruppe führender Industrie- und Schwellenländer (G20) zu einem Gipfeltreffen zusammen. Russlands Präsident Wladimir Putin soll nach Angaben von US-Präsident Donald Trump per Videoschalte teilnehmen. Der russische Angriffskrieg in der Ukraine dürfte eines der wichtigsten Themen bei dem Gipfel in Florida sein. Der ukrainische Präsident Wolodymyr Selenskyj wurde nicht eingeladen – laut Trump, weil die Ukraine „kein Mitglied der G20“ ist. Zu den weiteren wichtigen Themen des zweitägigen Treffens, an dem für Deutschland Bundeskanzler Friedrich Merz teilnimmt, dürften der Iran-Krieg sowie der Welthandel zählen.",
+      "words": [
+        {
+          "word": "In",
+          "start": 103.52,
+          "end": 103.8,
+          "translation": "In"
+        },
+        {
+          "word": "den",
+          "start": 103.8,
+          "end": 104.08,
+          "translation": "the"
+        },
+        {
+          "word": "USA",
+          "start": 104.08,
+          "end": 105.06,
+          "translation": "USA"
+        },
+        {
+          "word": "kommen",
+          "start": 105.06,
+          "end": 105.88,
+          "translation": "come"
+        },
+        {
+          "word": "ab",
+          "start": 105.88,
+          "end": 106.42,
+          "translation": "from"
+        },
+        {
+          "word": "diesem",
+          "start": 106.42,
+          "end": 107.1,
+          "translation": "this"
+        },
+        {
+          "word": "Montag",
+          "start": 107.1,
+          "end": 108.16,
+          "translation": "Monday"
+        },
+        {
+          "word": "die",
+          "start": 108.16,
+          "end": 108.82,
+          "translation": "the"
+        },
+        {
+          "word": "Staats-",
+          "start": 108.82,
+          "end": 109.38,
+          "translation": "State"
+        },
+        {
+          "word": "und",
+          "start": 109.38,
+          "end": 110.04,
+          "translation": "and"
+        },
+        {
+          "word": "Regierungschefs",
+          "start": 110.04,
+          "end": 111.56,
+          "translation": "Heads of government"
+        },
+        {
+          "word": "der",
+          "start": 112.2,
+          "end": 112.34,
+          "translation": "the"
+        },
+        {
+          "word": "Gruppe",
+          "start": 112.34,
+          "end": 113.0,
+          "translation": "Group"
+        },
+        {
+          "word": "führender",
+          "start": 113.0,
+          "end": 113.88,
+          "translation": "leading"
+        },
+        {
+          "word": "Industrie-",
+          "start": 113.88,
+          "end": 115.28,
+          "translation": "Industrial-"
+        },
+        {
+          "word": "und",
+          "start": 115.28,
+          "end": 116.1,
+          "translation": "and"
+        },
+        {
+          "word": "Schwellenländer",
+          "start": 116.1,
+          "end": 117.38,
+          "translation": "Emerging markets"
+        },
+        {
+          "word": "(G20)",
+          "start": 118.2,
+          "end": 118.9,
+          "translation": "(G20)"
+        },
+        {
+          "word": "zu",
+          "start": 118.9,
+          "end": 120.06,
+          "translation": "to"
+        },
+        {
+          "word": "einem",
+          "start": 120.06,
+          "end": 120.6,
+          "translation": "one"
+        },
+        {
+          "word": "Gipfeltreffen",
+          "start": 120.6,
+          "end": 121.88,
+          "translation": "Summit meeting"
+        },
+        {
+          "word": "zusammen.",
+          "start": 121.88,
+          "end": 122.74,
+          "translation": "together."
+        },
+        {
+          "word": "Russlands",
+          "start": 122.74,
+          "end": 124.72,
+          "translation": "Russia"
+        },
+        {
+          "word": "Präsident",
+          "start": 124.72,
+          "end": 125.56,
+          "translation": "President"
+        },
+        {
+          "word": "Wladimir",
+          "start": 125.56,
+          "end": 126.5,
+          "translation": "Vladimir"
+        },
+        {
+          "word": "Putin",
+          "start": 126.5,
+          "end": 127.32,
+          "translation": "Putin"
+        },
+        {
+          "word": "soll",
+          "start": 127.32,
+          "end": 128.28,
+          "translation": "should"
+        },
+        {
+          "word": "nach",
+          "start": 128.28,
+          "end": 128.74,
+          "translation": "to"
+        },
+        {
+          "word": "Angaben",
+          "start": 128.74,
+          "end": 129.7,
+          "translation": "Details"
+        },
+        {
+          "word": "von",
+          "start": 129.7,
+          "end": 130.12,
+          "translation": "from"
+        },
+        {
+          "word": "US-Präsident",
+          "start": 130.12,
+          "end": 132.24,
+          "translation": "US President"
+        },
+        {
+          "word": "Donald",
+          "start": 132.24,
+          "end": 132.76,
+          "translation": "Donald"
+        },
+        {
+          "word": "Trump",
+          "start": 132.76,
+          "end": 133.56,
+          "translation": "Trump"
+        },
+        {
+          "word": "per",
+          "start": 133.56,
+          "end": 134.54,
+          "translation": "per"
+        },
+        {
+          "word": "Videoschalte",
+          "start": 134.54,
+          "end": 136.08,
+          "translation": "Video conference"
+        },
+        {
+          "word": "teilnehmen.",
+          "start": 136.08,
+          "end": 137.14,
+          "translation": "participate."
+        },
+        {
+          "word": "Der",
+          "start": 137.76,
+          "end": 138.46,
+          "translation": "The"
+        },
+        {
+          "word": "russische",
+          "start": 138.46,
+          "end": 139.32,
+          "translation": "Russian"
+        },
+        {
+          "word": "Angriffskrieg",
+          "start": 139.32,
+          "end": 140.88,
+          "translation": "War of aggression"
+        },
+        {
+          "word": "in",
+          "start": 140.88,
+          "end": 141.14,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 141.14,
+          "end": 141.42,
+          "translation": "the"
+        },
+        {
+          "word": "Ukraine",
+          "start": 141.42,
+          "end": 142.22,
+          "translation": "Ukraine"
+        },
+        {
+          "word": "dürfte",
+          "start": 142.22,
+          "end": 143.88,
+          "translation": "should"
+        },
+        {
+          "word": "eines",
+          "start": 143.88,
+          "end": 144.56,
+          "translation": "one"
+        },
+        {
+          "word": "der",
+          "start": 144.56,
+          "end": 144.98,
+          "translation": "the"
+        },
+        {
+          "word": "wichtigsten",
+          "start": 144.98,
+          "end": 146.06,
+          "translation": "most important"
+        },
+        {
+          "word": "Themen",
+          "start": 146.06,
+          "end": 146.64,
+          "translation": "Topics"
+        },
+        {
+          "word": "bei",
+          "start": 146.64,
+          "end": 147.44,
+          "translation": "with"
+        },
+        {
+          "word": "dem",
+          "start": 147.44,
+          "end": 147.76,
+          "translation": "the"
+        },
+        {
+          "word": "Gipfel",
+          "start": 147.76,
+          "end": 148.4,
+          "translation": "Summit"
+        },
+        {
+          "word": "in",
+          "start": 148.4,
+          "end": 148.82,
+          "translation": "in"
+        },
+        {
+          "word": "Florida",
+          "start": 148.82,
+          "end": 149.42,
+          "translation": "Florida"
+        },
+        {
+          "word": "sein.",
+          "start": 149.42,
+          "end": 150.2,
+          "translation": "be."
+        },
+        {
+          "word": "Der",
+          "start": 151.22,
+          "end": 151.58,
+          "translation": "The"
+        },
+        {
+          "word": "ukrainische",
+          "start": 151.58,
+          "end": 153.0,
+          "translation": "Ukrainian"
+        },
+        {
+          "word": "Präsident",
+          "start": 153.0,
+          "end": 153.9,
+          "translation": "President"
+        },
+        {
+          "word": "Wolodymyr",
+          "start": 153.9,
+          "end": 155.07,
+          "translation": "Volodymyr"
+        },
+        {
+          "word": "Selenskyj",
+          "start": 155.07,
+          "end": 156.24,
+          "translation": "Selensky"
+        },
+        {
+          "word": "wurde",
+          "start": 156.24,
+          "end": 157.22,
+          "translation": "was"
+        },
+        {
+          "word": "nicht",
+          "start": 157.22,
+          "end": 157.7,
+          "translation": "not"
+        },
+        {
+          "word": "eingeladen",
+          "start": 157.7,
+          "end": 158.92,
+          "translation": "invited"
+        },
+        {
+          "word": "–",
+          "start": 158.92,
+          "end": 159.5,
+          "translation": "-"
+        },
+        {
+          "word": "laut",
+          "start": 159.5,
+          "end": 160.16,
+          "translation": "according to"
+        },
+        {
+          "word": "Trump,",
+          "start": 160.16,
+          "end": 160.82,
+          "translation": "Trump,"
+        },
+        {
+          "word": "weil",
+          "start": 161.34,
+          "end": 161.68,
+          "translation": "because"
+        },
+        {
+          "word": "die",
+          "start": 161.68,
+          "end": 162.02,
+          "translation": "the"
+        },
+        {
+          "word": "Ukraine",
+          "start": 162.02,
+          "end": 162.66,
+          "translation": "Ukraine"
+        },
+        {
+          "word": "„kein",
+          "start": 162.66,
+          "end": 163.72,
+          "translation": "\"no"
+        },
+        {
+          "word": "Mitglied",
+          "start": 163.72,
+          "end": 164.6,
+          "translation": "member"
+        },
+        {
+          "word": "der",
+          "start": 164.6,
+          "end": 164.98,
+          "translation": "the"
+        },
+        {
+          "word": "G20“",
+          "start": 164.98,
+          "end": 165.78,
+          "translation": "\"G20\""
+        },
+        {
+          "word": "ist.",
+          "start": 165.78,
+          "end": 166.8,
+          "translation": "is."
+        },
+        {
+          "word": "Zu",
+          "start": 167.7,
+          "end": 168.18,
+          "translation": "To"
+        },
+        {
+          "word": "den",
+          "start": 168.18,
+          "end": 168.52,
+          "translation": "the"
+        },
+        {
+          "word": "weiteren",
+          "start": 168.52,
+          "end": 169.26,
+          "translation": "more"
+        },
+        {
+          "word": "wichtigen",
+          "start": 169.26,
+          "end": 170.16,
+          "translation": "important"
+        },
+        {
+          "word": "Themen",
+          "start": 170.16,
+          "end": 170.68,
+          "translation": "Topics"
+        },
+        {
+          "word": "des",
+          "start": 170.68,
+          "end": 171.24,
+          "translation": "of the"
+        },
+        {
+          "word": "zweitägigen",
+          "start": 171.24,
+          "end": 172.46,
+          "translation": "two-day"
+        },
+        {
+          "word": "Treffens,",
+          "start": 172.46,
+          "end": 173.34,
+          "translation": "meeting,"
+        },
+        {
+          "word": "an",
+          "start": 173.8,
+          "end": 174.1,
+          "translation": "on"
+        },
+        {
+          "word": "dem",
+          "start": 174.1,
+          "end": 174.46,
+          "translation": "the"
+        },
+        {
+          "word": "für",
+          "start": 174.46,
+          "end": 174.98,
+          "translation": "for"
+        },
+        {
+          "word": "Deutschland",
+          "start": 174.98,
+          "end": 175.8,
+          "translation": "Germany"
+        },
+        {
+          "word": "Bundeskanzler",
+          "start": 175.8,
+          "end": 177.64,
+          "translation": "Federal Chancellor"
+        },
+        {
+          "word": "Friedrich",
+          "start": 177.64,
+          "end": 178.4,
+          "translation": "Frederick"
+        },
+        {
+          "word": "Merz",
+          "start": 178.4,
+          "end": 179.0,
+          "translation": "Merz"
+        },
+        {
+          "word": "teilnimmt,",
+          "start": 179.0,
+          "end": 179.84,
+          "translation": "participates,"
+        },
+        {
+          "word": "dürften",
+          "start": 180.7,
+          "end": 181.14,
+          "translation": "likely"
+        },
+        {
+          "word": "der",
+          "start": 181.14,
+          "end": 181.6,
+          "translation": "the"
+        },
+        {
+          "word": "Iran-Krieg",
+          "start": 181.6,
+          "end": 182.82,
+          "translation": "Iran war"
+        },
+        {
+          "word": "sowie",
+          "start": 182.82,
+          "end": 184.04,
+          "translation": "and"
+        },
+        {
+          "word": "der",
+          "start": 184.04,
+          "end": 184.4,
+          "translation": "the"
+        },
+        {
+          "word": "Welthandel",
+          "start": 184.4,
+          "end": 185.56,
+          "translation": "World trade"
+        },
+        {
+          "word": "zählen.",
+          "start": 185.56,
+          "end": 186.24,
+          "translation": "count."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "EU will neue Russland-Sanktionen auf den Weg bringen",
+      "words": [
+        {
+          "word": "EU",
+          "start": 187.24,
+          "end": 187.96,
+          "translation": "EU"
+        },
+        {
+          "word": "will",
+          "start": 187.96,
+          "end": 188.48,
+          "translation": "wants"
+        },
+        {
+          "word": "neue",
+          "start": 188.48,
+          "end": 189.0,
+          "translation": "new"
+        },
+        {
+          "word": "Russland-Sanktionen",
+          "start": 189.0,
+          "end": 190.92,
+          "translation": "Russia sanctions"
+        },
+        {
+          "word": "auf",
+          "start": 190.92,
+          "end": 191.46,
+          "translation": "on"
+        },
+        {
+          "word": "den",
+          "start": 191.46,
+          "end": 191.76,
+          "translation": "the"
+        },
+        {
+          "word": "Weg",
+          "start": 191.76,
+          "end": 192.14,
+          "translation": "Path"
+        },
+        {
+          "word": "bringen",
+          "start": 192.14,
+          "end": 192.7,
+          "translation": "bring"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die Außenminister der EU-Staaten wollen an diesem Montag in Brüssel ein neues Paket mit Sanktionen wegen des russischen Angriffskriegs gegen die Ukraine beschließen. Es sieht unter anderem vor, russische Mannschaften von Sportwettbewerben in der EU auszuschließen, was auch Konsequenzen für die Eishockey-Weltmeisterschaft im kommenden Jahr in Deutschland hätte. Russische Einzelsportler sollen hingegen weiter als neutrale Athleten bei Wettkämpfen in der EU antreten dürfen. Darüber hinaus sehen die Pläne vor, die Wirtschaftssanktionen gegen Russland erstmals um 36 Monate statt nur um sechs oder zwölf Monate zu verlängern. Das Sanktionspaket ist das mittlerweile 22. wegen des russischen Angriffskriegs.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 193.36,
+          "end": 193.68,
+          "translation": "The"
+        },
+        {
+          "word": "Außenminister",
+          "start": 193.68,
+          "end": 194.7,
+          "translation": "Foreign Minister"
+        },
+        {
+          "word": "der",
+          "start": 194.7,
+          "end": 195.36,
+          "translation": "the"
+        },
+        {
+          "word": "EU-Staaten",
+          "start": 195.36,
+          "end": 197.1,
+          "translation": "EU countries"
+        },
+        {
+          "word": "wollen",
+          "start": 197.1,
+          "end": 197.82,
+          "translation": "want"
+        },
+        {
+          "word": "an",
+          "start": 197.82,
+          "end": 198.34,
+          "translation": "on"
+        },
+        {
+          "word": "diesem",
+          "start": 198.34,
+          "end": 199.0,
+          "translation": "this"
+        },
+        {
+          "word": "Montag",
+          "start": 199.0,
+          "end": 199.96,
+          "translation": "Monday"
+        },
+        {
+          "word": "in",
+          "start": 199.96,
+          "end": 200.22,
+          "translation": "in"
+        },
+        {
+          "word": "Brüssel",
+          "start": 200.22,
+          "end": 200.84,
+          "translation": "Brussels"
+        },
+        {
+          "word": "ein",
+          "start": 200.84,
+          "end": 201.64,
+          "translation": "a"
+        },
+        {
+          "word": "neues",
+          "start": 201.64,
+          "end": 202.22,
+          "translation": "new"
+        },
+        {
+          "word": "Paket",
+          "start": 202.22,
+          "end": 203.26,
+          "translation": "Package"
+        },
+        {
+          "word": "mit",
+          "start": 203.26,
+          "end": 203.6,
+          "translation": "with"
+        },
+        {
+          "word": "Sanktionen",
+          "start": 203.6,
+          "end": 204.96,
+          "translation": "Sanctions"
+        },
+        {
+          "word": "wegen",
+          "start": 204.96,
+          "end": 205.94,
+          "translation": "because of"
+        },
+        {
+          "word": "des",
+          "start": 205.94,
+          "end": 206.36,
+          "translation": "of the"
+        },
+        {
+          "word": "russischen",
+          "start": 206.36,
+          "end": 207.18,
+          "translation": "russian"
+        },
+        {
+          "word": "Angriffskriegs",
+          "start": 207.18,
+          "end": 208.76,
+          "translation": "War of aggression"
+        },
+        {
+          "word": "gegen",
+          "start": 208.76,
+          "end": 209.22,
+          "translation": "vs."
+        },
+        {
+          "word": "die",
+          "start": 209.22,
+          "end": 209.54,
+          "translation": "the"
+        },
+        {
+          "word": "Ukraine",
+          "start": 209.54,
+          "end": 210.24,
+          "translation": "Ukraine"
+        },
+        {
+          "word": "beschließen.",
+          "start": 210.24,
+          "end": 211.64,
+          "translation": "decide."
+        },
+        {
+          "word": "Es",
+          "start": 212.38,
+          "end": 213.08,
+          "translation": "It"
+        },
+        {
+          "word": "sieht",
+          "start": 213.08,
+          "end": 213.46,
+          "translation": "sees"
+        },
+        {
+          "word": "unter",
+          "start": 213.46,
+          "end": 214.02,
+          "translation": "under"
+        },
+        {
+          "word": "anderem",
+          "start": 214.02,
+          "end": 214.78,
+          "translation": "other"
+        },
+        {
+          "word": "vor,",
+          "start": 214.78,
+          "end": 215.26,
+          "translation": "before,"
+        },
+        {
+          "word": "russische",
+          "start": 215.26,
+          "end": 216.72,
+          "translation": "Russian"
+        },
+        {
+          "word": "Mannschaften",
+          "start": 216.72,
+          "end": 218.0,
+          "translation": "Teams"
+        },
+        {
+          "word": "von",
+          "start": 218.0,
+          "end": 218.62,
+          "translation": "from"
+        },
+        {
+          "word": "Sportwettbewerben",
+          "start": 218.62,
+          "end": 220.54,
+          "translation": "Sports competitions"
+        },
+        {
+          "word": "in",
+          "start": 220.54,
+          "end": 221.26,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 221.26,
+          "end": 221.56,
+          "translation": "the"
+        },
+        {
+          "word": "EU",
+          "start": 221.56,
+          "end": 222.24,
+          "translation": "EU"
+        },
+        {
+          "word": "auszuschließen,",
+          "start": 222.24,
+          "end": 223.74,
+          "translation": "to rule out,"
+        },
+        {
+          "word": "was",
+          "start": 224.4,
+          "end": 224.8,
+          "translation": "what"
+        },
+        {
+          "word": "auch",
+          "start": 224.8,
+          "end": 225.56,
+          "translation": "also"
+        },
+        {
+          "word": "Konsequenzen",
+          "start": 225.56,
+          "end": 226.92,
+          "translation": "Consequences"
+        },
+        {
+          "word": "für",
+          "start": 226.92,
+          "end": 227.76,
+          "translation": "for"
+        },
+        {
+          "word": "die",
+          "start": 227.76,
+          "end": 228.1,
+          "translation": "the"
+        },
+        {
+          "word": "Eishockey-Weltmeisterschaft",
+          "start": 228.1,
+          "end": 230.7,
+          "translation": "Ice Hockey World Championship"
+        },
+        {
+          "word": "im",
+          "start": 230.7,
+          "end": 231.4,
+          "translation": "in the"
+        },
+        {
+          "word": "kommenden",
+          "start": 231.4,
+          "end": 232.08,
+          "translation": "coming"
+        },
+        {
+          "word": "Jahr",
+          "start": 232.08,
+          "end": 232.58,
+          "translation": "Year"
+        },
+        {
+          "word": "in",
+          "start": 232.58,
+          "end": 233.04,
+          "translation": "in"
+        },
+        {
+          "word": "Deutschland",
+          "start": 233.04,
+          "end": 233.64,
+          "translation": "Germany"
+        },
+        {
+          "word": "hätte.",
+          "start": 233.64,
+          "end": 234.4,
+          "translation": "would have."
+        },
+        {
+          "word": "Russische",
+          "start": 235.4,
+          "end": 236.26,
+          "translation": "Russian"
+        },
+        {
+          "word": "Einzelsportler",
+          "start": 236.26,
+          "end": 237.74,
+          "translation": "Individual athletes"
+        },
+        {
+          "word": "sollen",
+          "start": 237.74,
+          "end": 238.16,
+          "translation": "should"
+        },
+        {
+          "word": "hingegen",
+          "start": 238.16,
+          "end": 239.16,
+          "translation": "on the other hand"
+        },
+        {
+          "word": "weiter",
+          "start": 239.16,
+          "end": 239.88,
+          "translation": "more"
+        },
+        {
+          "word": "als",
+          "start": 239.88,
+          "end": 240.66,
+          "translation": "as"
+        },
+        {
+          "word": "neutrale",
+          "start": 240.66,
+          "end": 242.22,
+          "translation": "neutral"
+        },
+        {
+          "word": "Athleten",
+          "start": 242.22,
+          "end": 243.3,
+          "translation": "Athletes"
+        },
+        {
+          "word": "bei",
+          "start": 243.3,
+          "end": 243.94,
+          "translation": "with"
+        },
+        {
+          "word": "Wettkämpfen",
+          "start": 243.94,
+          "end": 244.84,
+          "translation": "Competitions"
+        },
+        {
+          "word": "in",
+          "start": 244.84,
+          "end": 245.28,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 245.28,
+          "end": 245.66,
+          "translation": "the"
+        },
+        {
+          "word": "EU",
+          "start": 245.66,
+          "end": 246.4,
+          "translation": "EU"
+        },
+        {
+          "word": "antreten",
+          "start": 246.4,
+          "end": 247.62,
+          "translation": "compete"
+        },
+        {
+          "word": "dürfen.",
+          "start": 247.62,
+          "end": 248.38,
+          "translation": "may."
+        },
+        {
+          "word": "Darüber",
+          "start": 249.38,
+          "end": 250.58,
+          "translation": "About this"
+        },
+        {
+          "word": "hinaus",
+          "start": 250.58,
+          "end": 251.5,
+          "translation": "beyond"
+        },
+        {
+          "word": "sehen",
+          "start": 251.5,
+          "end": 252.24,
+          "translation": "See"
+        },
+        {
+          "word": "die",
+          "start": 252.24,
+          "end": 252.6,
+          "translation": "the"
+        },
+        {
+          "word": "Pläne",
+          "start": 252.6,
+          "end": 253.2,
+          "translation": "Plans"
+        },
+        {
+          "word": "vor,",
+          "start": 253.2,
+          "end": 253.7,
+          "translation": "before,"
+        },
+        {
+          "word": "die",
+          "start": 254.2,
+          "end": 254.58,
+          "translation": "the"
+        },
+        {
+          "word": "Wirtschaftssanktionen",
+          "start": 254.58,
+          "end": 256.94,
+          "translation": "Economic sanctions"
+        },
+        {
+          "word": "gegen",
+          "start": 256.94,
+          "end": 257.74,
+          "translation": "vs."
+        },
+        {
+          "word": "Russland",
+          "start": 257.74,
+          "end": 258.66,
+          "translation": "Russia"
+        },
+        {
+          "word": "erstmals",
+          "start": 258.66,
+          "end": 259.86,
+          "translation": "for the first time"
+        },
+        {
+          "word": "um",
+          "start": 259.86,
+          "end": 260.64,
+          "translation": "to"
+        },
+        {
+          "word": "36",
+          "start": 260.64,
+          "end": 261.8,
+          "translation": "36"
+        },
+        {
+          "word": "Monate",
+          "start": 261.8,
+          "end": 262.7,
+          "translation": "months"
+        },
+        {
+          "word": "statt",
+          "start": 262.7,
+          "end": 263.88,
+          "translation": "instead of"
+        },
+        {
+          "word": "nur",
+          "start": 263.88,
+          "end": 264.46,
+          "translation": "only"
+        },
+        {
+          "word": "um",
+          "start": 264.46,
+          "end": 264.92,
+          "translation": "to"
+        },
+        {
+          "word": "sechs",
+          "start": 264.92,
+          "end": 265.44,
+          "translation": "six"
+        },
+        {
+          "word": "oder",
+          "start": 265.44,
+          "end": 266.1,
+          "translation": "or"
+        },
+        {
+          "word": "zwölf",
+          "start": 266.1,
+          "end": 266.68,
+          "translation": "twelve"
+        },
+        {
+          "word": "Monate",
+          "start": 266.68,
+          "end": 267.52,
+          "translation": "months"
+        },
+        {
+          "word": "zu",
+          "start": 267.52,
+          "end": 268.54,
+          "translation": "to"
+        },
+        {
+          "word": "verlängern.",
+          "start": 268.54,
+          "end": 269.62,
+          "translation": "extend."
+        },
+        {
+          "word": "Das",
+          "start": 270.04,
+          "end": 270.74,
+          "translation": "The"
+        },
+        {
+          "word": "Sanktionspaket",
+          "start": 270.74,
+          "end": 272.32,
+          "translation": "Sanctions package"
+        },
+        {
+          "word": "ist",
+          "start": 272.32,
+          "end": 272.9,
+          "translation": "is"
+        },
+        {
+          "word": "das",
+          "start": 272.9,
+          "end": 273.48,
+          "translation": "the"
+        },
+        {
+          "word": "mittlerweile",
+          "start": 273.48,
+          "end": 274.16,
+          "translation": "meanwhile"
+        },
+        {
+          "word": "22.",
+          "start": 274.16,
+          "end": 275.5,
+          "translation": "22."
+        },
+        {
+          "word": "wegen",
+          "start": 276.42,
+          "end": 277.1,
+          "translation": "because of"
+        },
+        {
+          "word": "des",
+          "start": 277.1,
+          "end": 277.5,
+          "translation": "of the"
+        },
+        {
+          "word": "russischen",
+          "start": 277.5,
+          "end": 278.36,
+          "translation": "russian"
+        },
+        {
+          "word": "Angriffskriegs.",
+          "start": 278.36,
+          "end": 279.9,
+          "translation": "War of aggression."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Australien gedenkt der Opfer des Terroranschlags vor einem Jahr",
+      "words": [
+        {
+          "word": "Australien",
+          "start": 280.9,
+          "end": 282.06,
+          "translation": "Australia"
+        },
+        {
+          "word": "gedenkt",
+          "start": 282.06,
+          "end": 282.9,
+          "translation": "commemorates"
+        },
+        {
+          "word": "der",
+          "start": 282.9,
+          "end": 283.2,
+          "translation": "the"
+        },
+        {
+          "word": "Opfer",
+          "start": 283.2,
+          "end": 283.84,
+          "translation": "Victim"
+        },
+        {
+          "word": "des",
+          "start": 283.84,
+          "end": 284.34,
+          "translation": "of the"
+        },
+        {
+          "word": "Terroranschlags",
+          "start": 284.34,
+          "end": 285.9,
+          "translation": "terrorist attack"
+        },
+        {
+          "word": "vor",
+          "start": 285.9,
+          "end": 286.38,
+          "translation": "before"
+        },
+        {
+          "word": "einem",
+          "start": 286.38,
+          "end": 287.04,
+          "translation": "one"
+        },
+        {
+          "word": "Jahr",
+          "start": 287.04,
+          "end": 287.58,
+          "translation": "Year"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Ein Jahr nach dem antisemitischen Terroranschlag am Bondi Beach in Sydney gedenkt Australien der Opfer. Bei Sonnenaufgang versammelten sich Rettungsschwimmer und Mitglieder der jüdischen Gemeinde zu einer ersten Gedenkveranstaltung an dem Strand. Dort hatten am 14. Dezember 2025 zwei Männer während eines jüdischen Chanukka-Fests 15 Menschen erschossen und zahlreiche verletzt. Einer der Täter wurde von Polizisten erschossen, der andere ist wegen Terrorismus-Vorwürfen und mehrfachen Mordes angeklagt. Am Abend sind alle Australier zu einer Schweigeminute aufgerufen.",
+      "words": [
+        {
+          "word": "Ein",
+          "start": 288.2,
+          "end": 288.58,
+          "translation": "A"
+        },
+        {
+          "word": "Jahr",
+          "start": 288.58,
+          "end": 289.02,
+          "translation": "Year"
+        },
+        {
+          "word": "nach",
+          "start": 289.02,
+          "end": 289.5,
+          "translation": "to"
+        },
+        {
+          "word": "dem",
+          "start": 289.5,
+          "end": 289.92,
+          "translation": "the"
+        },
+        {
+          "word": "antisemitischen",
+          "start": 289.92,
+          "end": 291.74,
+          "translation": "anti-Semitic"
+        },
+        {
+          "word": "Terroranschlag",
+          "start": 291.74,
+          "end": 293.12,
+          "translation": "Terrorist attack"
+        },
+        {
+          "word": "am",
+          "start": 293.12,
+          "end": 293.64,
+          "translation": "on"
+        },
+        {
+          "word": "Bondi",
+          "start": 293.64,
+          "end": 294.4,
+          "translation": "Bondi"
+        },
+        {
+          "word": "Beach",
+          "start": 294.4,
+          "end": 294.96,
+          "translation": "Beach"
+        },
+        {
+          "word": "in",
+          "start": 294.96,
+          "end": 295.24,
+          "translation": "in"
+        },
+        {
+          "word": "Sydney",
+          "start": 295.24,
+          "end": 295.9,
+          "translation": "Sydney"
+        },
+        {
+          "word": "gedenkt",
+          "start": 295.9,
+          "end": 297.4,
+          "translation": "commemorates"
+        },
+        {
+          "word": "Australien",
+          "start": 297.4,
+          "end": 298.54,
+          "translation": "Australia"
+        },
+        {
+          "word": "der",
+          "start": 298.54,
+          "end": 298.9,
+          "translation": "the"
+        },
+        {
+          "word": "Opfer.",
+          "start": 298.9,
+          "end": 299.64,
+          "translation": "Victim."
+        },
+        {
+          "word": "Bei",
+          "start": 300.12,
+          "end": 300.82,
+          "translation": "With"
+        },
+        {
+          "word": "Sonnenaufgang",
+          "start": 300.82,
+          "end": 302.14,
+          "translation": "Sunrise"
+        },
+        {
+          "word": "versammelten",
+          "start": 302.14,
+          "end": 303.42,
+          "translation": "gathered"
+        },
+        {
+          "word": "sich",
+          "start": 303.42,
+          "end": 303.94,
+          "translation": "itself"
+        },
+        {
+          "word": "Rettungsschwimmer",
+          "start": 303.94,
+          "end": 305.16,
+          "translation": "Lifeguard"
+        },
+        {
+          "word": "und",
+          "start": 305.16,
+          "end": 306.28,
+          "translation": "and"
+        },
+        {
+          "word": "Mitglieder",
+          "start": 306.28,
+          "end": 307.2,
+          "translation": "Members"
+        },
+        {
+          "word": "der",
+          "start": 307.2,
+          "end": 307.6,
+          "translation": "the"
+        },
+        {
+          "word": "jüdischen",
+          "start": 307.6,
+          "end": 308.4,
+          "translation": "Jewish"
+        },
+        {
+          "word": "Gemeinde",
+          "start": 308.4,
+          "end": 309.22,
+          "translation": "Municipality"
+        },
+        {
+          "word": "zu",
+          "start": 309.22,
+          "end": 310.14,
+          "translation": "to"
+        },
+        {
+          "word": "einer",
+          "start": 310.14,
+          "end": 310.62,
+          "translation": "one"
+        },
+        {
+          "word": "ersten",
+          "start": 310.62,
+          "end": 311.32,
+          "translation": "first"
+        },
+        {
+          "word": "Gedenkveranstaltung",
+          "start": 311.32,
+          "end": 313.46,
+          "translation": "Commemorative Event"
+        },
+        {
+          "word": "an",
+          "start": 313.46,
+          "end": 314.08,
+          "translation": "on"
+        },
+        {
+          "word": "dem",
+          "start": 314.08,
+          "end": 314.34,
+          "translation": "the"
+        },
+        {
+          "word": "Strand.",
+          "start": 314.34,
+          "end": 314.86,
+          "translation": "Beach."
+        },
+        {
+          "word": "Dort",
+          "start": 315.86,
+          "end": 316.56,
+          "translation": "There"
+        },
+        {
+          "word": "hatten",
+          "start": 316.56,
+          "end": 317.12,
+          "translation": "had"
+        },
+        {
+          "word": "am",
+          "start": 317.12,
+          "end": 317.56,
+          "translation": "on"
+        },
+        {
+          "word": "14.",
+          "start": 317.56,
+          "end": 318.28,
+          "translation": "14."
+        },
+        {
+          "word": "Dezember",
+          "start": 318.68,
+          "end": 319.48,
+          "translation": "December"
+        },
+        {
+          "word": "2025",
+          "start": 319.48,
+          "end": 321.66,
+          "translation": "2025"
+        },
+        {
+          "word": "zwei",
+          "start": 321.66,
+          "end": 323.38,
+          "translation": "two"
+        },
+        {
+          "word": "Männer",
+          "start": 323.38,
+          "end": 323.94,
+          "translation": "Men"
+        },
+        {
+          "word": "während",
+          "start": 323.94,
+          "end": 324.64,
+          "translation": "while"
+        },
+        {
+          "word": "eines",
+          "start": 324.64,
+          "end": 325.22,
+          "translation": "one"
+        },
+        {
+          "word": "jüdischen",
+          "start": 325.22,
+          "end": 326.18,
+          "translation": "Jewish"
+        },
+        {
+          "word": "Chanukka-Fests",
+          "start": 326.18,
+          "end": 328.3,
+          "translation": "Hanukkah Celebrations"
+        },
+        {
+          "word": "15",
+          "start": 328.3,
+          "end": 329.48,
+          "translation": "15"
+        },
+        {
+          "word": "Menschen",
+          "start": 329.48,
+          "end": 330.38,
+          "translation": "People"
+        },
+        {
+          "word": "erschossen",
+          "start": 330.38,
+          "end": 331.32,
+          "translation": "shot"
+        },
+        {
+          "word": "und",
+          "start": 331.32,
+          "end": 332.22,
+          "translation": "and"
+        },
+        {
+          "word": "zahlreiche",
+          "start": 332.22,
+          "end": 333.38,
+          "translation": "numerous"
+        },
+        {
+          "word": "verletzt.",
+          "start": 333.38,
+          "end": 334.24,
+          "translation": "injured."
+        },
+        {
+          "word": "Einer",
+          "start": 335.14,
+          "end": 335.84,
+          "translation": "One"
+        },
+        {
+          "word": "der",
+          "start": 335.84,
+          "end": 336.16,
+          "translation": "the"
+        },
+        {
+          "word": "Täter",
+          "start": 336.16,
+          "end": 336.72,
+          "translation": "Perpetrator"
+        },
+        {
+          "word": "wurde",
+          "start": 336.72,
+          "end": 337.52,
+          "translation": "was"
+        },
+        {
+          "word": "von",
+          "start": 337.52,
+          "end": 338.06,
+          "translation": "from"
+        },
+        {
+          "word": "Polizisten",
+          "start": 338.06,
+          "end": 339.18,
+          "translation": "Policemen"
+        },
+        {
+          "word": "erschossen,",
+          "start": 339.18,
+          "end": 340.06,
+          "translation": "shot,"
+        },
+        {
+          "word": "der",
+          "start": 341.02,
+          "end": 341.3,
+          "translation": "the"
+        },
+        {
+          "word": "andere",
+          "start": 341.3,
+          "end": 341.92,
+          "translation": "other"
+        },
+        {
+          "word": "ist",
+          "start": 341.92,
+          "end": 342.44,
+          "translation": "is"
+        },
+        {
+          "word": "wegen",
+          "start": 342.44,
+          "end": 342.94,
+          "translation": "because of"
+        },
+        {
+          "word": "Terrorismus-Vorwürfen",
+          "start": 342.94,
+          "end": 345.32,
+          "translation": "Allegations of terrorism"
+        },
+        {
+          "word": "und",
+          "start": 345.32,
+          "end": 346.32,
+          "translation": "and"
+        },
+        {
+          "word": "mehrfachen",
+          "start": 346.32,
+          "end": 347.54,
+          "translation": "multiple"
+        },
+        {
+          "word": "Mordes",
+          "start": 347.54,
+          "end": 348.16,
+          "translation": "Murder"
+        },
+        {
+          "word": "angeklagt.",
+          "start": 348.16,
+          "end": 349.26,
+          "translation": "accused."
+        },
+        {
+          "word": "Am",
+          "start": 350.02,
+          "end": 350.62,
+          "translation": "On"
+        },
+        {
+          "word": "Abend",
+          "start": 350.62,
+          "end": 351.2,
+          "translation": "Evening"
+        },
+        {
+          "word": "sind",
+          "start": 351.2,
+          "end": 351.92,
+          "translation": "are"
+        },
+        {
+          "word": "alle",
+          "start": 351.92,
+          "end": 352.52,
+          "translation": "all"
+        },
+        {
+          "word": "Australier",
+          "start": 352.52,
+          "end": 353.7,
+          "translation": "Australian"
+        },
+        {
+          "word": "zu",
+          "start": 353.7,
+          "end": 354.4,
+          "translation": "to"
+        },
+        {
+          "word": "einer",
+          "start": 354.4,
+          "end": 354.88,
+          "translation": "one"
+        },
+        {
+          "word": "Schweigeminute",
+          "start": 354.88,
+          "end": 356.38,
+          "translation": "Minute of silence"
+        },
+        {
+          "word": "aufgerufen.",
+          "start": 356.38,
+          "end": 357.58,
+          "translation": "called."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Mehr als 60 Tote bei Erdbeben in China",
+      "words": [
+        {
+          "word": "Mehr",
+          "start": 358.46,
+          "end": 359.12,
+          "translation": "More"
+        },
+        {
+          "word": "als",
+          "start": 359.12,
+          "end": 359.58,
+          "translation": "as"
+        },
+        {
+          "word": "60",
+          "start": 359.58,
+          "end": 360.16,
+          "translation": "60"
+        },
+        {
+          "word": "Tote",
+          "start": 360.16,
+          "end": 361.0,
+          "translation": "Dead"
+        },
+        {
+          "word": "bei",
+          "start": 361.0,
+          "end": 361.46,
+          "translation": "with"
+        },
+        {
+          "word": "Erdbeben",
+          "start": 361.46,
+          "end": 362.38,
+          "translation": "Earthquake"
+        },
+        {
+          "word": "in",
+          "start": 362.38,
+          "end": 362.82,
+          "translation": "in"
+        },
+        {
+          "word": "China",
+          "start": 362.82,
+          "end": 363.44,
+          "translation": "China"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die Zahl der Todesopfer nach einem Erdbeben im Nordwesten Chinas ist auf mindestens 61 gestiegen. Wie die staatliche Nachrichtenagentur Xinhua unter Berufung auf örtliche Behörden berichtete, kamen in der Provinz Gansu 59 Menschen ums Leben, in der benachbarten Region Ningxia zwei weitere. Mehr als 120 Menschen wurden verletzt. Schneefälle und vereiste Straßen erschweren die Rettungseinsätze. Das Beben hatte nach Angaben chinesischer Behörden eine Stärke von 5,8 und erschütterte die beiden Regionen am frühen Morgen. Häuser stürzten ein, Menschen wurden unter Trümmern eingeschlossen. In dem Gebiet kommt es immer wieder zu Erdbeben.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 364.1,
+          "end": 364.4,
+          "translation": "The"
+        },
+        {
+          "word": "Zahl",
+          "start": 364.4,
+          "end": 364.76,
+          "translation": "Number"
+        },
+        {
+          "word": "der",
+          "start": 364.76,
+          "end": 365.14,
+          "translation": "the"
+        },
+        {
+          "word": "Todesopfer",
+          "start": 365.14,
+          "end": 366.42,
+          "translation": "Fatalities"
+        },
+        {
+          "word": "nach",
+          "start": 366.42,
+          "end": 366.86,
+          "translation": "to"
+        },
+        {
+          "word": "einem",
+          "start": 366.86,
+          "end": 367.42,
+          "translation": "one"
+        },
+        {
+          "word": "Erdbeben",
+          "start": 367.42,
+          "end": 368.48,
+          "translation": "Earthquake"
+        },
+        {
+          "word": "im",
+          "start": 368.48,
+          "end": 368.88,
+          "translation": "in the"
+        },
+        {
+          "word": "Nordwesten",
+          "start": 368.88,
+          "end": 370.12,
+          "translation": "Northwest"
+        },
+        {
+          "word": "Chinas",
+          "start": 370.12,
+          "end": 371.14,
+          "translation": "China's"
+        },
+        {
+          "word": "ist",
+          "start": 371.14,
+          "end": 371.94,
+          "translation": "is"
+        },
+        {
+          "word": "auf",
+          "start": 371.94,
+          "end": 372.4,
+          "translation": "on"
+        },
+        {
+          "word": "mindestens",
+          "start": 372.4,
+          "end": 373.24,
+          "translation": "at least"
+        },
+        {
+          "word": "61",
+          "start": 373.24,
+          "end": 374.36,
+          "translation": "61"
+        },
+        {
+          "word": "gestiegen.",
+          "start": 374.36,
+          "end": 375.72,
+          "translation": "increased."
+        },
+        {
+          "word": "Wie",
+          "start": 376.42,
+          "end": 377.12,
+          "translation": "How"
+        },
+        {
+          "word": "die",
+          "start": 377.12,
+          "end": 377.4,
+          "translation": "the"
+        },
+        {
+          "word": "staatliche",
+          "start": 377.4,
+          "end": 378.3,
+          "translation": "state"
+        },
+        {
+          "word": "Nachrichtenagentur",
+          "start": 378.3,
+          "end": 380.34,
+          "translation": "News agency"
+        },
+        {
+          "word": "Xinhua",
+          "start": 380.34,
+          "end": 381.66,
+          "translation": "Xinhua"
+        },
+        {
+          "word": "unter",
+          "start": 381.66,
+          "end": 382.68,
+          "translation": "under"
+        },
+        {
+          "word": "Berufung",
+          "start": 382.68,
+          "end": 383.86,
+          "translation": "Appeal"
+        },
+        {
+          "word": "auf",
+          "start": 383.86,
+          "end": 384.22,
+          "translation": "on"
+        },
+        {
+          "word": "örtliche",
+          "start": 384.22,
+          "end": 385.0,
+          "translation": "local"
+        },
+        {
+          "word": "Behörden",
+          "start": 385.0,
+          "end": 385.9,
+          "translation": "Authorities"
+        },
+        {
+          "word": "berichtete,",
+          "start": 385.9,
+          "end": 386.94,
+          "translation": "reported,"
+        },
+        {
+          "word": "kamen",
+          "start": 387.64,
+          "end": 388.12,
+          "translation": "came"
+        },
+        {
+          "word": "in",
+          "start": 388.12,
+          "end": 388.34,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 388.34,
+          "end": 388.64,
+          "translation": "the"
+        },
+        {
+          "word": "Provinz",
+          "start": 388.64,
+          "end": 389.58,
+          "translation": "Province"
+        },
+        {
+          "word": "Gansu",
+          "start": 389.58,
+          "end": 390.48,
+          "translation": "Gansu"
+        },
+        {
+          "word": "59",
+          "start": 390.48,
+          "end": 391.62,
+          "translation": "59"
+        },
+        {
+          "word": "Menschen",
+          "start": 391.62,
+          "end": 392.74,
+          "translation": "People"
+        },
+        {
+          "word": "ums",
+          "start": 392.74,
+          "end": 393.4,
+          "translation": "around"
+        },
+        {
+          "word": "Leben,",
+          "start": 393.4,
+          "end": 393.74,
+          "translation": "Life,"
+        },
+        {
+          "word": "in",
+          "start": 394.06,
+          "end": 394.76,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 394.76,
+          "end": 395.04,
+          "translation": "the"
+        },
+        {
+          "word": "benachbarten",
+          "start": 395.04,
+          "end": 396.04,
+          "translation": "neighboring"
+        },
+        {
+          "word": "Region",
+          "start": 396.04,
+          "end": 396.74,
+          "translation": "Region"
+        },
+        {
+          "word": "Ningxia",
+          "start": 396.74,
+          "end": 398.12,
+          "translation": "Ningxia"
+        },
+        {
+          "word": "zwei",
+          "start": 398.12,
+          "end": 398.88,
+          "translation": "two"
+        },
+        {
+          "word": "weitere.",
+          "start": 398.88,
+          "end": 399.64,
+          "translation": "more."
+        },
+        {
+          "word": "Mehr",
+          "start": 399.64,
+          "end": 401.0,
+          "translation": "More"
+        },
+        {
+          "word": "als",
+          "start": 401.0,
+          "end": 401.56,
+          "translation": "as"
+        },
+        {
+          "word": "120",
+          "start": 401.56,
+          "end": 402.76,
+          "translation": "120"
+        },
+        {
+          "word": "Menschen",
+          "start": 402.76,
+          "end": 403.74,
+          "translation": "People"
+        },
+        {
+          "word": "wurden",
+          "start": 403.74,
+          "end": 404.36,
+          "translation": "were"
+        },
+        {
+          "word": "verletzt.",
+          "start": 404.36,
+          "end": 405.32,
+          "translation": "injured."
+        },
+        {
+          "word": "Schneefälle",
+          "start": 406.3,
+          "end": 407.34,
+          "translation": "Snowfalls"
+        },
+        {
+          "word": "und",
+          "start": 407.34,
+          "end": 407.96,
+          "translation": "and"
+        },
+        {
+          "word": "vereiste",
+          "start": 407.96,
+          "end": 408.94,
+          "translation": "iced"
+        },
+        {
+          "word": "Straßen",
+          "start": 408.94,
+          "end": 409.84,
+          "translation": "Roads"
+        },
+        {
+          "word": "erschweren",
+          "start": 409.84,
+          "end": 411.56,
+          "translation": "complicate"
+        },
+        {
+          "word": "die",
+          "start": 411.56,
+          "end": 411.8,
+          "translation": "the"
+        },
+        {
+          "word": "Rettungseinsätze.",
+          "start": 411.8,
+          "end": 413.48,
+          "translation": "Rescue operations."
+        },
+        {
+          "word": "Das",
+          "start": 414.08,
+          "end": 414.78,
+          "translation": "The"
+        },
+        {
+          "word": "Beben",
+          "start": 414.78,
+          "end": 415.38,
+          "translation": "Quake"
+        },
+        {
+          "word": "hatte",
+          "start": 415.38,
+          "end": 415.8,
+          "translation": "had"
+        },
+        {
+          "word": "nach",
+          "start": 415.8,
+          "end": 416.38,
+          "translation": "to"
+        },
+        {
+          "word": "Angaben",
+          "start": 416.38,
+          "end": 417.46,
+          "translation": "Details"
+        },
+        {
+          "word": "chinesischer",
+          "start": 417.46,
+          "end": 418.94,
+          "translation": "Chinese"
+        },
+        {
+          "word": "Behörden",
+          "start": 418.94,
+          "end": 419.9,
+          "translation": "Authorities"
+        },
+        {
+          "word": "eine",
+          "start": 419.9,
+          "end": 421.04,
+          "translation": "one"
+        },
+        {
+          "word": "Stärke",
+          "start": 421.04,
+          "end": 421.74,
+          "translation": "Strength"
+        },
+        {
+          "word": "von",
+          "start": 421.74,
+          "end": 422.22,
+          "translation": "from"
+        },
+        {
+          "word": "5,8",
+          "start": 422.22,
+          "end": 423.86,
+          "translation": "5,8"
+        },
+        {
+          "word": "und",
+          "start": 423.86,
+          "end": 424.88,
+          "translation": "and"
+        },
+        {
+          "word": "erschütterte",
+          "start": 424.88,
+          "end": 425.98,
+          "translation": "shaken"
+        },
+        {
+          "word": "die",
+          "start": 425.98,
+          "end": 426.32,
+          "translation": "the"
+        },
+        {
+          "word": "beiden",
+          "start": 426.32,
+          "end": 426.9,
+          "translation": "both"
+        },
+        {
+          "word": "Regionen",
+          "start": 426.9,
+          "end": 427.86,
+          "translation": "Regions"
+        },
+        {
+          "word": "am",
+          "start": 427.86,
+          "end": 428.6,
+          "translation": "on"
+        },
+        {
+          "word": "frühen",
+          "start": 428.6,
+          "end": 429.46,
+          "translation": "early"
+        },
+        {
+          "word": "Morgen.",
+          "start": 429.46,
+          "end": 429.92,
+          "translation": "Good morning."
+        },
+        {
+          "word": "Häuser",
+          "start": 430.92,
+          "end": 431.58,
+          "translation": "Houses"
+        },
+        {
+          "word": "stürzten",
+          "start": 431.58,
+          "end": 432.4,
+          "translation": "fell"
+        },
+        {
+          "word": "ein,",
+          "start": 432.4,
+          "end": 432.78,
+          "translation": "in,"
+        },
+        {
+          "word": "Menschen",
+          "start": 433.36,
+          "end": 433.9,
+          "translation": "People"
+        },
+        {
+          "word": "wurden",
+          "start": 433.9,
+          "end": 434.48,
+          "translation": "were"
+        },
+        {
+          "word": "unter",
+          "start": 434.48,
+          "end": 435.18,
+          "translation": "under"
+        },
+        {
+          "word": "Trümmern",
+          "start": 435.18,
+          "end": 435.82,
+          "translation": "Debris"
+        },
+        {
+          "word": "eingeschlossen.",
+          "start": 435.82,
+          "end": 437.08,
+          "translation": "included."
+        },
+        {
+          "word": "In",
+          "start": 437.88,
+          "end": 438.28,
+          "translation": "In"
+        },
+        {
+          "word": "dem",
+          "start": 438.28,
+          "end": 438.5,
+          "translation": "the"
+        },
+        {
+          "word": "Gebiet",
+          "start": 438.5,
+          "end": 439.2,
+          "translation": "Area"
+        },
+        {
+          "word": "kommt",
+          "start": 439.2,
+          "end": 439.48,
+          "translation": "comes"
+        },
+        {
+          "word": "es",
+          "start": 439.48,
+          "end": 439.98,
+          "translation": "it"
+        },
+        {
+          "word": "immer",
+          "start": 439.98,
+          "end": 440.34,
+          "translation": "always"
+        },
+        {
+          "word": "wieder",
+          "start": 440.34,
+          "end": 440.88,
+          "translation": "again"
+        },
+        {
+          "word": "zu",
+          "start": 440.88,
+          "end": 441.42,
+          "translation": "to"
+        },
+        {
+          "word": "Erdbeben.",
+          "start": 441.42,
+          "end": 442.34,
+          "translation": "Earthquake."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "EZB präsentiert neue Euro-Scheine",
+      "words": [
+        {
+          "word": "EZB",
+          "start": 443.34,
+          "end": 444.78,
+          "translation": "ECB"
+        },
+        {
+          "word": "präsentiert",
+          "start": 444.78,
+          "end": 446.06,
+          "translation": "presents"
+        },
+        {
+          "word": "neue",
+          "start": 446.06,
+          "end": 446.62,
+          "translation": "new"
+        },
+        {
+          "word": "Euro-Scheine",
+          "start": 446.62,
+          "end": 448.14,
+          "translation": "Euro bills"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die Präsidentin der Europäischen Zentralbank, Christine Lagarde, will an diesem Montag in Frankfurt am Main das Design der neuen Euro-Banknoten vorstellen. Über die grafische Gestaltung konnten die Bürger der Eurozone in einer Online-Umfrage im Sommer abstimmen. Auf den neuen Scheinen werden entweder berühmte europäische Persönlichkeiten zu sehen sein oder Vögel und Flüsse. Mit der Neugestaltung sollen die Banknoten moderne Sicherheitsmerkmale bekommen, die Fälschungen erschweren. Auch die ökologische Nachhaltigkeit bei der Herstellung soll sich verbessern. Die neuen Scheine sollen Anfang der 2030er-Jahre in Umlauf gebracht werden.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 448.7,
+          "end": 448.98,
+          "translation": "The"
+        },
+        {
+          "word": "Präsidentin",
+          "start": 448.98,
+          "end": 450.14,
+          "translation": "President"
+        },
+        {
+          "word": "der",
+          "start": 450.14,
+          "end": 450.42,
+          "translation": "the"
+        },
+        {
+          "word": "Europäischen",
+          "start": 450.42,
+          "end": 451.68,
+          "translation": "European"
+        },
+        {
+          "word": "Zentralbank,",
+          "start": 451.68,
+          "end": 452.9,
+          "translation": "Central Bank,"
+        },
+        {
+          "word": "Christine",
+          "start": 453.4,
+          "end": 454.02,
+          "translation": "Christine"
+        },
+        {
+          "word": "Lagarde,",
+          "start": 454.02,
+          "end": 454.66,
+          "translation": "Lagarde,"
+        },
+        {
+          "word": "will",
+          "start": 455.5,
+          "end": 455.6,
+          "translation": "wants"
+        },
+        {
+          "word": "an",
+          "start": 455.6,
+          "end": 455.98,
+          "translation": "on"
+        },
+        {
+          "word": "diesem",
+          "start": 455.98,
+          "end": 456.52,
+          "translation": "this"
+        },
+        {
+          "word": "Montag",
+          "start": 456.52,
+          "end": 457.48,
+          "translation": "Monday"
+        },
+        {
+          "word": "in",
+          "start": 457.48,
+          "end": 457.78,
+          "translation": "in"
+        },
+        {
+          "word": "Frankfurt",
+          "start": 457.78,
+          "end": 458.52,
+          "translation": "Frankfurt"
+        },
+        {
+          "word": "am",
+          "start": 458.52,
+          "end": 458.94,
+          "translation": "on"
+        },
+        {
+          "word": "Main",
+          "start": 458.94,
+          "end": 459.32,
+          "translation": "Main"
+        },
+        {
+          "word": "das",
+          "start": 459.32,
+          "end": 460.16,
+          "translation": "the"
+        },
+        {
+          "word": "Design",
+          "start": 460.16,
+          "end": 460.92,
+          "translation": "Design"
+        },
+        {
+          "word": "der",
+          "start": 460.92,
+          "end": 461.4,
+          "translation": "the"
+        },
+        {
+          "word": "neuen",
+          "start": 461.4,
+          "end": 461.86,
+          "translation": "new"
+        },
+        {
+          "word": "Euro-Banknoten",
+          "start": 461.86,
+          "end": 463.78,
+          "translation": "Euro banknotes"
+        },
+        {
+          "word": "vorstellen.",
+          "start": 463.78,
+          "end": 464.58,
+          "translation": "introduce."
+        },
+        {
+          "word": "Über",
+          "start": 465.36,
+          "end": 466.06,
+          "translation": "About"
+        },
+        {
+          "word": "die",
+          "start": 466.06,
+          "end": 466.44,
+          "translation": "the"
+        },
+        {
+          "word": "grafische",
+          "start": 466.44,
+          "end": 467.38,
+          "translation": "graphical"
+        },
+        {
+          "word": "Gestaltung",
+          "start": 467.38,
+          "end": 468.22,
+          "translation": "Design"
+        },
+        {
+          "word": "konnten",
+          "start": 468.22,
+          "end": 468.98,
+          "translation": "could"
+        },
+        {
+          "word": "die",
+          "start": 468.98,
+          "end": 469.52,
+          "translation": "the"
+        },
+        {
+          "word": "Bürger",
+          "start": 469.52,
+          "end": 470.02,
+          "translation": "Citizens"
+        },
+        {
+          "word": "der",
+          "start": 470.02,
+          "end": 470.54,
+          "translation": "the"
+        },
+        {
+          "word": "Eurozone",
+          "start": 470.54,
+          "end": 471.74,
+          "translation": "Eurozone"
+        },
+        {
+          "word": "in",
+          "start": 471.74,
+          "end": 472.56,
+          "translation": "in"
+        },
+        {
+          "word": "einer",
+          "start": 472.56,
+          "end": 473.12,
+          "translation": "one"
+        },
+        {
+          "word": "Online-Umfrage",
+          "start": 473.12,
+          "end": 474.62,
+          "translation": "Online Survey"
+        },
+        {
+          "word": "im",
+          "start": 474.62,
+          "end": 475.34,
+          "translation": "in the"
+        },
+        {
+          "word": "Sommer",
+          "start": 475.34,
+          "end": 475.84,
+          "translation": "Summer"
+        },
+        {
+          "word": "abstimmen.",
+          "start": 475.84,
+          "end": 476.84,
+          "translation": "vote."
+        },
+        {
+          "word": "Auf",
+          "start": 477.68,
+          "end": 478.02,
+          "translation": "On"
+        },
+        {
+          "word": "den",
+          "start": 478.02,
+          "end": 478.3,
+          "translation": "the"
+        },
+        {
+          "word": "neuen",
+          "start": 478.3,
+          "end": 478.82,
+          "translation": "new"
+        },
+        {
+          "word": "Scheinen",
+          "start": 478.82,
+          "end": 479.58,
+          "translation": "Seems"
+        },
+        {
+          "word": "werden",
+          "start": 479.58,
+          "end": 480.06,
+          "translation": "become"
+        },
+        {
+          "word": "entweder",
+          "start": 480.06,
+          "end": 481.14,
+          "translation": "either"
+        },
+        {
+          "word": "berühmte",
+          "start": 481.14,
+          "end": 482.22,
+          "translation": "famous"
+        },
+        {
+          "word": "europäische",
+          "start": 482.22,
+          "end": 483.62,
+          "translation": "european"
+        },
+        {
+          "word": "Persönlichkeiten",
+          "start": 483.62,
+          "end": 485.02,
+          "translation": "Personalities"
+        },
+        {
+          "word": "zu",
+          "start": 485.02,
+          "end": 485.44,
+          "translation": "to"
+        },
+        {
+          "word": "sehen",
+          "start": 485.44,
+          "end": 485.82,
+          "translation": "See"
+        },
+        {
+          "word": "sein",
+          "start": 485.82,
+          "end": 486.36,
+          "translation": "be"
+        },
+        {
+          "word": "oder",
+          "start": 486.36,
+          "end": 487.34,
+          "translation": "or"
+        },
+        {
+          "word": "Vögel",
+          "start": 487.34,
+          "end": 488.16,
+          "translation": "Birds"
+        },
+        {
+          "word": "und",
+          "start": 488.16,
+          "end": 488.76,
+          "translation": "and"
+        },
+        {
+          "word": "Flüsse.",
+          "start": 488.76,
+          "end": 489.38,
+          "translation": "Rivers."
+        },
+        {
+          "word": "Mit",
+          "start": 489.96,
+          "end": 490.66,
+          "translation": "With"
+        },
+        {
+          "word": "der",
+          "start": 490.66,
+          "end": 491.0,
+          "translation": "the"
+        },
+        {
+          "word": "Neugestaltung",
+          "start": 491.0,
+          "end": 492.18,
+          "translation": "Redesign"
+        },
+        {
+          "word": "sollen",
+          "start": 492.18,
+          "end": 492.98,
+          "translation": "should"
+        },
+        {
+          "word": "die",
+          "start": 492.98,
+          "end": 493.38,
+          "translation": "the"
+        },
+        {
+          "word": "Banknoten",
+          "start": 493.38,
+          "end": 494.5,
+          "translation": "Banknotes"
+        },
+        {
+          "word": "moderne",
+          "start": 494.5,
+          "end": 495.6,
+          "translation": "modern"
+        },
+        {
+          "word": "Sicherheitsmerkmale",
+          "start": 495.6,
+          "end": 497.48,
+          "translation": "Security Features"
+        },
+        {
+          "word": "bekommen,",
+          "start": 497.48,
+          "end": 498.08,
+          "translation": "get,"
+        },
+        {
+          "word": "die",
+          "start": 498.78,
+          "end": 499.08,
+          "translation": "the"
+        },
+        {
+          "word": "Fälschungen",
+          "start": 499.08,
+          "end": 500.0,
+          "translation": "Forgeries"
+        },
+        {
+          "word": "erschweren.",
+          "start": 500.0,
+          "end": 501.14,
+          "translation": "complicate."
+        },
+        {
+          "word": "Auch",
+          "start": 502.02,
+          "end": 502.4,
+          "translation": "Also"
+        },
+        {
+          "word": "die",
+          "start": 502.4,
+          "end": 502.8,
+          "translation": "the"
+        },
+        {
+          "word": "ökologische",
+          "start": 502.8,
+          "end": 504.08,
+          "translation": "ecological"
+        },
+        {
+          "word": "Nachhaltigkeit",
+          "start": 504.08,
+          "end": 505.48,
+          "translation": "Sustainability"
+        },
+        {
+          "word": "bei",
+          "start": 505.48,
+          "end": 506.1,
+          "translation": "with"
+        },
+        {
+          "word": "der",
+          "start": 506.1,
+          "end": 506.4,
+          "translation": "the"
+        },
+        {
+          "word": "Herstellung",
+          "start": 506.4,
+          "end": 507.2,
+          "translation": "Manufacture"
+        },
+        {
+          "word": "soll",
+          "start": 507.2,
+          "end": 508.04,
+          "translation": "should"
+        },
+        {
+          "word": "sich",
+          "start": 508.04,
+          "end": 508.5,
+          "translation": "itself"
+        },
+        {
+          "word": "verbessern.",
+          "start": 508.5,
+          "end": 509.42,
+          "translation": "improve."
+        },
+        {
+          "word": "Die",
+          "start": 510.1,
+          "end": 510.32,
+          "translation": "The"
+        },
+        {
+          "word": "neuen",
+          "start": 510.32,
+          "end": 510.82,
+          "translation": "new"
+        },
+        {
+          "word": "Scheine",
+          "start": 510.82,
+          "end": 511.5,
+          "translation": "Bills"
+        },
+        {
+          "word": "sollen",
+          "start": 511.5,
+          "end": 512.24,
+          "translation": "should"
+        },
+        {
+          "word": "Anfang",
+          "start": 512.24,
+          "end": 513.0,
+          "translation": "Beginning"
+        },
+        {
+          "word": "der",
+          "start": 513.0,
+          "end": 513.46,
+          "translation": "the"
+        },
+        {
+          "word": "2030er-Jahre",
+          "start": 513.46,
+          "end": 516.2,
+          "translation": "2030s"
+        },
+        {
+          "word": "in",
+          "start": 516.2,
+          "end": 516.88,
+          "translation": "in"
+        },
+        {
+          "word": "Umlauf",
+          "start": 516.88,
+          "end": 517.52,
+          "translation": "Circulation"
+        },
+        {
+          "word": "gebracht",
+          "start": 517.52,
+          "end": 518.1,
+          "translation": "brought"
+        },
+        {
+          "word": "werden.",
+          "start": 518.1,
+          "end": 518.8,
+          "translation": "become."
+        }
+      ]
+    }
+  ]
+}
