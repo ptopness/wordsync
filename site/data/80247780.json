@@ -1,0 +1,3580 @@
+{
+  "id": 80247780,
+  "title": "17.12.2026 – Langsam Gesprochene Nachrichten",
+  "date": "2026-12-17",
+  "audioUrl": "https://radiodownloaddw-a.akamaihd.net/Events/dwelle/dira/mp3/deutschkurse/langsamenachrichten/3C8374AE_2.mp3",
+  "duration": 489,
+  "imageUrl": "https://static.dw.com/image/80189404_303.jpg",
+  "paragraphs": [
+    {
+      "isHeadline": true,
+      "text": "US-Bundesstaaten klagen gegen große KI-Labore",
+      "words": [
+        {
+          "word": "US-Bundesstaaten",
+          "start": 0.0,
+          "end": 19.8,
+          "translation": "US states"
+        },
+        {
+          "word": "klagen",
+          "start": 19.8,
+          "end": 20.44,
+          "translation": "sue"
+        },
+        {
+          "word": "gegen",
+          "start": 20.44,
+          "end": 20.98,
+          "translation": "vs."
+        },
+        {
+          "word": "große",
+          "start": 20.98,
+          "end": 21.8,
+          "translation": "large"
+        },
+        {
+          "word": "KI-Labore",
+          "start": 21.8,
+          "end": 23.52,
+          "translation": "AI Labs"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Nach eigenständigen Hacker-Angriffen durch Künstliche Intelligenz (KI) ziehen vier Bundesstaaten in den USA vor Gericht. Sie wollen stärkere Sicherheitsvorkehrungen bei fortgeschrittenen KI-Modellen durchsetzen. Die Klage richtet sich gegen die KI-Schwergewichte OpenAI und Anthropic, die Tech-Riesen Google und Meta, Elon Musks Weltraum- und KI-Firma SpaceX sowie mehrere chinesische Unternehmen. In der Klageschrift werfen die US-Bundesstaaten den Entwicklerfirmen unter anderem vor, sie hätten ohne ausreichenden Schutz der Öffentlichkeit gefährliche KI geschaffen. Die Unternehmen spielten „russisches Roulette“ mit den Leben von Menschen, kritisieren die Staaten New Mexico, Rhode Island, Kentucky und New Hampshire.",
+      "words": [
+        {
+          "word": "Nach",
+          "start": 23.52,
+          "end": 24.32,
+          "translation": "After"
+        },
+        {
+          "word": "eigenständigen",
+          "start": 24.32,
+          "end": 25.58,
+          "translation": "independent"
+        },
+        {
+          "word": "Hacker-Angriffen",
+          "start": 25.58,
+          "end": 27.02,
+          "translation": "Hacker attacks"
+        },
+        {
+          "word": "durch",
+          "start": 27.02,
+          "end": 27.3,
+          "translation": "through"
+        },
+        {
+          "word": "Künstliche",
+          "start": 27.3,
+          "end": 28.14,
+          "translation": "Artificial"
+        },
+        {
+          "word": "Intelligenz",
+          "start": 28.14,
+          "end": 29.22,
+          "translation": "Intelligence"
+        },
+        {
+          "word": "(KI)",
+          "start": 29.22,
+          "end": 29.88,
+          "translation": "(AI)"
+        },
+        {
+          "word": "ziehen",
+          "start": 30.23,
+          "end": 30.88,
+          "translation": "draw"
+        },
+        {
+          "word": "vier",
+          "start": 30.88,
+          "end": 31.36,
+          "translation": "four"
+        },
+        {
+          "word": "Bundesstaaten",
+          "start": 31.36,
+          "end": 32.58,
+          "translation": "Federal states"
+        },
+        {
+          "word": "in",
+          "start": 32.58,
+          "end": 32.86,
+          "translation": "in"
+        },
+        {
+          "word": "den",
+          "start": 32.86,
+          "end": 33.12,
+          "translation": "the"
+        },
+        {
+          "word": "USA",
+          "start": 33.12,
+          "end": 33.8,
+          "translation": "USA"
+        },
+        {
+          "word": "vor",
+          "start": 33.8,
+          "end": 34.3,
+          "translation": "before"
+        },
+        {
+          "word": "Gericht.",
+          "start": 34.3,
+          "end": 34.94,
+          "translation": "Court."
+        },
+        {
+          "word": "Sie",
+          "start": 35.52,
+          "end": 35.84,
+          "translation": "You"
+        },
+        {
+          "word": "wollen",
+          "start": 35.84,
+          "end": 36.12,
+          "translation": "want"
+        },
+        {
+          "word": "stärkere",
+          "start": 36.12,
+          "end": 37.08,
+          "translation": "stronger"
+        },
+        {
+          "word": "Sicherheitsvorkehrungen",
+          "start": 37.08,
+          "end": 38.9,
+          "translation": "Safety precautions"
+        },
+        {
+          "word": "bei",
+          "start": 38.9,
+          "end": 39.24,
+          "translation": "with"
+        },
+        {
+          "word": "fortgeschrittenen",
+          "start": 39.24,
+          "end": 40.56,
+          "translation": "advanced"
+        },
+        {
+          "word": "KI-Modellen",
+          "start": 40.56,
+          "end": 41.6,
+          "translation": "AI models"
+        },
+        {
+          "word": "durchsetzen.",
+          "start": 41.6,
+          "end": 42.6,
+          "translation": "enforce."
+        },
+        {
+          "word": "Die",
+          "start": 43.3,
+          "end": 43.6,
+          "translation": "The"
+        },
+        {
+          "word": "Klage",
+          "start": 43.6,
+          "end": 44.08,
+          "translation": "Lawsuit"
+        },
+        {
+          "word": "richtet",
+          "start": 44.08,
+          "end": 44.7,
+          "translation": "directed"
+        },
+        {
+          "word": "sich",
+          "start": 44.7,
+          "end": 44.94,
+          "translation": "itself"
+        },
+        {
+          "word": "gegen",
+          "start": 44.94,
+          "end": 45.42,
+          "translation": "vs."
+        },
+        {
+          "word": "die",
+          "start": 45.42,
+          "end": 45.72,
+          "translation": "the"
+        },
+        {
+          "word": "KI-Schwergewichte",
+          "start": 45.72,
+          "end": 47.52,
+          "translation": "AI Heavyweights"
+        },
+        {
+          "word": "OpenAI",
+          "start": 47.52,
+          "end": 48.98,
+          "translation": "OpenAI"
+        },
+        {
+          "word": "und",
+          "start": 48.98,
+          "end": 49.96,
+          "translation": "and"
+        },
+        {
+          "word": "Anthropic,",
+          "start": 49.96,
+          "end": 50.94,
+          "translation": "Anthropic,"
+        },
+        {
+          "word": "die",
+          "start": 50.94,
+          "end": 51.6,
+          "translation": "the"
+        },
+        {
+          "word": "Tech-Riesen",
+          "start": 51.6,
+          "end": 52.54,
+          "translation": "Tech Giants"
+        },
+        {
+          "word": "Google",
+          "start": 52.54,
+          "end": 53.08,
+          "translation": "Google"
+        },
+        {
+          "word": "und",
+          "start": 53.08,
+          "end": 53.78,
+          "translation": "and"
+        },
+        {
+          "word": "Meta,",
+          "start": 53.78,
+          "end": 54.38,
+          "translation": "Meta,"
+        },
+        {
+          "word": "Elon",
+          "start": 55.04,
+          "end": 55.44,
+          "translation": "Elon"
+        },
+        {
+          "word": "Musks",
+          "start": 55.44,
+          "end": 56.56,
+          "translation": "Musk's"
+        },
+        {
+          "word": "Weltraum-",
+          "start": 56.56,
+          "end": 57.06,
+          "translation": "Space-"
+        },
+        {
+          "word": "und",
+          "start": 57.06,
+          "end": 57.58,
+          "translation": "and"
+        },
+        {
+          "word": "KI-Firma",
+          "start": 57.58,
+          "end": 59.09,
+          "translation": "AI company"
+        },
+        {
+          "word": "SpaceX",
+          "start": 59.09,
+          "end": 60.6,
+          "translation": "SpaceX"
+        },
+        {
+          "word": "sowie",
+          "start": 60.6,
+          "end": 60.84,
+          "translation": "and"
+        },
+        {
+          "word": "mehrere",
+          "start": 60.84,
+          "end": 61.5,
+          "translation": "several"
+        },
+        {
+          "word": "chinesische",
+          "start": 61.5,
+          "end": 62.7,
+          "translation": "Chinese"
+        },
+        {
+          "word": "Unternehmen.",
+          "start": 62.7,
+          "end": 63.32,
+          "translation": "Company."
+        },
+        {
+          "word": "In",
+          "start": 64.02,
+          "end": 64.38,
+          "translation": "In"
+        },
+        {
+          "word": "der",
+          "start": 64.38,
+          "end": 64.6,
+          "translation": "the"
+        },
+        {
+          "word": "Klageschrift",
+          "start": 64.6,
+          "end": 65.62,
+          "translation": "Statement of claim"
+        },
+        {
+          "word": "werfen",
+          "start": 65.62,
+          "end": 66.24,
+          "translation": "throw"
+        },
+        {
+          "word": "die",
+          "start": 66.24,
+          "end": 66.5,
+          "translation": "the"
+        },
+        {
+          "word": "US-Bundesstaaten",
+          "start": 66.5,
+          "end": 68.34,
+          "translation": "US states"
+        },
+        {
+          "word": "den",
+          "start": 68.34,
+          "end": 68.66,
+          "translation": "the"
+        },
+        {
+          "word": "Entwicklerfirmen",
+          "start": 68.66,
+          "end": 69.96,
+          "translation": "Software Development Companies"
+        },
+        {
+          "word": "unter",
+          "start": 69.96,
+          "end": 70.42,
+          "translation": "under"
+        },
+        {
+          "word": "anderem",
+          "start": 70.42,
+          "end": 71.14,
+          "translation": "other"
+        },
+        {
+          "word": "vor,",
+          "start": 71.14,
+          "end": 71.68,
+          "translation": "before,"
+        },
+        {
+          "word": "sie",
+          "start": 72.16,
+          "end": 72.6,
+          "translation": "them"
+        },
+        {
+          "word": "hätten",
+          "start": 72.6,
+          "end": 72.96,
+          "translation": "would have"
+        },
+        {
+          "word": "ohne",
+          "start": 72.96,
+          "end": 73.48,
+          "translation": "without"
+        },
+        {
+          "word": "ausreichenden",
+          "start": 73.48,
+          "end": 74.76,
+          "translation": "sufficient"
+        },
+        {
+          "word": "Schutz",
+          "start": 74.76,
+          "end": 75.14,
+          "translation": "Protection"
+        },
+        {
+          "word": "der",
+          "start": 75.14,
+          "end": 75.62,
+          "translation": "the"
+        },
+        {
+          "word": "Öffentlichkeit",
+          "start": 75.62,
+          "end": 76.94,
+          "translation": "The public"
+        },
+        {
+          "word": "gefährliche",
+          "start": 76.94,
+          "end": 78.28,
+          "translation": "dangerous"
+        },
+        {
+          "word": "KI",
+          "start": 78.28,
+          "end": 78.88,
+          "translation": "AI"
+        },
+        {
+          "word": "geschaffen.",
+          "start": 78.88,
+          "end": 79.64,
+          "translation": "created."
+        },
+        {
+          "word": "Die",
+          "start": 79.64,
+          "end": 80.62,
+          "translation": "The"
+        },
+        {
+          "word": "Unternehmen",
+          "start": 80.62,
+          "end": 81.34,
+          "translation": "The company"
+        },
+        {
+          "word": "spielten",
+          "start": 81.34,
+          "end": 82.36,
+          "translation": "played"
+        },
+        {
+          "word": "„russisches",
+          "start": 82.36,
+          "end": 83.52,
+          "translation": "\"Russian"
+        },
+        {
+          "word": "Roulette“",
+          "start": 83.52,
+          "end": 84.04,
+          "translation": "\"Roulette\""
+        },
+        {
+          "word": "mit",
+          "start": 84.04,
+          "end": 84.7,
+          "translation": "with"
+        },
+        {
+          "word": "den",
+          "start": 84.7,
+          "end": 84.98,
+          "translation": "the"
+        },
+        {
+          "word": "Leben",
+          "start": 84.98,
+          "end": 85.36,
+          "translation": "Life"
+        },
+        {
+          "word": "von",
+          "start": 85.36,
+          "end": 85.82,
+          "translation": "from"
+        },
+        {
+          "word": "Menschen,",
+          "start": 85.82,
+          "end": 86.44,
+          "translation": "People,"
+        },
+        {
+          "word": "kritisieren",
+          "start": 86.98,
+          "end": 87.7,
+          "translation": "criticize"
+        },
+        {
+          "word": "die",
+          "start": 87.7,
+          "end": 88.0,
+          "translation": "the"
+        },
+        {
+          "word": "Staaten",
+          "start": 88.0,
+          "end": 88.68,
+          "translation": "States"
+        },
+        {
+          "word": "New",
+          "start": 88.68,
+          "end": 89.12,
+          "translation": "New"
+        },
+        {
+          "word": "Mexico,",
+          "start": 89.12,
+          "end": 89.8,
+          "translation": "Mexico,"
+        },
+        {
+          "word": "Rhode",
+          "start": 89.8,
+          "end": 90.72,
+          "translation": "Rhode"
+        },
+        {
+          "word": "Island,",
+          "start": 90.72,
+          "end": 91.3,
+          "translation": "Iceland,"
+        },
+        {
+          "word": "Kentucky",
+          "start": 91.94,
+          "end": 92.32,
+          "translation": "Kentucky"
+        },
+        {
+          "word": "und",
+          "start": 92.32,
+          "end": 93.46,
+          "translation": "and"
+        },
+        {
+          "word": "New",
+          "start": 93.46,
+          "end": 93.82,
+          "translation": "New"
+        },
+        {
+          "word": "Hampshire.",
+          "start": 93.82,
+          "end": 94.34,
+          "translation": "Hampshire."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Dänemark sieht wachsende Bedrohung durch Russland in der Ostsee",
+      "words": [
+        {
+          "word": "Dänemark",
+          "start": 94.34,
+          "end": 98.58,
+          "translation": "Denmark"
+        },
+        {
+          "word": "sieht",
+          "start": 98.58,
+          "end": 99.2,
+          "translation": "sees"
+        },
+        {
+          "word": "wachsende",
+          "start": 99.2,
+          "end": 99.94,
+          "translation": "growing"
+        },
+        {
+          "word": "Bedrohung",
+          "start": 99.94,
+          "end": 100.86,
+          "translation": "Threat"
+        },
+        {
+          "word": "durch",
+          "start": 100.86,
+          "end": 101.24,
+          "translation": "through"
+        },
+        {
+          "word": "Russland",
+          "start": 101.24,
+          "end": 102.02,
+          "translation": "Russia"
+        },
+        {
+          "word": "in",
+          "start": 102.02,
+          "end": 102.34,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 102.34,
+          "end": 102.64,
+          "translation": "the"
+        },
+        {
+          "word": "Ostsee",
+          "start": 102.64,
+          "end": 103.46,
+          "translation": "Baltic Sea"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der dänische Militärnachrichtendienst warnt vor der wachsenden Gefahr einer militärischen Eskalation zwischen Russland und der NATO im Ostseeraum. In der jährlichen Bedrohungsbewertung des Geheimdienstes heißt es, in keiner anderen Region sei das Risiko eines russischen Militäreinsatzes gegen die NATO so hoch. Auch die Gefahr, dass Dänemark direkt in einen Krieg mit Russland hineingezogen werde, sei dort am größten. Weiter schreibt der Dienst, trotz der Belastungen durch den Krieg gegen die Ukraine baue Russland neue Kasernen und Militärdepots. Für 2027 rechnen die Experten mit der Stationierung weiterer russischer Kampfflugzeuge im und um den Ostseeraum. Insbesondere in der russischen Exklave Kaliningrad verstärke Moskau seine militärische Präsenz.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 103.97,
+          "end": 104.66,
+          "translation": "The"
+        },
+        {
+          "word": "dänische",
+          "start": 104.66,
+          "end": 105.42,
+          "translation": "danish"
+        },
+        {
+          "word": "Militärnachrichtendienst",
+          "start": 105.42,
+          "end": 107.66,
+          "translation": "Military Intelligence Service"
+        },
+        {
+          "word": "warnt",
+          "start": 107.66,
+          "end": 108.24,
+          "translation": "warns"
+        },
+        {
+          "word": "vor",
+          "start": 108.24,
+          "end": 108.52,
+          "translation": "before"
+        },
+        {
+          "word": "der",
+          "start": 108.52,
+          "end": 108.76,
+          "translation": "the"
+        },
+        {
+          "word": "wachsenden",
+          "start": 108.76,
+          "end": 109.44,
+          "translation": "growing"
+        },
+        {
+          "word": "Gefahr",
+          "start": 109.44,
+          "end": 110.1,
+          "translation": "Danger"
+        },
+        {
+          "word": "einer",
+          "start": 110.1,
+          "end": 110.9,
+          "translation": "one"
+        },
+        {
+          "word": "militärischen",
+          "start": 110.9,
+          "end": 112.22,
+          "translation": "military"
+        },
+        {
+          "word": "Eskalation",
+          "start": 112.22,
+          "end": 113.34,
+          "translation": "Escalation"
+        },
+        {
+          "word": "zwischen",
+          "start": 113.34,
+          "end": 114.24,
+          "translation": "between"
+        },
+        {
+          "word": "Russland",
+          "start": 114.24,
+          "end": 115.16,
+          "translation": "Russia"
+        },
+        {
+          "word": "und",
+          "start": 115.16,
+          "end": 115.76,
+          "translation": "and"
+        },
+        {
+          "word": "der",
+          "start": 115.76,
+          "end": 116.16,
+          "translation": "the"
+        },
+        {
+          "word": "NATO",
+          "start": 116.16,
+          "end": 116.78,
+          "translation": "NATO"
+        },
+        {
+          "word": "im",
+          "start": 116.78,
+          "end": 117.28,
+          "translation": "in the"
+        },
+        {
+          "word": "Ostseeraum.",
+          "start": 117.28,
+          "end": 118.58,
+          "translation": "The Baltic Sea region."
+        },
+        {
+          "word": "In",
+          "start": 119.28,
+          "end": 119.72,
+          "translation": "In"
+        },
+        {
+          "word": "der",
+          "start": 119.72,
+          "end": 120.02,
+          "translation": "the"
+        },
+        {
+          "word": "jährlichen",
+          "start": 120.02,
+          "end": 120.86,
+          "translation": "annual"
+        },
+        {
+          "word": "Bedrohungsbewertung",
+          "start": 120.86,
+          "end": 122.74,
+          "translation": "Threat Assessment"
+        },
+        {
+          "word": "des",
+          "start": 122.74,
+          "end": 123.1,
+          "translation": "of the"
+        },
+        {
+          "word": "Geheimdienstes",
+          "start": 123.1,
+          "end": 124.42,
+          "translation": "secret service"
+        },
+        {
+          "word": "heißt",
+          "start": 124.42,
+          "end": 124.68,
+          "translation": "means"
+        },
+        {
+          "word": "es,",
+          "start": 124.68,
+          "end": 125.24,
+          "translation": "it,"
+        },
+        {
+          "word": "in",
+          "start": 125.24,
+          "end": 126.24,
+          "translation": "in"
+        },
+        {
+          "word": "keiner",
+          "start": 126.24,
+          "end": 126.62,
+          "translation": "none"
+        },
+        {
+          "word": "anderen",
+          "start": 126.62,
+          "end": 127.58,
+          "translation": "other"
+        },
+        {
+          "word": "Region",
+          "start": 127.58,
+          "end": 128.22,
+          "translation": "Region"
+        },
+        {
+          "word": "sei",
+          "start": 128.22,
+          "end": 128.74,
+          "translation": "be"
+        },
+        {
+          "word": "das",
+          "start": 128.74,
+          "end": 129.06,
+          "translation": "the"
+        },
+        {
+          "word": "Risiko",
+          "start": 129.06,
+          "end": 129.76,
+          "translation": "Risk"
+        },
+        {
+          "word": "eines",
+          "start": 129.76,
+          "end": 130.32,
+          "translation": "one"
+        },
+        {
+          "word": "russischen",
+          "start": 130.32,
+          "end": 131.22,
+          "translation": "russian"
+        },
+        {
+          "word": "Militäreinsatzes",
+          "start": 131.22,
+          "end": 133.04,
+          "translation": "Military deployment"
+        },
+        {
+          "word": "gegen",
+          "start": 133.04,
+          "end": 133.5,
+          "translation": "vs."
+        },
+        {
+          "word": "die",
+          "start": 133.5,
+          "end": 133.8,
+          "translation": "the"
+        },
+        {
+          "word": "NATO",
+          "start": 133.8,
+          "end": 134.32,
+          "translation": "NATO"
+        },
+        {
+          "word": "so",
+          "start": 134.32,
+          "end": 135.14,
+          "translation": "so"
+        },
+        {
+          "word": "hoch.",
+          "start": 135.14,
+          "end": 135.78,
+          "translation": "high."
+        },
+        {
+          "word": "Auch",
+          "start": 136.38,
+          "end": 136.9,
+          "translation": "Also"
+        },
+        {
+          "word": "die",
+          "start": 136.9,
+          "end": 137.24,
+          "translation": "the"
+        },
+        {
+          "word": "Gefahr,",
+          "start": 137.24,
+          "end": 137.8,
+          "translation": "Danger,"
+        },
+        {
+          "word": "dass",
+          "start": 137.8,
+          "end": 138.38,
+          "translation": "that"
+        },
+        {
+          "word": "Dänemark",
+          "start": 138.38,
+          "end": 138.96,
+          "translation": "Denmark"
+        },
+        {
+          "word": "direkt",
+          "start": 138.96,
+          "end": 139.62,
+          "translation": "direct"
+        },
+        {
+          "word": "in",
+          "start": 139.62,
+          "end": 140.06,
+          "translation": "in"
+        },
+        {
+          "word": "einen",
+          "start": 140.06,
+          "end": 140.5,
+          "translation": "one"
+        },
+        {
+          "word": "Krieg",
+          "start": 140.5,
+          "end": 141.1,
+          "translation": "War"
+        },
+        {
+          "word": "mit",
+          "start": 141.1,
+          "end": 141.28,
+          "translation": "with"
+        },
+        {
+          "word": "Russland",
+          "start": 141.28,
+          "end": 142.0,
+          "translation": "Russia"
+        },
+        {
+          "word": "hineingezogen",
+          "start": 142.0,
+          "end": 143.08,
+          "translation": "drawn in"
+        },
+        {
+          "word": "werde,",
+          "start": 143.08,
+          "end": 143.64,
+          "translation": "will,"
+        },
+        {
+          "word": "sei",
+          "start": 144.2,
+          "end": 144.5,
+          "translation": "be"
+        },
+        {
+          "word": "dort",
+          "start": 144.5,
+          "end": 144.98,
+          "translation": "there"
+        },
+        {
+          "word": "am",
+          "start": 144.98,
+          "end": 145.36,
+          "translation": "on"
+        },
+        {
+          "word": "größten.",
+          "start": 145.36,
+          "end": 146.08,
+          "translation": "largest."
+        },
+        {
+          "word": "Weiter",
+          "start": 146.93,
+          "end": 147.54,
+          "translation": "Next"
+        },
+        {
+          "word": "schreibt",
+          "start": 147.54,
+          "end": 148.18,
+          "translation": "writes"
+        },
+        {
+          "word": "der",
+          "start": 148.18,
+          "end": 148.4,
+          "translation": "the"
+        },
+        {
+          "word": "Dienst,",
+          "start": 148.4,
+          "end": 148.86,
+          "translation": "Service,"
+        },
+        {
+          "word": "trotz",
+          "start": 148.86,
+          "end": 149.78,
+          "translation": "despite"
+        },
+        {
+          "word": "der",
+          "start": 149.78,
+          "end": 150.06,
+          "translation": "the"
+        },
+        {
+          "word": "Belastungen",
+          "start": 150.06,
+          "end": 150.84,
+          "translation": "Loads"
+        },
+        {
+          "word": "durch",
+          "start": 150.84,
+          "end": 151.24,
+          "translation": "through"
+        },
+        {
+          "word": "den",
+          "start": 151.24,
+          "end": 151.58,
+          "translation": "the"
+        },
+        {
+          "word": "Krieg",
+          "start": 151.58,
+          "end": 152.14,
+          "translation": "War"
+        },
+        {
+          "word": "gegen",
+          "start": 152.14,
+          "end": 152.52,
+          "translation": "vs."
+        },
+        {
+          "word": "die",
+          "start": 152.52,
+          "end": 152.8,
+          "translation": "the"
+        },
+        {
+          "word": "Ukraine",
+          "start": 152.8,
+          "end": 153.56,
+          "translation": "Ukraine"
+        },
+        {
+          "word": "baue",
+          "start": 153.56,
+          "end": 154.68,
+          "translation": "build"
+        },
+        {
+          "word": "Russland",
+          "start": 154.68,
+          "end": 155.5,
+          "translation": "Russia"
+        },
+        {
+          "word": "neue",
+          "start": 155.82,
+          "end": 156.06,
+          "translation": "new"
+        },
+        {
+          "word": "Kasernen",
+          "start": 156.06,
+          "end": 156.9,
+          "translation": "Barracks"
+        },
+        {
+          "word": "und",
+          "start": 156.9,
+          "end": 157.5,
+          "translation": "and"
+        },
+        {
+          "word": "Militärdepots.",
+          "start": 157.5,
+          "end": 159.9,
+          "translation": "Military depots."
+        },
+        {
+          "word": "Für",
+          "start": 159.9,
+          "end": 160.04,
+          "translation": "For"
+        },
+        {
+          "word": "2027",
+          "start": 160.04,
+          "end": 161.22,
+          "translation": "2027"
+        },
+        {
+          "word": "rechnen",
+          "start": 161.22,
+          "end": 163.22,
+          "translation": "calculate"
+        },
+        {
+          "word": "die",
+          "start": 163.22,
+          "end": 163.42,
+          "translation": "the"
+        },
+        {
+          "word": "Experten",
+          "start": 163.42,
+          "end": 164.2,
+          "translation": "Experts"
+        },
+        {
+          "word": "mit",
+          "start": 164.2,
+          "end": 164.52,
+          "translation": "with"
+        },
+        {
+          "word": "der",
+          "start": 164.52,
+          "end": 164.78,
+          "translation": "the"
+        },
+        {
+          "word": "Stationierung",
+          "start": 164.78,
+          "end": 165.78,
+          "translation": "Deployment"
+        },
+        {
+          "word": "weiterer",
+          "start": 165.78,
+          "end": 166.94,
+          "translation": "more"
+        },
+        {
+          "word": "russischer",
+          "start": 166.94,
+          "end": 167.62,
+          "translation": "Russian"
+        },
+        {
+          "word": "Kampfflugzeuge",
+          "start": 167.62,
+          "end": 168.98,
+          "translation": "Fighter aircraft"
+        },
+        {
+          "word": "im",
+          "start": 168.98,
+          "end": 169.44,
+          "translation": "in the"
+        },
+        {
+          "word": "und",
+          "start": 169.44,
+          "end": 170.24,
+          "translation": "and"
+        },
+        {
+          "word": "um",
+          "start": 170.24,
+          "end": 170.6,
+          "translation": "to"
+        },
+        {
+          "word": "den",
+          "start": 170.6,
+          "end": 170.9,
+          "translation": "the"
+        },
+        {
+          "word": "Ostseeraum.",
+          "start": 170.9,
+          "end": 172.0,
+          "translation": "The Baltic Sea region."
+        },
+        {
+          "word": "Insbesondere",
+          "start": 172.0,
+          "end": 173.84,
+          "translation": "In particular"
+        },
+        {
+          "word": "in",
+          "start": 173.84,
+          "end": 174.34,
+          "translation": "in"
+        },
+        {
+          "word": "der",
+          "start": 174.34,
+          "end": 174.54,
+          "translation": "the"
+        },
+        {
+          "word": "russischen",
+          "start": 174.54,
+          "end": 175.3,
+          "translation": "russian"
+        },
+        {
+          "word": "Exklave",
+          "start": 175.3,
+          "end": 176.26,
+          "translation": "Exclave"
+        },
+        {
+          "word": "Kaliningrad",
+          "start": 176.26,
+          "end": 177.8,
+          "translation": "Kaliningrad"
+        },
+        {
+          "word": "verstärke",
+          "start": 177.8,
+          "end": 179.06,
+          "translation": "amplify"
+        },
+        {
+          "word": "Moskau",
+          "start": 179.06,
+          "end": 179.84,
+          "translation": "Moscow"
+        },
+        {
+          "word": "seine",
+          "start": 179.84,
+          "end": 180.4,
+          "translation": "his"
+        },
+        {
+          "word": "militärische",
+          "start": 180.4,
+          "end": 181.6,
+          "translation": "military"
+        },
+        {
+          "word": "Präsenz.",
+          "start": 181.6,
+          "end": 182.3,
+          "translation": "Presence."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "Deutschland beobachtet erstmals französische Atomübung",
+      "words": [
+        {
+          "word": "Deutschland",
+          "start": 183.92,
+          "end": 185.32,
+          "translation": "Germany"
+        },
+        {
+          "word": "beobachtet",
+          "start": 185.32,
+          "end": 186.5,
+          "translation": "observed"
+        },
+        {
+          "word": "erstmals",
+          "start": 186.5,
+          "end": 187.4,
+          "translation": "for the first time"
+        },
+        {
+          "word": "französische",
+          "start": 187.4,
+          "end": 188.78,
+          "translation": "French"
+        },
+        {
+          "word": "Atomübung",
+          "start": 188.78,
+          "end": 190.06,
+          "translation": "Nuclear Drill"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Vertreter der deutschen Bundesregierung und der Bundeswehr haben erstmals als Beobachter an einer französischen Atomübung teilgenommen. Sie hätten das Manöver „an Bord eines französischen Tankflugzeugs“ verfolgt, sagte ein Sprecher des Bundesverteidigungsministeriums in Berlin. Es sei keine aktive Übungsteilnahme gewesen, sondern ein Expertenaustausch. Vor dem Hintergrund der Abkehr der USA vom Multilateralismus hatte Frankreichs Präsident Emmanuel Macron den europäischen Partnern im März eine verstärkte Zusammenarbeit bei der nuklearen Abschreckung angeboten. Deutschland zählte zu den ersten Staaten, die darauf eingingen. Mittlerweile haben sich zehn Länder der Initiative angeschlossen, die den NATO-Schutzschirm ergänzen soll.",
+      "words": [
+        {
+          "word": "Vertreter",
+          "start": 190.96,
+          "end": 192.06,
+          "translation": "Representative"
+        },
+        {
+          "word": "der",
+          "start": 192.06,
+          "end": 192.32,
+          "translation": "the"
+        },
+        {
+          "word": "deutschen",
+          "start": 192.32,
+          "end": 192.9,
+          "translation": "German"
+        },
+        {
+          "word": "Bundesregierung",
+          "start": 192.9,
+          "end": 193.94,
+          "translation": "Federal Government"
+        },
+        {
+          "word": "und",
+          "start": 193.94,
+          "end": 194.56,
+          "translation": "and"
+        },
+        {
+          "word": "der",
+          "start": 194.56,
+          "end": 194.88,
+          "translation": "the"
+        },
+        {
+          "word": "Bundeswehr",
+          "start": 194.88,
+          "end": 195.86,
+          "translation": "German Armed Forces"
+        },
+        {
+          "word": "haben",
+          "start": 195.86,
+          "end": 196.64,
+          "translation": "have"
+        },
+        {
+          "word": "erstmals",
+          "start": 196.64,
+          "end": 197.74,
+          "translation": "for the first time"
+        },
+        {
+          "word": "als",
+          "start": 197.74,
+          "end": 198.12,
+          "translation": "as"
+        },
+        {
+          "word": "Beobachter",
+          "start": 198.12,
+          "end": 199.32,
+          "translation": "Observer"
+        },
+        {
+          "word": "an",
+          "start": 199.32,
+          "end": 199.58,
+          "translation": "on"
+        },
+        {
+          "word": "einer",
+          "start": 199.58,
+          "end": 199.96,
+          "translation": "one"
+        },
+        {
+          "word": "französischen",
+          "start": 199.96,
+          "end": 201.14,
+          "translation": "French"
+        },
+        {
+          "word": "Atomübung",
+          "start": 201.14,
+          "end": 202.32,
+          "translation": "Nuclear Drill"
+        },
+        {
+          "word": "teilgenommen.",
+          "start": 202.32,
+          "end": 203.24,
+          "translation": "participated."
+        },
+        {
+          "word": "Sie",
+          "start": 203.94,
+          "end": 204.44,
+          "translation": "You"
+        },
+        {
+          "word": "hätten",
+          "start": 204.44,
+          "end": 204.84,
+          "translation": "would have"
+        },
+        {
+          "word": "das",
+          "start": 204.84,
+          "end": 205.18,
+          "translation": "the"
+        },
+        {
+          "word": "Manöver",
+          "start": 205.18,
+          "end": 205.98,
+          "translation": "Maneuver"
+        },
+        {
+          "word": "„an",
+          "start": 206.46,
+          "end": 206.64,
+          "translation": "\"an"
+        },
+        {
+          "word": "Bord",
+          "start": 206.64,
+          "end": 207.04,
+          "translation": "Board"
+        },
+        {
+          "word": "eines",
+          "start": 207.04,
+          "end": 207.52,
+          "translation": "one"
+        },
+        {
+          "word": "französischen",
+          "start": 207.52,
+          "end": 208.82,
+          "translation": "French"
+        },
+        {
+          "word": "Tankflugzeugs“",
+          "start": 208.82,
+          "end": 210.34,
+          "translation": "\"refueling aircraft\""
+        },
+        {
+          "word": "verfolgt,",
+          "start": 210.34,
+          "end": 211.32,
+          "translation": "pursued,"
+        },
+        {
+          "word": "sagte",
+          "start": 211.9,
+          "end": 212.22,
+          "translation": "said"
+        },
+        {
+          "word": "ein",
+          "start": 212.22,
+          "end": 212.66,
+          "translation": "a"
+        },
+        {
+          "word": "Sprecher",
+          "start": 212.66,
+          "end": 213.24,
+          "translation": "Speaker"
+        },
+        {
+          "word": "des",
+          "start": 213.24,
+          "end": 213.64,
+          "translation": "of the"
+        },
+        {
+          "word": "Bundesverteidigungsministeriums",
+          "start": 213.64,
+          "end": 216.58,
+          "translation": "Federal Ministry of Defense"
+        },
+        {
+          "word": "in",
+          "start": 216.58,
+          "end": 217.0,
+          "translation": "in"
+        },
+        {
+          "word": "Berlin.",
+          "start": 217.0,
+          "end": 217.54,
+          "translation": "Berlin."
+        },
+        {
+          "word": "Es",
+          "start": 218.56,
+          "end": 218.82,
+          "translation": "It"
+        },
+        {
+          "word": "sei",
+          "start": 218.82,
+          "end": 219.12,
+          "translation": "be"
+        },
+        {
+          "word": "keine",
+          "start": 219.12,
+          "end": 219.66,
+          "translation": "none"
+        },
+        {
+          "word": "aktive",
+          "start": 219.66,
+          "end": 220.54,
+          "translation": "active"
+        },
+        {
+          "word": "Übungsteilnahme",
+          "start": 220.54,
+          "end": 222.06,
+          "translation": "Participation in the exercise"
+        },
+        {
+          "word": "gewesen,",
+          "start": 222.06,
+          "end": 222.78,
+          "translation": "been,"
+        },
+        {
+          "word": "sondern",
+          "start": 223.42,
+          "end": 223.86,
+          "translation": "but"
+        },
+        {
+          "word": "ein",
+          "start": 223.86,
+          "end": 224.44,
+          "translation": "a"
+        },
+        {
+          "word": "Expertenaustausch.",
+          "start": 224.44,
+          "end": 226.58,
+          "translation": "Exchange of expertise."
+        },
+        {
+          "word": "Vor",
+          "start": 226.58,
+          "end": 227.28,
+          "translation": "Before"
+        },
+        {
+          "word": "dem",
+          "start": 227.28,
+          "end": 227.58,
+          "translation": "the"
+        },
+        {
+          "word": "Hintergrund",
+          "start": 227.58,
+          "end": 228.42,
+          "translation": "Background"
+        },
+        {
+          "word": "der",
+          "start": 228.42,
+          "end": 228.82,
+          "translation": "the"
+        },
+        {
+          "word": "Abkehr",
+          "start": 228.82,
+          "end": 229.56,
+          "translation": "Turning away"
+        },
+        {
+          "word": "der",
+          "start": 229.56,
+          "end": 229.96,
+          "translation": "the"
+        },
+        {
+          "word": "USA",
+          "start": 229.96,
+          "end": 230.68,
+          "translation": "USA"
+        },
+        {
+          "word": "vom",
+          "start": 230.68,
+          "end": 231.36,
+          "translation": "from the"
+        },
+        {
+          "word": "Multilateralismus",
+          "start": 231.36,
+          "end": 233.02,
+          "translation": "Multilateralism"
+        },
+        {
+          "word": "hatte",
+          "start": 233.02,
+          "end": 233.92,
+          "translation": "had"
+        },
+        {
+          "word": "Frankreichs",
+          "start": 233.92,
+          "end": 235.12,
+          "translation": "France"
+        },
+        {
+          "word": "Präsident",
+          "start": 235.12,
+          "end": 235.68,
+          "translation": "President"
+        },
+        {
+          "word": "Emmanuel",
+          "start": 235.68,
+          "end": 236.84,
+          "translation": "Emmanuel"
+        },
+        {
+          "word": "Macron",
+          "start": 236.84,
+          "end": 237.42,
+          "translation": "Macron"
+        },
+        {
+          "word": "den",
+          "start": 237.42,
+          "end": 238.32,
+          "translation": "the"
+        },
+        {
+          "word": "europäischen",
+          "start": 238.32,
+          "end": 239.66,
+          "translation": "european"
+        },
+        {
+          "word": "Partnern",
+          "start": 239.66,
+          "end": 240.6,
+          "translation": "Partners"
+        },
+        {
+          "word": "im",
+          "start": 240.6,
+          "end": 240.76,
+          "translation": "in the"
+        },
+        {
+          "word": "März",
+          "start": 240.76,
+          "end": 241.4,
+          "translation": "March"
+        },
+        {
+          "word": "eine",
+          "start": 241.4,
+          "end": 242.1,
+          "translation": "one"
+        },
+        {
+          "word": "verstärkte",
+          "start": 242.1,
+          "end": 243.08,
+          "translation": "reinforced"
+        },
+        {
+          "word": "Zusammenarbeit",
+          "start": 243.08,
+          "end": 244.36,
+          "translation": "Cooperation"
+        },
+        {
+          "word": "bei",
+          "start": 244.36,
+          "end": 244.88,
+          "translation": "with"
+        },
+        {
+          "word": "der",
+          "start": 244.88,
+          "end": 245.2,
+          "translation": "the"
+        },
+        {
+          "word": "nuklearen",
+          "start": 245.2,
+          "end": 246.12,
+          "translation": "nuclear"
+        },
+        {
+          "word": "Abschreckung",
+          "start": 246.12,
+          "end": 247.22,
+          "translation": "Deterrence"
+        },
+        {
+          "word": "angeboten.",
+          "start": 247.22,
+          "end": 248.18,
+          "translation": "offered."
+        },
+        {
+          "word": "Deutschland",
+          "start": 249.04,
+          "end": 249.58,
+          "translation": "Germany"
+        },
+        {
+          "word": "zählte",
+          "start": 249.58,
+          "end": 250.44,
+          "translation": "counted"
+        },
+        {
+          "word": "zu",
+          "start": 250.44,
+          "end": 250.66,
+          "translation": "to"
+        },
+        {
+          "word": "den",
+          "start": 250.66,
+          "end": 250.9,
+          "translation": "the"
+        },
+        {
+          "word": "ersten",
+          "start": 250.9,
+          "end": 251.44,
+          "translation": "first"
+        },
+        {
+          "word": "Staaten,",
+          "start": 251.44,
+          "end": 252.18,
+          "translation": "States,"
+        },
+        {
+          "word": "die",
+          "start": 252.44,
+          "end": 252.54,
+          "translation": "the"
+        },
+        {
+          "word": "darauf",
+          "start": 252.54,
+          "end": 252.98,
+          "translation": "on it"
+        },
+        {
+          "word": "eingingen.",
+          "start": 252.98,
+          "end": 253.7,
+          "translation": "were received."
+        },
+        {
+          "word": "Mittlerweile",
+          "start": 254.62,
+          "end": 255.16,
+          "translation": "In the meantime"
+        },
+        {
+          "word": "haben",
+          "start": 255.16,
+          "end": 255.86,
+          "translation": "have"
+        },
+        {
+          "word": "sich",
+          "start": 255.86,
+          "end": 256.28,
+          "translation": "itself"
+        },
+        {
+          "word": "zehn",
+          "start": 256.28,
+          "end": 256.74,
+          "translation": "ten"
+        },
+        {
+          "word": "Länder",
+          "start": 256.74,
+          "end": 257.22,
+          "translation": "Countries"
+        },
+        {
+          "word": "der",
+          "start": 257.22,
+          "end": 257.64,
+          "translation": "the"
+        },
+        {
+          "word": "Initiative",
+          "start": 257.64,
+          "end": 258.48,
+          "translation": "Initiative"
+        },
+        {
+          "word": "angeschlossen,",
+          "start": 258.48,
+          "end": 259.64,
+          "translation": "connected,"
+        },
+        {
+          "word": "die",
+          "start": 260.22,
+          "end": 260.5,
+          "translation": "the"
+        },
+        {
+          "word": "den",
+          "start": 260.5,
+          "end": 260.9,
+          "translation": "the"
+        },
+        {
+          "word": "NATO-Schutzschirm",
+          "start": 260.9,
+          "end": 262.42,
+          "translation": "NATO Protection Shield"
+        },
+        {
+          "word": "ergänzen",
+          "start": 262.42,
+          "end": 263.22,
+          "translation": "add"
+        },
+        {
+          "word": "soll.",
+          "start": 263.22,
+          "end": 263.7,
+          "translation": "should."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "SPD-Gremien nominieren Ex-Arbeitsminister Heil für neue Parteiführung",
+      "words": [
+        {
+          "word": "SPD-Gremien",
+          "start": 263.7,
+          "end": 268.86,
+          "translation": "SPD Committees"
+        },
+        {
+          "word": "nominieren",
+          "start": 268.86,
+          "end": 269.92,
+          "translation": "nominate"
+        },
+        {
+          "word": "Ex-Arbeitsminister",
+          "start": 269.92,
+          "end": 271.78,
+          "translation": "Former Secretary of Labor"
+        },
+        {
+          "word": "Heil",
+          "start": 271.78,
+          "end": 272.36,
+          "translation": "Salvation"
+        },
+        {
+          "word": "für",
+          "start": 272.36,
+          "end": 272.84,
+          "translation": "for"
+        },
+        {
+          "word": "neue",
+          "start": 272.84,
+          "end": 273.3,
+          "translation": "new"
+        },
+        {
+          "word": "Parteiführung",
+          "start": 273.3,
+          "end": 274.86,
+          "translation": "Party leadership"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der frühere Bundesarbeitsminister Hubertus Heil soll künftig an der Seite von Manuela Schwesig an der Spitze der Sozialdemokratischen Partei Deutschlands (SPD) stehen. SPD-Präsidium und -Vorstand nominierten den 54-Jährigen einstimmig für die künftige Doppelspitze der Partei. Über die Neuaufstellung entscheidet nun ein Bundesparteitag Mitte Januar in Bremen. Die Neuwahl war durch den Rücktritt der Co-Vorsitzenden und damaligen Arbeitsministerin Bärbel Bas im Oktober ausgelöst worden. Schwesig, die Ministerpräsidentin im ostdeutschen Bundesland Mecklenburg-Vorpommern ist, erklärte in sozialen Netzwerken, sie wolle mit Heil für Freiheit, Gerechtigkeit und Solidarität kämpfen.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 275.2,
+          "end": 275.96,
+          "translation": "The"
+        },
+        {
+          "word": "frühere",
+          "start": 275.96,
+          "end": 276.78,
+          "translation": "earlier"
+        },
+        {
+          "word": "Bundesarbeitsminister",
+          "start": 276.78,
+          "end": 278.66,
+          "translation": "Federal Minister of Labor"
+        },
+        {
+          "word": "Hubertus",
+          "start": 278.66,
+          "end": 279.66,
+          "translation": "Hubertus"
+        },
+        {
+          "word": "Heil",
+          "start": 279.66,
+          "end": 280.04,
+          "translation": "Salvation"
+        },
+        {
+          "word": "soll",
+          "start": 280.04,
+          "end": 280.82,
+          "translation": "should"
+        },
+        {
+          "word": "künftig",
+          "start": 280.82,
+          "end": 281.52,
+          "translation": "in the future"
+        },
+        {
+          "word": "an",
+          "start": 281.52,
+          "end": 281.94,
+          "translation": "on"
+        },
+        {
+          "word": "der",
+          "start": 281.94,
+          "end": 282.14,
+          "translation": "the"
+        },
+        {
+          "word": "Seite",
+          "start": 282.14,
+          "end": 282.58,
+          "translation": "Page"
+        },
+        {
+          "word": "von",
+          "start": 282.58,
+          "end": 283.0,
+          "translation": "from"
+        },
+        {
+          "word": "Manuela",
+          "start": 283.0,
+          "end": 283.76,
+          "translation": "Manuela"
+        },
+        {
+          "word": "Schwesig",
+          "start": 283.76,
+          "end": 284.84,
+          "translation": "Schwesig"
+        },
+        {
+          "word": "an",
+          "start": 285.32,
+          "end": 285.56,
+          "translation": "on"
+        },
+        {
+          "word": "der",
+          "start": 285.56,
+          "end": 285.78,
+          "translation": "the"
+        },
+        {
+          "word": "Spitze",
+          "start": 285.78,
+          "end": 286.44,
+          "translation": "Top"
+        },
+        {
+          "word": "der",
+          "start": 286.44,
+          "end": 286.76,
+          "translation": "the"
+        },
+        {
+          "word": "Sozialdemokratischen",
+          "start": 286.76,
+          "end": 288.62,
+          "translation": "Social Democratic"
+        },
+        {
+          "word": "Partei",
+          "start": 288.62,
+          "end": 289.34,
+          "translation": "Party"
+        },
+        {
+          "word": "Deutschlands",
+          "start": 289.34,
+          "end": 290.14,
+          "translation": "Germany"
+        },
+        {
+          "word": "(SPD)",
+          "start": 290.14,
+          "end": 291.3,
+          "translation": "(SPD)"
+        },
+        {
+          "word": "stehen.",
+          "start": 291.3,
+          "end": 292.32,
+          "translation": "stand."
+        },
+        {
+          "word": "SPD-Präsidium",
+          "start": 292.32,
+          "end": 294.96,
+          "translation": "SPD Executive Committee"
+        },
+        {
+          "word": "und",
+          "start": 294.96,
+          "end": 295.4,
+          "translation": "and"
+        },
+        {
+          "word": "-Vorstand",
+          "start": 295.4,
+          "end": 296.22,
+          "translation": "-Board of Directors"
+        },
+        {
+          "word": "nominierten",
+          "start": 296.22,
+          "end": 297.4,
+          "translation": "nominated"
+        },
+        {
+          "word": "den",
+          "start": 297.4,
+          "end": 297.74,
+          "translation": "the"
+        },
+        {
+          "word": "54-Jährigen",
+          "start": 297.74,
+          "end": 299.72,
+          "translation": "54-year-old"
+        },
+        {
+          "word": "einstimmig",
+          "start": 299.72,
+          "end": 300.8,
+          "translation": "unanimously"
+        },
+        {
+          "word": "für",
+          "start": 300.8,
+          "end": 301.1,
+          "translation": "for"
+        },
+        {
+          "word": "die",
+          "start": 301.1,
+          "end": 301.32,
+          "translation": "the"
+        },
+        {
+          "word": "künftige",
+          "start": 301.32,
+          "end": 302.04,
+          "translation": "future"
+        },
+        {
+          "word": "Doppelspitze",
+          "start": 302.04,
+          "end": 303.16,
+          "translation": "Dual leadership"
+        },
+        {
+          "word": "der",
+          "start": 303.16,
+          "end": 303.46,
+          "translation": "the"
+        },
+        {
+          "word": "Partei.",
+          "start": 303.46,
+          "end": 304.18,
+          "translation": "Party."
+        },
+        {
+          "word": "Über",
+          "start": 304.84,
+          "end": 305.46,
+          "translation": "About"
+        },
+        {
+          "word": "die",
+          "start": 305.46,
+          "end": 305.76,
+          "translation": "the"
+        },
+        {
+          "word": "Neuaufstellung",
+          "start": 305.76,
+          "end": 307.0,
+          "translation": "Restructuring"
+        },
+        {
+          "word": "entscheidet",
+          "start": 307.0,
+          "end": 308.08,
+          "translation": "decides"
+        },
+        {
+          "word": "nun",
+          "start": 308.08,
+          "end": 308.38,
+          "translation": "now"
+        },
+        {
+          "word": "ein",
+          "start": 308.38,
+          "end": 308.82,
+          "translation": "a"
+        },
+        {
+          "word": "Bundesparteitag",
+          "start": 308.82,
+          "end": 310.3,
+          "translation": "Federal Party Convention"
+        },
+        {
+          "word": "Mitte",
+          "start": 310.3,
+          "end": 310.88,
+          "translation": "Center"
+        },
+        {
+          "word": "Januar",
+          "start": 310.88,
+          "end": 311.58,
+          "translation": "January"
+        },
+        {
+          "word": "in",
+          "start": 311.58,
+          "end": 312.02,
+          "translation": "in"
+        },
+        {
+          "word": "Bremen.",
+          "start": 312.02,
+          "end": 312.58,
+          "translation": "Bremen."
+        },
+        {
+          "word": "Die",
+          "start": 313.3,
+          "end": 314.0,
+          "translation": "The"
+        },
+        {
+          "word": "Neuwahl",
+          "start": 314.0,
+          "end": 314.88,
+          "translation": "New election"
+        },
+        {
+          "word": "war",
+          "start": 314.88,
+          "end": 315.16,
+          "translation": "was"
+        },
+        {
+          "word": "durch",
+          "start": 315.16,
+          "end": 315.44,
+          "translation": "through"
+        },
+        {
+          "word": "den",
+          "start": 315.44,
+          "end": 315.76,
+          "translation": "the"
+        },
+        {
+          "word": "Rücktritt",
+          "start": 315.76,
+          "end": 316.48,
+          "translation": "Resignation"
+        },
+        {
+          "word": "der",
+          "start": 316.48,
+          "end": 316.74,
+          "translation": "the"
+        },
+        {
+          "word": "Co-Vorsitzenden",
+          "start": 316.74,
+          "end": 318.22,
+          "translation": "Co-Chairs"
+        },
+        {
+          "word": "und",
+          "start": 318.22,
+          "end": 318.92,
+          "translation": "and"
+        },
+        {
+          "word": "damaligen",
+          "start": 318.92,
+          "end": 319.88,
+          "translation": "then"
+        },
+        {
+          "word": "Arbeitsministerin",
+          "start": 319.88,
+          "end": 321.56,
+          "translation": "Minister of Labor"
+        },
+        {
+          "word": "Bärbel",
+          "start": 321.56,
+          "end": 322.12,
+          "translation": "Bärbel"
+        },
+        {
+          "word": "Bas",
+          "start": 322.12,
+          "end": 322.56,
+          "translation": "Bas"
+        },
+        {
+          "word": "im",
+          "start": 322.56,
+          "end": 323.12,
+          "translation": "in the"
+        },
+        {
+          "word": "Oktober",
+          "start": 323.12,
+          "end": 323.96,
+          "translation": "october"
+        },
+        {
+          "word": "ausgelöst",
+          "start": 323.96,
+          "end": 325.02,
+          "translation": "triggered"
+        },
+        {
+          "word": "worden.",
+          "start": 325.02,
+          "end": 325.56,
+          "translation": "been."
+        },
+        {
+          "word": "Schwesig,",
+          "start": 326.24,
+          "end": 327.16,
+          "translation": "Schwesig,"
+        },
+        {
+          "word": "die",
+          "start": 327.16,
+          "end": 327.46,
+          "translation": "the"
+        },
+        {
+          "word": "Ministerpräsidentin",
+          "start": 327.46,
+          "end": 329.12,
+          "translation": "Prime Minister"
+        },
+        {
+          "word": "im",
+          "start": 329.12,
+          "end": 329.38,
+          "translation": "in the"
+        },
+        {
+          "word": "ostdeutschen",
+          "start": 329.38,
+          "end": 330.3,
+          "translation": "East German"
+        },
+        {
+          "word": "Bundesland",
+          "start": 330.3,
+          "end": 331.06,
+          "translation": "Federal state"
+        },
+        {
+          "word": "Mecklenburg-Vorpommern",
+          "start": 331.06,
+          "end": 332.82,
+          "translation": "Mecklenburg-Western Pomerania"
+        },
+        {
+          "word": "ist,",
+          "start": 332.82,
+          "end": 333.22,
+          "translation": "is,"
+        },
+        {
+          "word": "erklärte",
+          "start": 333.78,
+          "end": 334.5,
+          "translation": "explained"
+        },
+        {
+          "word": "in",
+          "start": 334.5,
+          "end": 334.8,
+          "translation": "in"
+        },
+        {
+          "word": "sozialen",
+          "start": 334.8,
+          "end": 335.72,
+          "translation": "social"
+        },
+        {
+          "word": "Netzwerken,",
+          "start": 335.72,
+          "end": 336.62,
+          "translation": "Networking,"
+        },
+        {
+          "word": "sie",
+          "start": 336.62,
+          "end": 337.42,
+          "translation": "them"
+        },
+        {
+          "word": "wolle",
+          "start": 337.42,
+          "end": 337.9,
+          "translation": "wool"
+        },
+        {
+          "word": "mit",
+          "start": 337.9,
+          "end": 338.08,
+          "translation": "with"
+        },
+        {
+          "word": "Heil",
+          "start": 338.08,
+          "end": 338.38,
+          "translation": "Salvation"
+        },
+        {
+          "word": "für",
+          "start": 338.38,
+          "end": 338.84,
+          "translation": "for"
+        },
+        {
+          "word": "Freiheit,",
+          "start": 338.84,
+          "end": 339.48,
+          "translation": "Freedom,"
+        },
+        {
+          "word": "Gerechtigkeit",
+          "start": 340.08,
+          "end": 340.76,
+          "translation": "Justice"
+        },
+        {
+          "word": "und",
+          "start": 340.76,
+          "end": 341.26,
+          "translation": "and"
+        },
+        {
+          "word": "Solidarität",
+          "start": 341.26,
+          "end": 342.38,
+          "translation": "Solidarity"
+        },
+        {
+          "word": "kämpfen.",
+          "start": 342.38,
+          "end": 343.0,
+          "translation": "fight."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "EU bestimmt neuen EZB-Chef",
+      "words": [
+        {
+          "word": "EU",
+          "start": 345.88,
+          "end": 346.56,
+          "translation": "EU"
+        },
+        {
+          "word": "bestimmt",
+          "start": 346.56,
+          "end": 347.12,
+          "translation": "determined"
+        },
+        {
+          "word": "neuen",
+          "start": 347.12,
+          "end": 347.98,
+          "translation": "new"
+        },
+        {
+          "word": "EZB-Chef",
+          "start": 347.98,
+          "end": 350.16,
+          "translation": "Head of the ECB"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Der spanische Ökonom Pablo Hernández de Cos wird neuer Präsident der Europäischen Zentralbank (EZB). Die Staats- und Regierungschefs der EU ernannten den 55-Jährigen bei ihrem Treffen in Brüssel offiziell zum Nachfolger der Französin Christine Lagarde, wie der Rat der EU-Länder mitteilte. EU-Ratspräsident António Costa gratulierte Hernández de Cos im Onlinedienst X. Der Euro sei bei dem Spanier „in guten Händen“, schrieb Costa. Lagarde tritt zum 7. Februar vorzeitig von ihrem EZB-Chefposten zurück. Sie wechselt an die Spitze des Weltwirtschaftsforums im schweizerischen Davos.",
+      "words": [
+        {
+          "word": "Der",
+          "start": 350.16,
+          "end": 350.4,
+          "translation": "The"
+        },
+        {
+          "word": "spanische",
+          "start": 350.4,
+          "end": 351.18,
+          "translation": "Spanish"
+        },
+        {
+          "word": "Ökonom",
+          "start": 351.18,
+          "end": 351.82,
+          "translation": "Economist"
+        },
+        {
+          "word": "Pablo",
+          "start": 351.82,
+          "end": 352.6,
+          "translation": "Pablo"
+        },
+        {
+          "word": "Hernández",
+          "start": 352.6,
+          "end": 353.11,
+          "translation": "Hernández"
+        },
+        {
+          "word": "de",
+          "start": 353.11,
+          "end": 353.63,
+          "translation": "en"
+        },
+        {
+          "word": "Cos",
+          "start": 353.63,
+          "end": 354.14,
+          "translation": "Cos"
+        },
+        {
+          "word": "wird",
+          "start": 354.14,
+          "end": 354.62,
+          "translation": "becomes"
+        },
+        {
+          "word": "neuer",
+          "start": 354.62,
+          "end": 355.18,
+          "translation": "newer"
+        },
+        {
+          "word": "Präsident",
+          "start": 355.18,
+          "end": 355.74,
+          "translation": "President"
+        },
+        {
+          "word": "der",
+          "start": 355.74,
+          "end": 356.26,
+          "translation": "the"
+        },
+        {
+          "word": "Europäischen",
+          "start": 356.26,
+          "end": 357.32,
+          "translation": "European"
+        },
+        {
+          "word": "Zentralbank",
+          "start": 357.32,
+          "end": 358.38,
+          "translation": "Central Bank"
+        },
+        {
+          "word": "(EZB).",
+          "start": 358.38,
+          "end": 359.68,
+          "translation": "(ECB)."
+        },
+        {
+          "word": "Die",
+          "start": 359.68,
+          "end": 360.62,
+          "translation": "The"
+        },
+        {
+          "word": "Staats-",
+          "start": 360.62,
+          "end": 361.0,
+          "translation": "State"
+        },
+        {
+          "word": "und",
+          "start": 361.0,
+          "end": 361.44,
+          "translation": "and"
+        },
+        {
+          "word": "Regierungschefs",
+          "start": 361.44,
+          "end": 362.52,
+          "translation": "Heads of government"
+        },
+        {
+          "word": "der",
+          "start": 362.52,
+          "end": 362.76,
+          "translation": "the"
+        },
+        {
+          "word": "EU",
+          "start": 362.76,
+          "end": 363.22,
+          "translation": "EU"
+        },
+        {
+          "word": "ernannten",
+          "start": 363.22,
+          "end": 364.12,
+          "translation": "appointed"
+        },
+        {
+          "word": "den",
+          "start": 364.12,
+          "end": 364.4,
+          "translation": "the"
+        },
+        {
+          "word": "55-Jährigen",
+          "start": 364.4,
+          "end": 366.34,
+          "translation": "55-year-old"
+        },
+        {
+          "word": "bei",
+          "start": 366.34,
+          "end": 366.66,
+          "translation": "with"
+        },
+        {
+          "word": "ihrem",
+          "start": 366.66,
+          "end": 367.0,
+          "translation": "their"
+        },
+        {
+          "word": "Treffen",
+          "start": 367.0,
+          "end": 367.54,
+          "translation": "Meeting"
+        },
+        {
+          "word": "in",
+          "start": 367.54,
+          "end": 367.82,
+          "translation": "in"
+        },
+        {
+          "word": "Brüssel",
+          "start": 367.82,
+          "end": 368.38,
+          "translation": "Brussels"
+        },
+        {
+          "word": "offiziell",
+          "start": 368.96,
+          "end": 369.62,
+          "translation": "official"
+        },
+        {
+          "word": "zum",
+          "start": 369.62,
+          "end": 370.04,
+          "translation": "to the"
+        },
+        {
+          "word": "Nachfolger",
+          "start": 370.04,
+          "end": 370.96,
+          "translation": "Successor"
+        },
+        {
+          "word": "der",
+          "start": 370.96,
+          "end": 371.3,
+          "translation": "the"
+        },
+        {
+          "word": "Französin",
+          "start": 371.3,
+          "end": 372.34,
+          "translation": "French woman"
+        },
+        {
+          "word": "Christine",
+          "start": 372.34,
+          "end": 373.1,
+          "translation": "Christine"
+        },
+        {
+          "word": "Lagarde,",
+          "start": 373.1,
+          "end": 373.9,
+          "translation": "Lagarde,"
+        },
+        {
+          "word": "wie",
+          "start": 373.9,
+          "end": 374.54,
+          "translation": "like"
+        },
+        {
+          "word": "der",
+          "start": 374.54,
+          "end": 374.82,
+          "translation": "the"
+        },
+        {
+          "word": "Rat",
+          "start": 374.82,
+          "end": 375.26,
+          "translation": "Council"
+        },
+        {
+          "word": "der",
+          "start": 375.26,
+          "end": 375.54,
+          "translation": "the"
+        },
+        {
+          "word": "EU-Länder",
+          "start": 375.54,
+          "end": 376.54,
+          "translation": "EU countries"
+        },
+        {
+          "word": "mitteilte.",
+          "start": 376.54,
+          "end": 377.56,
+          "translation": "announced."
+        },
+        {
+          "word": "EU-Ratspräsident",
+          "start": 377.56,
+          "end": 379.07,
+          "translation": "EU Council President"
+        },
+        {
+          "word": "António",
+          "start": 379.07,
+          "end": 380.58,
+          "translation": "António"
+        },
+        {
+          "word": "Costa",
+          "start": 380.58,
+          "end": 381.42,
+          "translation": "Costa"
+        },
+        {
+          "word": "gratulierte",
+          "start": 381.42,
+          "end": 382.8,
+          "translation": "congratulated"
+        },
+        {
+          "word": "Hernández",
+          "start": 382.8,
+          "end": 383.28,
+          "translation": "Hernández"
+        },
+        {
+          "word": "de",
+          "start": 383.28,
+          "end": 383.76,
+          "translation": "en"
+        },
+        {
+          "word": "Cos",
+          "start": 383.76,
+          "end": 384.24,
+          "translation": "Cos"
+        },
+        {
+          "word": "im",
+          "start": 384.24,
+          "end": 384.8,
+          "translation": "in the"
+        },
+        {
+          "word": "Onlinedienst",
+          "start": 384.8,
+          "end": 385.74,
+          "translation": "Online service"
+        },
+        {
+          "word": "X.",
+          "start": 385.74,
+          "end": 386.68,
+          "translation": "X."
+        },
+        {
+          "word": "Der",
+          "start": 386.68,
+          "end": 387.2,
+          "translation": "The"
+        },
+        {
+          "word": "Euro",
+          "start": 387.2,
+          "end": 387.62,
+          "translation": "Euro"
+        },
+        {
+          "word": "sei",
+          "start": 387.62,
+          "end": 387.96,
+          "translation": "be"
+        },
+        {
+          "word": "bei",
+          "start": 387.96,
+          "end": 388.22,
+          "translation": "with"
+        },
+        {
+          "word": "dem",
+          "start": 388.22,
+          "end": 388.42,
+          "translation": "the"
+        },
+        {
+          "word": "Spanier",
+          "start": 388.42,
+          "end": 389.04,
+          "translation": "Spaniard"
+        },
+        {
+          "word": "„in",
+          "start": 389.04,
+          "end": 389.52,
+          "translation": "\"in"
+        },
+        {
+          "word": "guten",
+          "start": 389.52,
+          "end": 389.98,
+          "translation": "good"
+        },
+        {
+          "word": "Händen“,",
+          "start": 389.98,
+          "end": 390.64,
+          "translation": "\"Hands,\""
+        },
+        {
+          "word": "schrieb",
+          "start": 390.64,
+          "end": 391.5,
+          "translation": "wrote"
+        },
+        {
+          "word": "Costa.",
+          "start": 391.5,
+          "end": 392.36,
+          "translation": "Costa."
+        },
+        {
+          "word": "Lagarde",
+          "start": 392.36,
+          "end": 392.9,
+          "translation": "Lagarde"
+        },
+        {
+          "word": "tritt",
+          "start": 392.9,
+          "end": 393.36,
+          "translation": "steps"
+        },
+        {
+          "word": "zum",
+          "start": 393.36,
+          "end": 393.76,
+          "translation": "to the"
+        },
+        {
+          "word": "7.",
+          "start": 393.76,
+          "end": 393.94,
+          "translation": "7."
+        },
+        {
+          "word": "Februar",
+          "start": 394.22,
+          "end": 394.88,
+          "translation": "february"
+        },
+        {
+          "word": "vorzeitig",
+          "start": 394.88,
+          "end": 395.6,
+          "translation": "prematurely"
+        },
+        {
+          "word": "von",
+          "start": 395.6,
+          "end": 396.0,
+          "translation": "from"
+        },
+        {
+          "word": "ihrem",
+          "start": 396.0,
+          "end": 396.38,
+          "translation": "their"
+        },
+        {
+          "word": "EZB-Chefposten",
+          "start": 396.38,
+          "end": 398.14,
+          "translation": "ECB Presidency"
+        },
+        {
+          "word": "zurück.",
+          "start": 398.14,
+          "end": 398.68,
+          "translation": "back."
+        },
+        {
+          "word": "Sie",
+          "start": 399.5,
+          "end": 399.64,
+          "translation": "You"
+        },
+        {
+          "word": "wechselt",
+          "start": 399.64,
+          "end": 400.22,
+          "translation": "changes"
+        },
+        {
+          "word": "an",
+          "start": 400.22,
+          "end": 400.34,
+          "translation": "on"
+        },
+        {
+          "word": "die",
+          "start": 400.34,
+          "end": 400.52,
+          "translation": "the"
+        },
+        {
+          "word": "Spitze",
+          "start": 400.52,
+          "end": 401.02,
+          "translation": "Top"
+        },
+        {
+          "word": "des",
+          "start": 401.02,
+          "end": 401.38,
+          "translation": "of the"
+        },
+        {
+          "word": "Weltwirtschaftsforums",
+          "start": 401.38,
+          "end": 402.84,
+          "translation": "World Economic Forum"
+        },
+        {
+          "word": "im",
+          "start": 402.84,
+          "end": 403.38,
+          "translation": "in the"
+        },
+        {
+          "word": "schweizerischen",
+          "start": 403.38,
+          "end": 404.28,
+          "translation": "Swiss"
+        },
+        {
+          "word": "Davos.",
+          "start": 404.28,
+          "end": 404.94,
+          "translation": "Davos."
+        }
+      ]
+    },
+    {
+      "isHeadline": true,
+      "text": "EU erlaubt Altmetall-Exporte auch nach Ägypten und Indien",
+      "words": [
+        {
+          "word": "EU",
+          "start": 407.32,
+          "end": 408.28,
+          "translation": "EU"
+        },
+        {
+          "word": "erlaubt",
+          "start": 408.28,
+          "end": 409.2,
+          "translation": "allowed"
+        },
+        {
+          "word": "Altmetall-Exporte",
+          "start": 409.2,
+          "end": 410.38,
+          "translation": "Scrap Metal Exports"
+        },
+        {
+          "word": "auch",
+          "start": 410.38,
+          "end": 410.84,
+          "translation": "also"
+        },
+        {
+          "word": "nach",
+          "start": 410.84,
+          "end": 411.22,
+          "translation": "to"
+        },
+        {
+          "word": "Ägypten",
+          "start": 411.22,
+          "end": 411.98,
+          "translation": "Egypt"
+        },
+        {
+          "word": "und",
+          "start": 411.98,
+          "end": 412.24,
+          "translation": "and"
+        },
+        {
+          "word": "Indien",
+          "start": 412.24,
+          "end": 412.8,
+          "translation": "India"
+        }
+      ]
+    },
+    {
+      "isHeadline": false,
+      "text": "Die EU-Kommission hat Indien und Ägypten in eine Gruppe von Ländern aufgenommen, die Altmetall aus der Europäischen Union importieren dürfen. Sie veröffentlichte in Brüssel zudem erstmals eine Liste von 25 Drittländern, in die alle oder bestimmte Arten von Abfall ausgeführt werden können. Die Staaten sind von einem allgemeinen Verbot ausgenommen, das ab Mai 2027 für den Abfall-Export in Länder außerhalb der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) gilt. Indien und Ägypten hatten sich in Brüssel dafür eingesetzt, auch künftig Altmetall aus der EU zu erhalten, welches dann eingeschmolzen und wiederverwendet werden kann.",
+      "words": [
+        {
+          "word": "Die",
+          "start": 413.48,
+          "end": 413.76,
+          "translation": "The"
+        },
+        {
+          "word": "EU-Kommission",
+          "start": 413.76,
+          "end": 414.94,
+          "translation": "EU Commission"
+        },
+        {
+          "word": "hat",
+          "start": 414.94,
+          "end": 415.42,
+          "translation": "has"
+        },
+        {
+          "word": "Indien",
+          "start": 415.42,
+          "end": 415.96,
+          "translation": "India"
+        },
+        {
+          "word": "und",
+          "start": 415.96,
+          "end": 416.3,
+          "translation": "and"
+        },
+        {
+          "word": "Ägypten",
+          "start": 416.3,
+          "end": 417.14,
+          "translation": "Egypt"
+        },
+        {
+          "word": "in",
+          "start": 417.14,
+          "end": 417.52,
+          "translation": "in"
+        },
+        {
+          "word": "eine",
+          "start": 417.52,
+          "end": 417.94,
+          "translation": "one"
+        },
+        {
+          "word": "Gruppe",
+          "start": 417.94,
+          "end": 418.38,
+          "translation": "Group"
+        },
+        {
+          "word": "von",
+          "start": 418.38,
+          "end": 418.64,
+          "translation": "from"
+        },
+        {
+          "word": "Ländern",
+          "start": 418.64,
+          "end": 419.0,
+          "translation": "Countries"
+        },
+        {
+          "word": "aufgenommen,",
+          "start": 419.0,
+          "end": 419.82,
+          "translation": "recorded,"
+        },
+        {
+          "word": "die",
+          "start": 420.18,
+          "end": 420.28,
+          "translation": "the"
+        },
+        {
+          "word": "Altmetall",
+          "start": 420.28,
+          "end": 421.14,
+          "translation": "Scrap Metal"
+        },
+        {
+          "word": "aus",
+          "start": 421.14,
+          "end": 421.5,
+          "translation": "from"
+        },
+        {
+          "word": "der",
+          "start": 421.5,
+          "end": 421.76,
+          "translation": "the"
+        },
+        {
+          "word": "Europäischen",
+          "start": 421.76,
+          "end": 422.68,
+          "translation": "European"
+        },
+        {
+          "word": "Union",
+          "start": 422.68,
+          "end": 423.28,
+          "translation": "Union"
+        },
+        {
+          "word": "importieren",
+          "start": 423.28,
+          "end": 424.24,
+          "translation": "import"
+        },
+        {
+          "word": "dürfen.",
+          "start": 424.24,
+          "end": 424.68,
+          "translation": "may."
+        },
+        {
+          "word": "Sie",
+          "start": 425.2,
+          "end": 425.7,
+          "translation": "You"
+        },
+        {
+          "word": "veröffentlichte",
+          "start": 425.7,
+          "end": 426.7,
+          "translation": "published"
+        },
+        {
+          "word": "in",
+          "start": 426.7,
+          "end": 426.84,
+          "translation": "in"
+        },
+        {
+          "word": "Brüssel",
+          "start": 426.84,
+          "end": 427.3,
+          "translation": "Brussels"
+        },
+        {
+          "word": "zudem",
+          "start": 427.3,
+          "end": 428.02,
+          "translation": "also"
+        },
+        {
+          "word": "erstmals",
+          "start": 428.02,
+          "end": 428.76,
+          "translation": "for the first time"
+        },
+        {
+          "word": "eine",
+          "start": 428.76,
+          "end": 429.24,
+          "translation": "one"
+        },
+        {
+          "word": "Liste",
+          "start": 429.24,
+          "end": 429.64,
+          "translation": "List"
+        },
+        {
+          "word": "von",
+          "start": 429.64,
+          "end": 429.96,
+          "translation": "from"
+        },
+        {
+          "word": "25",
+          "start": 429.96,
+          "end": 430.88,
+          "translation": "25"
+        },
+        {
+          "word": "Drittländern,",
+          "start": 430.88,
+          "end": 432.06,
+          "translation": "Third countries,"
+        },
+        {
+          "word": "in",
+          "start": 432.06,
+          "end": 432.76,
+          "translation": "in"
+        },
+        {
+          "word": "die",
+          "start": 432.76,
+          "end": 432.94,
+          "translation": "the"
+        },
+        {
+          "word": "alle",
+          "start": 432.94,
+          "end": 433.38,
+          "translation": "all"
+        },
+        {
+          "word": "oder",
+          "start": 433.38,
+          "end": 434.02,
+          "translation": "or"
+        },
+        {
+          "word": "bestimmte",
+          "start": 434.02,
+          "end": 434.9,
+          "translation": "certain"
+        },
+        {
+          "word": "Arten",
+          "start": 434.9,
+          "end": 435.34,
+          "translation": "Species"
+        },
+        {
+          "word": "von",
+          "start": 435.34,
+          "end": 435.64,
+          "translation": "from"
+        },
+        {
+          "word": "Abfall",
+          "start": 435.64,
+          "end": 436.22,
+          "translation": "Waste"
+        },
+        {
+          "word": "ausgeführt",
+          "start": 436.22,
+          "end": 437.2,
+          "translation": "executed"
+        },
+        {
+          "word": "werden",
+          "start": 437.2,
+          "end": 437.7,
+          "translation": "become"
+        },
+        {
+          "word": "können.",
+          "start": 437.7,
+          "end": 438.1,
+          "translation": "can."
+        },
+        {
+          "word": "Die",
+          "start": 438.6,
+          "end": 438.94,
+          "translation": "The"
+        },
+        {
+          "word": "Staaten",
+          "start": 438.94,
+          "end": 439.54,
+          "translation": "States"
+        },
+        {
+          "word": "sind",
+          "start": 439.54,
+          "end": 439.88,
+          "translation": "are"
+        },
+        {
+          "word": "von",
+          "start": 439.88,
+          "end": 440.22,
+          "translation": "from"
+        },
+        {
+          "word": "einem",
+          "start": 440.22,
+          "end": 440.62,
+          "translation": "one"
+        },
+        {
+          "word": "allgemeinen",
+          "start": 440.62,
+          "end": 441.62,
+          "translation": "general"
+        },
+        {
+          "word": "Verbot",
+          "start": 441.62,
+          "end": 442.14,
+          "translation": "Prohibition"
+        },
+        {
+          "word": "ausgenommen,",
+          "start": 442.14,
+          "end": 442.96,
+          "translation": "except,"
+        },
+        {
+          "word": "das",
+          "start": 443.48,
+          "end": 443.7,
+          "translation": "the"
+        },
+        {
+          "word": "ab",
+          "start": 443.7,
+          "end": 444.0,
+          "translation": "from"
+        },
+        {
+          "word": "Mai",
+          "start": 444.0,
+          "end": 444.42,
+          "translation": "May"
+        },
+        {
+          "word": "2027",
+          "start": 444.42,
+          "end": 446.54,
+          "translation": "2027"
+        },
+        {
+          "word": "für",
+          "start": 446.54,
+          "end": 447.22,
+          "translation": "for"
+        },
+        {
+          "word": "den",
+          "start": 447.22,
+          "end": 447.48,
+          "translation": "the"
+        },
+        {
+          "word": "Abfall-Export",
+          "start": 447.48,
+          "end": 448.66,
+          "translation": "Waste Exports"
+        },
+        {
+          "word": "in",
+          "start": 448.66,
+          "end": 449.02,
+          "translation": "in"
+        },
+        {
+          "word": "Länder",
+          "start": 449.02,
+          "end": 449.38,
+          "translation": "Countries"
+        },
+        {
+          "word": "außerhalb",
+          "start": 449.38,
+          "end": 450.28,
+          "translation": "outside"
+        },
+        {
+          "word": "der",
+          "start": 450.28,
+          "end": 450.5,
+          "translation": "the"
+        },
+        {
+          "word": "Organisation",
+          "start": 450.5,
+          "end": 451.24,
+          "translation": "Organization"
+        },
+        {
+          "word": "für",
+          "start": 451.24,
+          "end": 452.02,
+          "translation": "for"
+        },
+        {
+          "word": "wirtschaftliche",
+          "start": 452.02,
+          "end": 452.8,
+          "translation": "economic"
+        },
+        {
+          "word": "Zusammenarbeit",
+          "start": 452.8,
+          "end": 453.84,
+          "translation": "Cooperation"
+        },
+        {
+          "word": "und",
+          "start": 453.84,
+          "end": 454.38,
+          "translation": "and"
+        },
+        {
+          "word": "Entwicklung",
+          "start": 454.38,
+          "end": 455.18,
+          "translation": "Development"
+        },
+        {
+          "word": "(OECD)",
+          "start": 455.74,
+          "end": 456.72,
+          "translation": "(OECD)"
+        },
+        {
+          "word": "gilt.",
+          "start": 456.72,
+          "end": 457.36,
+          "translation": "applies."
+        },
+        {
+          "word": "Indien",
+          "start": 458.12,
+          "end": 458.7,
+          "translation": "India"
+        },
+        {
+          "word": "und",
+          "start": 458.7,
+          "end": 459.02,
+          "translation": "and"
+        },
+        {
+          "word": "Ägypten",
+          "start": 459.02,
+          "end": 459.76,
+          "translation": "Egypt"
+        },
+        {
+          "word": "hatten",
+          "start": 459.76,
+          "end": 460.24,
+          "translation": "had"
+        },
+        {
+          "word": "sich",
+          "start": 460.24,
+          "end": 460.62,
+          "translation": "itself"
+        },
+        {
+          "word": "in",
+          "start": 460.62,
+          "end": 460.86,
+          "translation": "in"
+        },
+        {
+          "word": "Brüssel",
+          "start": 460.86,
+          "end": 461.32,
+          "translation": "Brussels"
+        },
+        {
+          "word": "dafür",
+          "start": 461.32,
+          "end": 461.78,
+          "translation": "for this"
+        },
+        {
+          "word": "eingesetzt,",
+          "start": 461.78,
+          "end": 462.6,
+          "translation": "used,"
+        },
+        {
+          "word": "auch",
+          "start": 463.1,
+          "end": 463.26,
+          "translation": "also"
+        },
+        {
+          "word": "künftig",
+          "start": 463.26,
+          "end": 463.92,
+          "translation": "in the future"
+        },
+        {
+          "word": "Altmetall",
+          "start": 463.92,
+          "end": 464.82,
+          "translation": "Scrap Metal"
+        },
+        {
+          "word": "aus",
+          "start": 464.82,
+          "end": 465.16,
+          "translation": "from"
+        },
+        {
+          "word": "der",
+          "start": 465.16,
+          "end": 465.44,
+          "translation": "the"
+        },
+        {
+          "word": "EU",
+          "start": 465.44,
+          "end": 465.84,
+          "translation": "EU"
+        },
+        {
+          "word": "zu",
+          "start": 465.84,
+          "end": 466.16,
+          "translation": "to"
+        },
+        {
+          "word": "erhalten,",
+          "start": 466.16,
+          "end": 466.64,
+          "translation": "received,"
+        },
+        {
+          "word": "welches",
+          "start": 467.2,
+          "end": 467.74,
+          "translation": "which"
+        },
+        {
+          "word": "dann",
+          "start": 467.74,
+          "end": 468.14,
+          "translation": "then"
+        },
+        {
+          "word": "eingeschmolzen",
+          "start": 468.14,
+          "end": 469.36,
+          "translation": "melted down"
+        },
+        {
+          "word": "und",
+          "start": 469.36,
+          "end": 469.92,
+          "translation": "and"
+        },
+        {
+          "word": "wiederverwendet",
+          "start": 469.92,
+          "end": 471.14,
+          "translation": "reused"
+        },
+        {
+          "word": "werden",
+          "start": 471.14,
+          "end": 471.46,
+          "translation": "become"
+        },
+        {
+          "word": "kann.",
+          "start": 471.46,
+          "end": 471.84,
+          "translation": "can."
+        }
+      ]
+    }
+  ]
+}
